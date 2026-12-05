@@ -626,7 +626,7 @@ taberna_
 bazar_
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
 	cmp #$5f				; valeur Bazar
-	bne coffre_
+	bne vente_bateau_
 	sta type_boutique
 	ldx #$00
 	lda t_bazar_1,x
@@ -640,6 +640,67 @@ bazar_
 	jsr hit_key
 	jsr gestion_boutiques
 	jsr eff_text	
+;-------------------------------------------------	
+vente_bateau_
+	lda tuile_sous_pos_perso
+	cmp #$60				; valeur boutique vente bateau
+	bne quais_
+	ldx #$00
+	lda t_vente_bateau_1,x
+	sta adr_ecr_txt+1
+	lda #<t_vente_bateau_1+1
+	sta write_phrase+1
+	lda #>t_vente_bateau_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr do_you_enter
+	jsr hit_key
+	jsr gestion_boutiques
+	jsr eff_text
+;-------------------------------------------------	
+quais_
+	lda tuile_sous_pos_perso
+	cmp #$61				; valeur quai embarquement
+	bne coffre_
+	ldx #$00
+	lda t_quais_1,x
+	sta adr_ecr_txt+1
+	lda #<t_quais_1+1
+	sta write_phrase+1
+	lda #>t_quais_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #$00
+	lda t_quais_2,x
+	sta adr_ecr_txt+1
+	lda #<t_quais_2+1
+	sta write_phrase+1
+	lda #>t_quais_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+
+	ldx #$00
+	lda t_quais_3,x
+	sta adr_ecr_txt+1
+	lda #<t_quais_3+1
+	sta write_phrase+1
+	lda #>t_quais_3+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #$00
+	lda t_quais_4,x
+	sta adr_ecr_txt+1
+	lda #<t_quais_4+1
+	sta write_phrase+1
+	lda #>t_quais_4+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
 ;-------------------------------------------------
 coffre_
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
@@ -666,7 +727,7 @@ suite_coffre
 	jsr hit_key
 	lda direction_scroll
 	cmp #$86
-	bne sk_ef
+	bne fin_txt
 	; inc nb_coffres_non_ouverts
 	; ajout d'une somme aléatoire
 	jsr _random
@@ -739,9 +800,14 @@ why_no_scoll
 .(
 		lda tuile_courante
 		cmp #$52	;portail 1 vous n'avez pas clef_1
-		bne chck_wns_58
+		bne chck_wns_56
 		jsr no_pasaran
 		rts
+chck_wns_56		
+		cmp #$56	; garde port vous n'avez pas laissez_passer port
+		bne chck_wns_58
+		jsr port_garde_nsc
+		rts	
 chck_wns_58		
 		cmp #$58	; garde vousn 'avez pas mot de pass
 		bne chck_wns_53
@@ -774,6 +840,28 @@ garde_nsc
 	jsr hit_key
 	jsr eff_text	
 	rts
+;-------------------------------------	
+port_garde_nsc	
+	ldx #$00
+	lda t_port_guard_1,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_1+1
+	sta write_phrase+1
+	lda #>t_port_guard_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #$00
+	lda t_port_guard_2,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_2+1
+	sta write_phrase+1
+	lda #>t_port_guard_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+	rts			
 .)
 ;-------------------------------------
 no_pasaran

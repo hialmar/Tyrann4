@@ -1289,7 +1289,7 @@ quais_
 	jsr hit_key
 	jsr eff_text
 
-		ldx #$00
+	ldx #$00
 	lda t_quais_3,x
 	sta adr_ecr_txt+1
 	lda #<t_quais_3+1
