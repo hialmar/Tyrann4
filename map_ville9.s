@@ -33,6 +33,9 @@ init_div_var
 	lda _team_cles,x
 	and #8
 	sta laisser_passer
+	lda _team_cles,x
+	and #16
+	sta mot_de_passe_londinium
 	; cache les tuiles spéciales
 	; attention, si on les deplace il faudra changer ces adresses !!!
 	lda on_a_clef_1
@@ -209,18 +212,20 @@ sortie_scroll_direct
 ;-----------------------------------------------------------------------------
 tuile_speciale
 		cmp#$51
-		bmi no_scroll
+		bpl chck_52
+		jmp no_scroll
+chck_52		
 		cmp #$52				; have you the right key for gate 1?
 ;		bmi no_scroll
 		bne chck_54
 		lda on_a_clef_1
 		bne around_sortie		; test: $18 =1 => on a la clef_1	=> scroll et/ou delplacement autorisés
 		jsr why_no_scoll
-		beq no_scroll			; branchement forcé par sortie sp précédent
+		jmp no_scroll			; branchement forcé par sortie sp précédent
 chck_54		; clef_1
 		lda tuile_courante
 		cmp #$54
-		bne chck_58
+		bne chck_61
 		lda #TRUE
 		sta on_a_clef_1					; met à 1 drapeau clef 1
 		ldx #VILLE
@@ -228,6 +233,15 @@ chck_54		; clef_1
 		ora #1
 		sta _team_cles,x
 		bne around_sortie
+chck_61							; ponts   guard ask for laissez-passer
+		lda tuile_courante
+		cmp #$61				; 
+		bne chck_58
+		lda laisser_passer
+		bne around_sortie		; test:   $1b =1 => on a laissez-passer pont	=> scroll et/ou delplacement autorisés
+		jsr  why_no_scoll		
+		beq no_scroll			; branchement forcé par sortie sp précédent	
+
 chck_58		; a guard ask for pass word
 		lda tuile_courante
 		cmp #$58				;
@@ -239,7 +253,7 @@ chck_58		; a guard ask for pass word
 chck_57		; patricienne donne mdp
 		lda tuile_courante
 		cmp #$57
-		bne chck_55
+		bne chck_60
 		lda #TRUE
 		sta mot_de_passe					; met à 1 drapeau mote de passe
 		ldx #VILLE
@@ -247,6 +261,28 @@ chck_57		; patricienne donne mdp
 		ora #4
 		sta _team_cles,x
 		bne around_sortie
+chck_60							; on trouve mot de passe ponts
+		lda tuile_courante
+		cmp #$60
+		bne chck_55
+		lda #TRUE
+		sta laisser_passer					; met à 1 drapeau laissez-passer ponts
+		ldx #VILLE
+		lda _team_cles,x
+		ora #8
+		sta _team_cles,x
+		bne around_sortie
+; chck_59							; Legat donne ordre pour fort mur d'Hadrien
+; 		lda tuile_courante
+; 		cmp #$59
+; 		bne chck_55
+; 		lda #TRUE
+; 		sta mot_de_passe_londinium					; met à 1 drapeau passage à Londres et lp pour fort mur d'Hadrien
+; 		ldx #VILLE
+; 		lda _team_cles,x
+; 		ora #16
+; 		sta _team_cles,x
+; 		jmp around_sortie
 chck_55		; clef_2
 		lda tuile_courante
 		cmp #$55
@@ -257,13 +293,17 @@ chck_55		; clef_2
 		lda _team_cles,x
 		ora #2
 		sta _team_cles,x
-		bne around_sortie
+		jmp around_sortie
 chck_53		; have you the rigth key for gate 2?
 		lda tuile_courante
 		cmp #$53
-		bne around_sortie
+		beq chck_53_suite
+		jmp around_sortie
+chck_53_suite		
 		lda on_a_clef_2
-		bne around_sortie		; test: $19 =1 => on a la clef_2	=> scroll et/ou delplacement autorisés
+		beq chck_53_ns
+		jmp around_sortie		; test: $19 =1 => on a la clef_2	=> scroll et/ou delplacement autorisés
+chck_53_ns
 		jsr why_no_scoll
 		beq no_scroll			; branchement forcé par sortie sp précédent
 no_scroll
@@ -519,15 +559,15 @@ legat_
 	jmp entrance_	
 suite_legat
 	jsr eff_tuile_spe
-	lda laisser_passer
+	lda mot_de_passe_londinium
 	beq suite_legat2
 	rts
 suite_legat2	
 	ldx #VILLE
 	lda _team_cles,x
-	ora #8
+	ora #16
 	sta _team_cles,x
-	sta laisser_passer
+	sta mot_de_passe_londinium
 	ldx #$00
 	lda t_legat_1,x
 	sta adr_ecr_txt+1
@@ -774,9 +814,14 @@ why_no_scoll
 .(
 		lda tuile_courante
 		cmp #$52	;portail 1 vous n'avez pas clef_1
-		bne chck_wns_58
+		bne chck_wns_61
 		jsr no_pasaran
 		rts
+chck_wns_61		
+		cmp #$61	; gardien ponts vous n'avez pas le droit de traverser les ponts
+		bne chck_wns_58
+		jsr ponts_garde_nsc
+		rts			
 chck_wns_58		
 		cmp #$58	; garde vousn 'avez pas mot de pass
 		bne chck_wns_53
@@ -809,6 +854,27 @@ garde_nsc
 	jsr hit_key
 	jsr eff_text	
 	rts
+;-------------------------------------	
+ponts_garde_nsc	
+	ldx #$00
+	lda t_ponts_guard_1,x
+	sta adr_ecr_txt+1
+	lda #<t_ponts_guard_1+1
+	sta write_phrase+1
+	lda #>t_ponts_guard_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	ldx #$00
+	lda t_ponts_guard_2,x
+	sta adr_ecr_txt+1
+	lda #<t_ponts_guard_2+1
+	sta write_phrase+1
+	lda #>t_ponts_guard_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+	rts			
 .)
 ;-------------------------------------
 no_pasaran
