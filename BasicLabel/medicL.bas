@@ -82,7 +82,6 @@ ville_83
  IFCH=0THEN ville_56
  SS=0
  IFPR%(CH+SS)>RI(P)THENM$=" TOO EXPENSIVE! ":GOTO ville_58 
- IFOB(P,6)<>0THENM$=" BAG IS FULL! ":GOTO ville_58 
 ville_65
  REM VALIDE
  RI(P)=RI(P)-PR%(CH+SS):FD=148:GOTO ville_58 

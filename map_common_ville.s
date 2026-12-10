@@ -628,11 +628,12 @@ v_04_prog
 	.asc "TAB.COM",0 		; Taberna
 v_05_prog
 	.asc "BAZ.COM",0 		; Bazar
-
+v_06_prog
+	.asc "NAV.COM",0 		; Ship seller
 
 
 ptr_b_prog ;(pointeurs b pour boutiques)
-	.byt <v_00_prog,>v_00_prog,<v_01_prog,>v_01_prog,<v_02_prog,>v_02_prog,<v_03_prog,>v_03_prog,<v_04_prog,>v_04_prog,<v_05_prog,>v_05_prog
+	.byt <v_00_prog,>v_00_prog,<v_01_prog,>v_01_prog,<v_02_prog,>v_02_prog,<v_03_prog,>v_03_prog,<v_04_prog,>v_04_prog,<v_05_prog,>v_05_prog,<v_06_prog,>v_06_prog
 
 
 

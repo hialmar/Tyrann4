@@ -209,7 +209,9 @@ sortie_scroll_direct
 ;-----------------------------------------------------------------------------
 tuile_speciale
 		cmp#$51
-		bmi no_scroll
+		bpl tuile_speciale_suite
+		jmp no_scroll
+tuile_speciale_suite		
 		cmp #$52				; have you the right key for gate 1?
 ;		bmi no_scroll
 		bne chck_54
@@ -220,7 +222,7 @@ tuile_speciale
 chck_54		; clef_1
 		lda tuile_courante
 		cmp #$54
-		bne chck_58
+		bne chck_56
 		lda #TRUE
 		sta on_a_clef_1					; met à 1 drapeau clef 1
 		ldx #VILLE
@@ -228,6 +230,14 @@ chck_54		; clef_1
 		ora #1
 		sta _team_cles,x
 		bne around_sortie
+chck_56							; a port  guard ask for laissez-passer
+		lda tuile_courante
+		cmp #$56				; 
+		bne chck_58
+		lda laisser_passer
+		bne around_sortie		; test:   $1b =1 => on a laissez-passer port	=> scroll et/ou delplacement autorisés
+		jsr why_no_scoll		
+		jmp no_scroll			; branchement forcé par sortie sp précédent	
 chck_58		; a guard ask for pass word
 		lda tuile_courante
 		cmp #$58				;
@@ -261,11 +271,13 @@ chck_55		; clef_2
 chck_53		; have you the rigth key for gate 2?
 		lda tuile_courante
 		cmp #$53
-		bne around_sortie
+		bne chck_53_suite
 		lda on_a_clef_2
-		bne around_sortie		; test: $19 =1 => on a la clef_2	=> scroll et/ou delplacement autorisés
+		bne chck_53_suite		; test: $19 =1 => on a la clef_2	=> scroll et/ou delplacement autorisés
 		jsr why_no_scoll
-		beq no_scroll			; branchement forcé par sortie sp précédent
+		jmp no_scroll			; branchement forcé par sortie sp précédent
+chck_53_suite
+		jmp around_sortie
 no_scroll
 		lda #TRUE
 		sta scroll_est_interdit				;mets à 1 drapeau scroll interdit (pour une boucle, dans la direction demandée)
@@ -348,7 +360,7 @@ key_1
 	beq suite_clef
 	cmp #$55				; valeur tuile clef_2
 	beq suite_clef	
-	jmp _mot_de_passe
+	jmp port_guard
 suite_clef
 	jsr eff_tuile_spe	
 	ldx #$00
@@ -379,6 +391,34 @@ suite_clef
 	jsr write_phrase
 	jsr hit_release_key
 	jsr eff_text
+;-------------------------------------------------------------
+port_guard
+	lda tuile_sous_pos_perso
+	cmp #$56				; valeur tuile pour garde du port militaire
+	beq suite_port_guard
+	jmp _mot_de_passe
+suite_port_guard
+	jsr eff_tuile_spe
+	ldx #$00
+	lda t_port_guard_3,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_3+1
+	sta write_phrase+1
+	lda #>t_port_guard_3+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #$00
+	lda t_port_guard_4,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_4+1
+	sta write_phrase+1
+	lda #>t_port_guard_4+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text		
+	rts	
 ;-------------------------------------------------------------
 _mot_de_passe
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
@@ -645,6 +685,7 @@ vente_bateau_
 	lda tuile_sous_pos_perso
 	cmp #$60				; valeur boutique vente bateau
 	bne quais_
+	sta type_boutique
 	ldx #$00
 	lda t_vente_bateau_1,x
 	sta adr_ecr_txt+1
@@ -700,6 +741,8 @@ quais_
 	sta write_phrase+2	
 	jsr write_phrase
 	jsr hit_key
+	inc _team_ligne_hg_map     ; 1 au sud
+	jsr retour_map
 	jsr eff_text
 ;-------------------------------------------------
 coffre_
