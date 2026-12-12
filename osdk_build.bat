@@ -17,14 +17,14 @@ IF "%OSDK%"=="" GOTO ErCfg
 :: Goto Ville7
 :: Goto Ville8
 :: Goto Ville9
-Goto Ville10
+:: Goto Ville10
 :: Goto Ville11
 :: Goto Ville12
 :: Goto Ville13
 :: Goto Ville14
 :: Goto Ville15
 :: Goto Ville16
-:: Goto PMap
+Goto PMap
 :: Goto PVille1
 :: Goto PVille2
 :: Goto PVille3
