@@ -24,31 +24,31 @@
 007a reg7 /Users/torguet/.wine/drive_c/Tyrann4/zp_crt.inc:32
 007c zp_compiler_save_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s:13
 5200 osdk_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s:18
-7500 osdk_stack /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:17
+7100 osdk_stack /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:17
 5211 exitldx /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s:91
-5215 _main /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:10
+5215 _main /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:9
 5211 _exit /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s:90
-52a7 dta_map /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:112
-5233 e_255E /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:29
-5242 e_256D /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:39
-523f e_256A /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:36
-5268 e_2593 /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:72
-524e e_2579 /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:51
-5252 e_257D /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:54
-525d e_2588 /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:61
-5290 e_25BB /Users/torguet/.wine/drive_c/Tyrann4/pmap.s:98
-7600 osdk_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:22
+52a7 dta_map /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:112
+5233 e_255E /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:28
+5242 e_256D /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:38
+523f e_256A /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:35
+5268 e_2593 /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:71
+524e e_2579 /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:50
+5252 e_257D /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:53
+525d e_2588 /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:60
+5290 e_25BB /Users/torguet/.wine/drive_c/Tyrann4/pville9.s:97
+7200 osdk_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:22
 5200 __text_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-74f2 __text_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-22f2 __text_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-74f2 __data_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-74f2 __data_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+70c5 __text_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+1ec5 __text_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+70c5 __data_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+70c5 __data_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0000 __data_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-7500 __bss_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-7600 __bss_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+7100 __bss_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+7200 __bss_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0100 __bss_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-7500 __bss_clear_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-7600 __bss_clear_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+7100 __bss_clear_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+7200 __bss_clear_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0100 __bss_clear_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0004 __zero_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0030 __zero_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
@@ -56,7 +56,7 @@
 #FILES
 0 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s
 1 /Users/torguet/.wine/drive_c/Tyrann4/zp_crt.inc
-2 /Users/torguet/.wine/drive_c/Tyrann4/pmap.s
+2 /Users/torguet/.wine/drive_c/Tyrann4/pville9.s
 3 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s
 #LINES
 0004 0:9
@@ -94,85 +94,85 @@
 5211 0:92
 5213 0:93
 5214 0:94
-5215 2:11
-5217 2:12
-5219 2:13
-521b 2:14
-521d 2:15
-521f 2:16
-5221 2:17
-5223 2:18
-5225 2:19
-5227 2:20
-5229 2:21
-522b 2:22
-522d 2:23
-522f 2:24
-5231 2:25
-5233 2:30
-5235 2:31
-5237 2:32
-5239 2:33
-523b 2:34
-523d 2:35
-523f 2:37
-5240 2:38
-5242 2:40
-5244 2:46
-5246 2:47
-5248 2:48
-524a 2:49
-524c 2:50
-524e 2:52
-5250 2:53
-5252 2:55
-5253 2:56
-5255 2:57
-5257 2:58
-5259 2:59
-525b 2:60
-525d 2:62
-525f 2:63
-5261 2:64
-5263 2:65
-5265 2:66
-5268 2:73
-526a 2:74
-526c 2:75
-526e 2:76
-526f 2:77
-5271 2:78
-5272 2:79
-5274 2:80
-5276 2:81
-5278 2:82
-5279 2:83
-527a 2:84
-527b 2:85
-527c 2:86
-527d 2:87
-527e 2:88
-5280 2:89
-5282 2:90
-5283 2:91
-5285 2:92
-5287 2:93
-5289 2:94
-528b 2:95
-528d 2:96
-528f 2:97
-5290 2:99
-5292 2:100
-5294 2:101
-5295 2:102
-5297 2:103
-5299 2:104
-529b 2:105
-529d 2:106
-529f 2:107
-52a1 2:108
-52a3 2:109
-52a5 2:110
+5215 2:10
+5217 2:11
+5219 2:12
+521b 2:13
+521d 2:14
+521f 2:15
+5221 2:16
+5223 2:17
+5225 2:18
+5227 2:19
+5229 2:20
+522b 2:21
+522d 2:22
+522f 2:23
+5231 2:24
+5233 2:29
+5235 2:30
+5237 2:31
+5239 2:32
+523b 2:33
+523d 2:34
+523f 2:36
+5240 2:37
+5242 2:39
+5244 2:45
+5246 2:46
+5248 2:47
+524a 2:48
+524c 2:49
+524e 2:51
+5250 2:52
+5252 2:54
+5253 2:55
+5255 2:56
+5257 2:57
+5259 2:58
+525b 2:59
+525d 2:61
+525f 2:62
+5261 2:63
+5263 2:64
+5265 2:65
+5268 2:72
+526a 2:73
+526c 2:74
+526e 2:75
+526f 2:76
+5271 2:77
+5272 2:78
+5274 2:79
+5276 2:80
+5278 2:81
+5279 2:82
+527a 2:83
+527b 2:84
+527c 2:85
+527d 2:86
+527e 2:87
+5280 2:88
+5282 2:89
+5283 2:90
+5285 2:91
+5287 2:92
+5289 2:93
+528b 2:94
+528d 2:95
+528f 2:96
+5290 2:98
+5292 2:99
+5294 2:100
+5295 2:101
+5297 2:102
+5299 2:103
+529b 2:104
+529d 2:105
+529f 2:106
+52a1 2:107
+52a3 2:108
+52a5 2:109
 52a7 2:113
 52b7 2:114
 52c7 2:115
@@ -655,73 +655,6 @@
 7097 2:592
 70a7 2:593
 70b7 2:594
-70c7 2:595
-70d7 2:596
-70e7 2:597
-70f7 2:598
-7107 2:599
-7117 2:600
-7127 2:601
-7137 2:602
-7147 2:603
-7157 2:604
-7167 2:605
-7177 2:606
-7187 2:607
-7197 2:608
-71a7 2:609
-71b7 2:610
-71c7 2:611
-71d7 2:612
-71e7 2:613
-71f7 2:614
-7207 2:615
-7217 2:616
-7227 2:617
-7237 2:618
-7247 2:619
-7257 2:620
-7267 2:621
-7277 2:622
-7287 2:623
-7297 2:624
-72a7 2:625
-72b7 2:626
-72c7 2:627
-72d7 2:628
-72e7 2:629
-72f7 2:630
-7307 2:631
-7317 2:632
-7327 2:633
-7337 2:634
-7347 2:635
-7357 2:636
-7367 2:637
-7377 2:638
-7387 2:639
-7397 2:640
-73a7 2:641
-73b7 2:642
-73c7 2:643
-73d7 2:644
-73e7 2:645
-73f7 2:646
-7407 2:647
-7417 2:648
-7427 2:649
-7437 2:650
-7447 2:651
-7457 2:652
-7467 2:653
-7477 2:654
-7487 2:655
-7497 2:656
-74a7 2:657
-74b7 2:658
-74c7 2:659
-74d7 2:660
-74e7 2:661
-74f2 3:15
-7500 3:18
-7600 3:31
+70c5 3:15
+7100 3:18
+7200 3:31

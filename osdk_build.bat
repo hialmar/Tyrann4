@@ -24,7 +24,7 @@ IF "%OSDK%"=="" GOTO ErCfg
 :: Goto Ville14
 :: Goto Ville15
 :: Goto Ville16
-Goto PMap
+:: Goto PMap
 :: Goto PVille1
 :: Goto PVille2
 :: Goto PVille3
@@ -33,7 +33,7 @@ Goto PMap
 :: Goto PVille6
 :: Goto PVille7
 :: Goto PVille8
-:: Goto PVille9
+Goto PVille9
 :: Goto PVille10
 :: Goto PVille11
 :: Goto PVille12
@@ -509,7 +509,7 @@ pause
 
 %OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\camp.tap BUILD\map.tap BUILD\pmap.tap BUILD\ville1.tap BUILD\pville1.tap BUILD\ville2.tap BUILD\ville3.tap BUILD\ville4.tap BUILD\ville5.tap BUILD\ville6.tap BUILD\ville7.tap BUILD\ville8.tap t4_prog.dsk
 
-%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\ville8.tap BUILD\ville9.tap BUILD\ville10.tap t4_prog1.dsk
+%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\ville8.tap BUILD\ville9.tap BUILD\ville10.tap BUILD\pville2.tap BUILD\pville3.tap BUILD\pville4.tap BUILD\pville5.tap BUILD\pville6.tap BUILD\pville7.tap BUILD\pville8.tap BUILD\pville9.tap t4_prog1.dsk
 
 pause
 
