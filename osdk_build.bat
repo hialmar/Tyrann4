@@ -17,7 +17,7 @@ IF "%OSDK%"=="" GOTO ErCfg
 :: Goto Ville7
 :: Goto Ville8
 :: Goto Ville9
-:: Goto Ville10
+Goto Ville10
 :: Goto Ville11
 :: Goto Ville12
 :: Goto Ville13
@@ -29,7 +29,7 @@ IF "%OSDK%"=="" GOTO ErCfg
 :: Goto PVille2
 :: Goto PVille3
 :: Goto PVille4
-Goto PVille5
+:: Goto PVille5
 :: Goto PVille6
 :: Goto PVille7
 :: Goto PVille8

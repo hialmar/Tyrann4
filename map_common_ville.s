@@ -572,7 +572,7 @@ initRandom
 
 gestion_boutiques
 .(
-	; gestion des villes _team_ville contient le numéro de la ville
+	; gestion des boutiques type_boutique contient le numéro de la boutique
 	; direction_scroll doit contenir #$86 Y
 	lda direction_scroll
 	cmp #$86

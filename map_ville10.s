@@ -703,6 +703,8 @@ quais_
 	lda tuile_sous_pos_perso
 	cmp #$61				; valeur quai embarquement
 	bne coffre_
+	lda a_un_bateau
+	bne quais_a_bateau
 	ldx #$00
 	lda t_quais_1,x
 	sta adr_ecr_txt+1
@@ -711,7 +713,6 @@ quais_
 	lda #>t_quais_1+1
 	sta write_phrase+2	
 	jsr write_phrase
-	
 	ldx #$00
 	lda t_quais_2,x
 	sta adr_ecr_txt+1
@@ -722,7 +723,8 @@ quais_
 	jsr write_phrase
 	jsr hit_key
 	jsr eff_text
-
+	rts
+quais_a_bateau
 	ldx #$00
 	lda t_quais_3,x
 	sta adr_ecr_txt+1
@@ -731,7 +733,6 @@ quais_
 	lda #>t_quais_3+1
 	sta write_phrase+2	
 	jsr write_phrase
-	
 	ldx #$00
 	lda t_quais_4,x
 	sta adr_ecr_txt+1
@@ -744,6 +745,7 @@ quais_
 	inc _team_ligne_hg_map     ; 1 au sud
 	jsr retour_map
 	jsr eff_text
+	rts
 ;-------------------------------------------------
 coffre_
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
