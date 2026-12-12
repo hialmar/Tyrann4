@@ -29,11 +29,11 @@ IF "%OSDK%"=="" GOTO ErCfg
 :: Goto PVille2
 :: Goto PVille3
 :: Goto PVille4
-:: Goto PVille5
+Goto PVille5
 :: Goto PVille6
 :: Goto PVille7
 :: Goto PVille8
-Goto PVille9
+:: Goto PVille9
 :: Goto PVille10
 :: Goto PVille11
 :: Goto PVille12
@@ -318,7 +318,7 @@ Goto GestionSymbols
 CALL osdk_config_map_ville5.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville5.comp
-CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville4.comp Compressed\cmap_ville5.s dta_map
+CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville5.comp Compressed\cmap_ville5.s dta_map
 Type pbase.s Compressed\cmap_ville5.s > pville5.s
 CALL osdk_config_pmap_ville5.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%

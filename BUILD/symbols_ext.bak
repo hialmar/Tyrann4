@@ -24,31 +24,31 @@
 007a reg7 C:/Tyrann4/zp_crt.inc:32
 007c zp_compiler_save_end C:/OSDK_2_0/lib/header.s:13
 5200 osdk_start C:/OSDK_2_0/lib/header.s:18
-7100 osdk_stack C:/OSDK_2_0/lib/tail.s:17
+7200 osdk_stack C:/OSDK_2_0/lib/tail.s:17
 5211 exitldx C:/OSDK_2_0/lib/header.s:91
-5215 _main C:/Tyrann4/pville9.s:9
+5215 _main C:/Tyrann4/pville5.s:9
 5211 _exit C:/OSDK_2_0/lib/header.s:90
-52a7 dta_map C:/Tyrann4/pville9.s:112
-5233 e_255E C:/Tyrann4/pville9.s:28
-5242 e_256D C:/Tyrann4/pville9.s:38
-523f e_256A C:/Tyrann4/pville9.s:35
-5268 e_2593 C:/Tyrann4/pville9.s:71
-524e e_2579 C:/Tyrann4/pville9.s:50
-5252 e_257D C:/Tyrann4/pville9.s:53
-525d e_2588 C:/Tyrann4/pville9.s:60
-5290 e_25BB C:/Tyrann4/pville9.s:97
-7200 osdk_end C:/OSDK_2_0/lib/tail.s:22
+52a7 dta_map C:/Tyrann4/pville5.s:112
+5233 e_255E C:/Tyrann4/pville5.s:28
+5242 e_256D C:/Tyrann4/pville5.s:38
+523f e_256A C:/Tyrann4/pville5.s:35
+5268 e_2593 C:/Tyrann4/pville5.s:71
+524e e_2579 C:/Tyrann4/pville5.s:50
+5252 e_257D C:/Tyrann4/pville5.s:53
+525d e_2588 C:/Tyrann4/pville5.s:60
+5290 e_25BB C:/Tyrann4/pville5.s:97
+7300 osdk_end C:/OSDK_2_0/lib/tail.s:22
 5200 __text_start C:/OSDK_2_0/lib/tail.s:32
-70c5 __text_end C:/OSDK_2_0/lib/tail.s:32
-1ec5 __text_size C:/OSDK_2_0/lib/tail.s:32
-70c5 __data_start C:/OSDK_2_0/lib/tail.s:32
-70c5 __data_end C:/OSDK_2_0/lib/tail.s:32
+7123 __text_end C:/OSDK_2_0/lib/tail.s:32
+1f23 __text_size C:/OSDK_2_0/lib/tail.s:32
+7123 __data_start C:/OSDK_2_0/lib/tail.s:32
+7123 __data_end C:/OSDK_2_0/lib/tail.s:32
 0000 __data_size C:/OSDK_2_0/lib/tail.s:32
-7100 __bss_start C:/OSDK_2_0/lib/tail.s:32
-7200 __bss_end C:/OSDK_2_0/lib/tail.s:32
+7200 __bss_start C:/OSDK_2_0/lib/tail.s:32
+7300 __bss_end C:/OSDK_2_0/lib/tail.s:32
 0100 __bss_size C:/OSDK_2_0/lib/tail.s:32
-7100 __bss_clear_start C:/OSDK_2_0/lib/tail.s:32
-7200 __bss_clear_end C:/OSDK_2_0/lib/tail.s:32
+7200 __bss_clear_start C:/OSDK_2_0/lib/tail.s:32
+7300 __bss_clear_end C:/OSDK_2_0/lib/tail.s:32
 0100 __bss_clear_size C:/OSDK_2_0/lib/tail.s:32
 0004 __zero_start C:/OSDK_2_0/lib/tail.s:32
 0030 __zero_end C:/OSDK_2_0/lib/tail.s:32
@@ -56,7 +56,7 @@
 #FILES
 0 C:/OSDK_2_0/lib/header.s
 1 C:/Tyrann4/zp_crt.inc
-2 C:/Tyrann4/pville9.s
+2 C:/Tyrann4/pville5.s
 3 C:/OSDK_2_0/lib/tail.s
 #LINES
 0004 0:9
@@ -655,6 +655,12 @@
 7097 2:592
 70a7 2:593
 70b7 2:594
-70c5 3:15
-7100 3:18
-7200 3:31
+70c7 2:595
+70d7 2:596
+70e7 2:597
+70f7 2:598
+7107 2:599
+7117 2:600
+7123 3:15
+7200 3:18
+7300 3:31
