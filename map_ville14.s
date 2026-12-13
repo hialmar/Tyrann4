@@ -737,7 +737,7 @@ coffre_
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
 	cmp #$63				; valeur coffre
 	beq suite_coffre
-	rts
+	jmp barrel_
 suite_coffre
 	ldx #$00
 	lda t_coffre_1,x
@@ -758,9 +758,11 @@ suite_coffre
 	jsr hit_key
 	lda direction_scroll
 	cmp #$86
-	bne fin_txt
+	beq suite_coffre_yes
+	rts
 	; inc nb_coffres_non_ouverts
 	; ajout d'une somme aléatoire
+suite_coffre_yes	
 	jsr _random
 	clc
 	adc _character_ri
@@ -817,6 +819,53 @@ sk_ef
 	sta write_phrase+2	
 	jsr write_phrase
 ;-------------------------------------------------		
+;-------------------------------------------------		
+barrel_
+	lda tuile_sous_pos_perso				
+	cmp #$64				; valeur tuile pour barrel of sardines
+	beq suite_barrel
+	jmp fin_txt	
+suite_barrel
+	ldx #5
+	lda _team_ingredients,x
+	beq suite_barrel_ok
+	jsr eff_tuile_spe
+	rts
+suite_barrel_ok
+	ldx #$00
+	lda t_barrel_sardines_1,x
+	sta adr_ecr_txt+1
+	lda #<t_barrel_sardines_1+1
+	sta write_phrase+1
+	lda #>t_barrel_sardines_1+1
+	sta write_phrase+2
+	jsr write_phrase	
+
+	ldx #$00
+	lda t_barrel_sardines_2,x
+	sta adr_ecr_txt+1
+	lda #<t_barrel_sardines_2+1
+	sta write_phrase+1
+	lda #>t_barrel_sardines_2+1
+	sta write_phrase+2
+	jsr write_phrase	
+	jsr hit_key
+	jsr eff_text
+
+	ldx #$00
+	lda t_barrel_sardines_3,x
+	sta adr_ecr_txt+1
+	lda #<t_barrel_sardines_3+1
+	sta write_phrase+1
+	lda #>t_barrel_sardines_3+1
+	sta write_phrase+2
+	jsr write_phrase	
+	jsr hit_key
+	jsr eff_text
+	ldx #5
+	lda #1
+	sta _team_ingredients,x
+	jsr eff_tuile_spe
 fin_txt	
 	rts
 .)
@@ -1043,9 +1092,9 @@ _L36
 _L37
 	.byt $1d,$1d,$13,$03,$03,$45,$03,$03,$03,$03,$04,$00,$05,$00,$01,$03,$11,$1d,$1d,$1d,$1d,$1d,$1d,$01,$02,$01,$03,$04,$00,$12
 _L38
-	.byt $1d,$1d,$12,$00,$00,$60,$00,$00,$00,$00,$12,$00,$00,$1d,$1d,$1d,$1d,$1d,$04,$00,$00,$00,$00,$00,$00,$00,$54,$05,$00,$05
+	.byt $1d,$1d,$12,$00,$00,$60,$00,$00,$00,$64,$12,$00,$00,$1d,$1d,$1d,$1d,$1d,$04,$00,$00,$00,$00,$00,$00,$00,$54,$05,$00,$05
 _L39
-	.byt $1d,$1d,$05,$61,$40,$40,$40,$40,$00,$00,$12,$1d,$1d,$1d,$13,$03,$13,$03,$12,$00,$15,$17,$00,$15,$17,$00,$14,$04,$00,$04
+	.byt $1d,$1d,$05,$61,$40,$40,$40,$40,$00,$40,$12,$1d,$1d,$1d,$13,$03,$13,$03,$12,$00,$15,$17,$00,$15,$17,$00,$14,$04,$00,$04
 _L40
 	.byt $1d,$41,$3a,$3a,$3a,$3a,$3a,$3a,$62,$1d,$1d,$1d,$04,$1d,$12,$00,$12,$00,$12,$00,$19,$1b,$00,$19,$1b,$00,$14,$11,$00,$11
 _L41
@@ -1269,7 +1318,8 @@ _t62
 		.byt $6c,$6d,$6c,$6d 
 _t63 
 		.byt $7a,$7b,$7c,$7d ; coffre 		
-
+_t64 
+		.byt $00,$00,$00,$00 ; barrel of sardines  
 
 
 ;--- <<< First Label ptr_t >>>
@@ -1293,7 +1343,7 @@ ptr_t ;(pointeurs t pour tuiles)
 	.byt <_t4e,>_t4e,<_t4f,>_t4f,<_t50,>_t50,<_t51,>_t51,<_t52,>_t52,<_t53,>_t53
 	.byt <_t54,>_t54,<_t55,>_t55,<_t56,>_t56,<_t57,>_t57,<_t58,>_t58,<_t59,>_t59
 	.byt <_t5a,>_t5a,<_t5b,>_t5b,<_t5c,>_t5c,<_t5d,>_t5d,<_t5e,>_t5e,<_t5f,>_t5f
-	.byt <_t60,>_t60,<_t61,>_t61,<_t62,>_t62,<_t63,>_t63
+	.byt <_t60,>_t60,<_t61,>_t61,<_t62,>_t62,<_t63,>_t63,<_t64,>_t64
 
 
 
@@ -1429,6 +1479,16 @@ t_coffre_2
 t_coffre_3
 	.byt $9b	
 	.asc "You find some coins!",0	
+; ------------------------------------
+t_barrel_sardines_1
+	.byt $9a
+	.asc "A barrel of sardines",0
+t_barrel_sardines_2	
+	.byt $c1
+	.asc "you take a few of them",0
+t_barrel_sardines_3	
+	.byt $96
+	.asc "and extract some of the roe",0
 ; ------------------------------------
 dta_bandeau		
 	.byt $00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$04,$00,$4

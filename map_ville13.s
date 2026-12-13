@@ -1336,7 +1336,7 @@ t_port_guard_4
 ; ------------------------------------	
 t_m_de_passe_1
 	.byt $94
-	.asc "A friend of Carpo hands you a note",0
+	.asc "A friend of yours hands you a note",0
 t_m_de_passe_2	
 	.byt $bc	
 	.asc "you read 'Caesaris Caesaris' on it.",0

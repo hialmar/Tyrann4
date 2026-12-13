@@ -222,7 +222,7 @@ tuile_speciale_suite
 chck_54		; clef_1
 		lda tuile_courante
 		cmp #$54
-		bne chck_56
+		bne chck_58
 		lda #TRUE
 		sta on_a_clef_1					; met à 1 drapeau clef 1
 		ldx #VILLE
@@ -230,14 +230,14 @@ chck_54		; clef_1
 		ora #1
 		sta _team_cles,x
 		bne around_sortie
-chck_56							; a port  guard ask for laissez-passer
-		lda tuile_courante
-		cmp #$56				; 
-		bne chck_58
-		lda laisser_passer
-		bne around_sortie		; test:   $1b =1 => on a laissez-passer port	=> scroll et/ou delplacement autorisés
-		jsr why_no_scoll		
-		jmp no_scroll			; branchement forcé par sortie sp précédent	
+; chck_56							; a port  guard ask for laissez-passer
+; 		lda tuile_courante
+; 		cmp #$56				; 
+; 		bne chck_58
+; 		lda laisser_passer
+; 		bne around_sortie		; test:   $1b =1 => on a laissez-passer port	=> scroll et/ou delplacement autorisés
+; 		jsr why_no_scoll		
+; 		jmp no_scroll			; branchement forcé par sortie sp précédent	
 chck_58		; a guard ask for pass word
 		lda tuile_courante
 		cmp #$58				;
@@ -400,6 +400,25 @@ port_guard
 suite_port_guard
 	jsr eff_tuile_spe
 	ldx #$00
+	lda t_port_guard_1,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_1+1
+	sta write_phrase+1
+	lda #>t_port_guard_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #$00
+	lda t_port_guard_2,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_2+1
+	sta write_phrase+1
+	lda #>t_port_guard_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+	ldx #$00
 	lda t_port_guard_3,x
 	sta adr_ecr_txt+1
 	lda #<t_port_guard_3+1
@@ -407,16 +426,12 @@ suite_port_guard
 	lda #>t_port_guard_3+1
 	sta write_phrase+2	
 	jsr write_phrase
-	
-	ldx #$00
-	lda t_port_guard_4,x
-	sta adr_ecr_txt+1
-	lda #<t_port_guard_4+1
-	sta write_phrase+1
-	lda #>t_port_guard_4+1
-	sta write_phrase+2	
-	jsr write_phrase
 	jsr hit_key
+	// clé 1
+	ldx #VILLE
+	lda _team_cles,x
+	and #1
+	sta on_a_clef_1
 	jsr eff_text		
 	rts	
 ;-------------------------------------------------------------
@@ -441,6 +456,16 @@ suite_mot_passe
 	lda #<t_m_de_passe_2+1
 	sta write_phrase+1
 	lda #>t_m_de_passe_2+1
+	sta write_phrase+2
+	jsr write_phrase	
+	jsr hit_key
+	jsr eff_text
+	ldx #$00
+	lda t_m_de_passe_3,x
+	sta adr_ecr_txt+1
+	lda #<t_m_de_passe_3+1
+	sta write_phrase+1
+	lda #>t_m_de_passe_3+1
 	sta write_phrase+2
 	jsr write_phrase	
 	jsr hit_release_key
@@ -526,6 +551,14 @@ suite_legat2
 	lda #>t_legat_3+1
 	sta write_phrase+2
 	jsr write_phrase	
+	ldx #$00
+	lda t_legat_4,x
+	sta adr_ecr_txt+1
+	lda #<t_legat_4+1
+	sta write_phrase+1
+	lda #>t_legat_4+1
+	sta write_phrase+2
+	jsr write_phrase		
 	jsr hit_release_key
 	jsr eff_text
 	rts
@@ -831,14 +864,14 @@ why_no_scoll
 .(
 		lda tuile_courante
 		cmp #$52	;portail 1 vous n'avez pas clef_1
-		bne chck_wns_56
+		bne chck_wns_58
 		jsr no_pasaran
 		rts
-chck_wns_56		
-		cmp #$56	; garde port vous n'avez pas laissez_passer port
-		bne chck_wns_58
-		jsr port_garde_nsc
-		rts	
+; chck_wns_56		
+; 		cmp #$56	; garde port vous n'avez pas laissez_passer port
+; 		bne chck_wns_58
+; 		jsr port_garde_nsc
+; 		rts	
 chck_wns_58		
 		cmp #$58	; garde vousn 'avez pas mot de pass
 		bne chck_wns_53
@@ -872,27 +905,27 @@ garde_nsc
 	jsr eff_text	
 	rts
 ;-------------------------------------	
-port_garde_nsc	
-	ldx #$00
-	lda t_port_guard_1,x
-	sta adr_ecr_txt+1
-	lda #<t_port_guard_1+1
-	sta write_phrase+1
-	lda #>t_port_guard_1+1
-	sta write_phrase+2	
-	jsr write_phrase
+; port_garde_nsc	
+; 	ldx #$00
+; 	lda t_port_guard_1,x
+; 	sta adr_ecr_txt+1
+; 	lda #<t_port_guard_1+1
+; 	sta write_phrase+1
+; 	lda #>t_port_guard_1+1
+; 	sta write_phrase+2	
+; 	jsr write_phrase
 	
-	ldx #$00
-	lda t_port_guard_2,x
-	sta adr_ecr_txt+1
-	lda #<t_port_guard_2+1
-	sta write_phrase+1
-	lda #>t_port_guard_2+1
-	sta write_phrase+2	
-	jsr write_phrase
-	jsr hit_key
-	jsr eff_text
-	rts			
+; 	ldx #$00
+; 	lda t_port_guard_2,x
+; 	sta adr_ecr_txt+1
+; 	lda #<t_port_guard_2+1
+; 	sta write_phrase+1
+; 	lda #>t_port_guard_2+1
+; 	sta write_phrase+2	
+; 	jsr write_phrase
+; 	jsr hit_key
+; 	jsr eff_text
+; 	rts			
 .)
 ;-------------------------------------
 no_pasaran
@@ -1333,7 +1366,7 @@ t_port_guard_3
 ; ------------------------------------	
 t_m_de_passe_1
 	.byt $90
-	.asc "The druid recognizes one of you as a fellow",0
+	.asc "The druid hails on of you as a fellow",0
 t_m_de_passe_2	
 	.byt $b9	
 	.asc "druid. He teaches you a spell to cross",0
