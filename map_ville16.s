@@ -1366,7 +1366,7 @@ t_port_guard_3
 ; ------------------------------------	
 t_m_de_passe_1
 	.byt $90
-	.asc "The druid hails on of you as a fellow",0
+	.asc "The druid hails one of you as a fellow",0
 t_m_de_passe_2	
 	.byt $b9	
 	.asc "druid. He teaches you a spell to cross",0
