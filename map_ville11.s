@@ -728,7 +728,7 @@ quais_a_bateau
 	sta write_phrase+2	
 	jsr write_phrase
 	jsr hit_key
-	inc _team_ligne_hg_map     ; 1 au sud
+	; A MODIFIER POUR METTRE EN MER ??? inc _team_ligne_hg_map     ; 1 au sud
 	jsr retour_map
 	jsr eff_text
 	rts	

@@ -209,7 +209,9 @@ sortie_scroll_direct
 ;-----------------------------------------------------------------------------
 tuile_speciale
 		cmp#$51
-		bmi no_scroll
+		bpl tuile_speciale_suite
+		jmp no_scroll
+tuile_speciale_suite		
 		cmp #$52				; have you the right key for gate 1?
 ;		bmi no_scroll
 		bne chck_54
@@ -220,7 +222,7 @@ tuile_speciale
 chck_54		; clef_1
 		lda tuile_courante
 		cmp #$54
-		bne chck_58
+		bne chck_56
 		lda #TRUE
 		sta on_a_clef_1					; met à 1 drapeau clef 1
 		ldx #VILLE
@@ -228,6 +230,14 @@ chck_54		; clef_1
 		ora #1
 		sta _team_cles,x
 		bne around_sortie
+chck_56							; a port  guard ask for laissez-passer
+		lda tuile_courante
+		cmp #$56				; 
+		bne chck_58
+		lda laisser_passer
+		bne around_sortie		; test:   $1b =1 => on a laissez-passer port	=> scroll et/ou delplacement autorisés
+		jsr why_no_scoll		
+		jmp no_scroll			; branchement forcé par sortie sp précédent	
 chck_58		; a guard ask for pass word
 		lda tuile_courante
 		cmp #$58				;
@@ -261,11 +271,13 @@ chck_55		; clef_2
 chck_53		; have you the rigth key for gate 2?
 		lda tuile_courante
 		cmp #$53
-		bne around_sortie
+		bne chck_53_suite
 		lda on_a_clef_2
-		bne around_sortie		; test: $19 =1 => on a la clef_2	=> scroll et/ou delplacement autorisés
+		bne chck_53_suite		; test: $19 =1 => on a la clef_2	=> scroll et/ou delplacement autorisés
 		jsr why_no_scoll
-		beq no_scroll			; branchement forcé par sortie sp précédent
+		jmp no_scroll			; branchement forcé par sortie sp précédent
+chck_53_suite
+		jmp around_sortie
 no_scroll
 		lda #TRUE
 		sta scroll_est_interdit				;mets à 1 drapeau scroll interdit (pour une boucle, dans la direction demandée)
@@ -348,7 +360,7 @@ key_1
 	beq suite_clef
 	cmp #$55				; valeur tuile clef_2
 	beq suite_clef	
-	jmp _mot_de_passe
+	jmp port_guard
 suite_clef
 	jsr eff_tuile_spe	
 	ldx #$00
@@ -379,6 +391,34 @@ suite_clef
 	jsr write_phrase
 	jsr hit_release_key
 	jsr eff_text
+;-------------------------------------------------------------
+port_guard
+	lda tuile_sous_pos_perso
+	cmp #$56				; valeur tuile pour garde du port militaire
+	beq suite_port_guard
+	jmp _mot_de_passe
+suite_port_guard
+	jsr eff_tuile_spe
+	ldx #$00
+	lda t_port_guard_3,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_3+1
+	sta write_phrase+1
+	lda #>t_port_guard_3+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #$00
+	lda t_port_guard_4,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_4+1
+	sta write_phrase+1
+	lda #>t_port_guard_4+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text		
+	rts	
 ;-------------------------------------------------------------
 _mot_de_passe
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
@@ -488,20 +528,6 @@ suite_legat2
 	jsr write_phrase	
 	jsr hit_release_key
 	jsr eff_text
-	; on ajoute 20000 ses = 4e20 en hex 
-	clc
-	lda _character_ri
-	adc #$20
-	sta _character_ri
-	lda _character_ri+1
-	adc #$4e
-	sta _character_ri+1
-	bcs overflow
-	rts
-overflow ; on met le max
-	lda #$ff
-	sta _character_ri
-	sta _character_ri+1
 	rts
 ;-------------------------------------------------	
 entrance_
@@ -626,7 +652,7 @@ taberna_
 bazar_
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
 	cmp #$5f				; valeur Bazar
-	bne coffre_
+	bne vente_bateau_
 	sta type_boutique
 	ldx #$00
 	lda t_bazar_1,x
@@ -640,6 +666,72 @@ bazar_
 	jsr hit_key
 	jsr gestion_boutiques
 	jsr eff_text	
+;-------------------------------------------------	
+vente_bateau_
+	lda tuile_sous_pos_perso
+	cmp #$60				; valeur boutique vente bateau
+	bne quais_
+	sta type_boutique
+	ldx #$00
+	lda t_vente_bateau_1,x
+	sta adr_ecr_txt+1
+	lda #<t_vente_bateau_1+1
+	sta write_phrase+1
+	lda #>t_vente_bateau_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr do_you_enter
+	jsr hit_key
+	jsr gestion_boutiques
+	jsr eff_text
+;-------------------------------------------------	
+quais_
+	lda tuile_sous_pos_perso
+	cmp #$61				; valeur quai embarquement
+	bne coffre_
+	lda a_un_bateau
+	bne quais_a_bateau
+	ldx #$00
+	lda t_quais_1,x
+	sta adr_ecr_txt+1
+	lda #<t_quais_1+1
+	sta write_phrase+1
+	lda #>t_quais_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	ldx #$00
+	lda t_quais_2,x
+	sta adr_ecr_txt+1
+	lda #<t_quais_2+1
+	sta write_phrase+1
+	lda #>t_quais_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+	rts
+quais_a_bateau
+	ldx #$00
+	lda t_quais_3,x
+	sta adr_ecr_txt+1
+	lda #<t_quais_3+1
+	sta write_phrase+1
+	lda #>t_quais_3+1
+	sta write_phrase+2	
+	jsr write_phrase
+	ldx #$00
+	lda t_quais_4,x
+	sta adr_ecr_txt+1
+	lda #<t_quais_4+1
+	sta write_phrase+1
+	lda #>t_quais_4+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	; A MODIFIER POUR METTRE EN MER ??? inc _team_ligne_hg_map     ; 1 au sud
+	jsr retour_map
+	jsr eff_text
+	rts
 ;-------------------------------------------------
 coffre_
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
@@ -666,7 +758,7 @@ suite_coffre
 	jsr hit_key
 	lda direction_scroll
 	cmp #$86
-	bne sk_ef
+	bne fin_txt
 	; inc nb_coffres_non_ouverts
 	; ajout d'une somme aléatoire
 	jsr _random
@@ -739,9 +831,14 @@ why_no_scoll
 .(
 		lda tuile_courante
 		cmp #$52	;portail 1 vous n'avez pas clef_1
-		bne chck_wns_58
+		bne chck_wns_56
 		jsr no_pasaran
 		rts
+chck_wns_56		
+		cmp #$56	; garde port vous n'avez pas laissez_passer port
+		bne chck_wns_58
+		jsr port_garde_nsc
+		rts	
 chck_wns_58		
 		cmp #$58	; garde vousn 'avez pas mot de pass
 		bne chck_wns_53
@@ -774,6 +871,28 @@ garde_nsc
 	jsr hit_key
 	jsr eff_text	
 	rts
+;-------------------------------------	
+port_garde_nsc	
+	ldx #$00
+	lda t_port_guard_1,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_1+1
+	sta write_phrase+1
+	lda #>t_port_guard_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #$00
+	lda t_port_guard_2,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_2+1
+	sta write_phrase+1
+	lda #>t_port_guard_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+	rts			
 .)
 ;-------------------------------------
 no_pasaran
@@ -854,11 +973,11 @@ _L01
 _L02
 	.byt $1d,$1d,$13,$02,$01,$02,$01,$02,$01,$03,$03,$03,$04,$00,$13,$03,$04,$00,$13,$03,$03,$03,$03,$03,$03,$04,$00,$04,$00,$12
 _L03
-	.byt $1d,$41,$12,$00,$00,$00,$00,$00,$00,$00,$00,$00,$12,$00,$12,$00,$12,$00,$12,$14,$06,$0e,$14,$00,$00,$12,$00,$12,$63,$05
+	.byt $1d,$41,$12,$00,$00,$00,$00,$00,$00,$00,$00,$00,$12,$00,$12,$00,$12,$00,$12,$14,$06,$0e,$14,$00,$55,$12,$00,$12,$63,$05
 _L04
 	.byt $1d,$41,$11,$61,$00,$00,$00,$00,$13,$53,$03,$03,$12,$00,$05,$00,$12,$00,$12,$14,$0f,$10,$00,$00,$14,$13,$03,$13,$03,$04
 _L05
-	.byt $1d,$41,$3a,$3a,$3a,$3a,$3a,$3c,$12,$00,$00,$56,$12,$00,$00,$00,$12,$00,$12,$00,$00,$00,$00,$14,$14,$12,$00,$12,$00,$05
+	.byt $1d,$41,$3a,$3a,$3a,$3a,$3a,$3c,$12,$56,$00,$00,$12,$00,$00,$00,$12,$00,$12,$00,$00,$00,$00,$14,$14,$12,$00,$12,$00,$05
 _L06
 	.byt $1d,$1d,$41,$1d,$41,$1d,$41,$01,$03,$52,$45,$03,$11,$00,$04,$00,$12,$00,$01,$52,$03,$03,$03,$03,$03,$11,$00,$05,$00,$04
 _L07
