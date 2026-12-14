@@ -238,7 +238,7 @@ chck_58		; a guard ask for pass word
 		lda tuile_courante
 		cmp #$58				;
 		bne chck_57
-		lda mot_de_passe
+		lda laisser_passer
 		bne around_sortie		; test:   $1a =1 => on a mot de passe	=> scroll et/ou delplacement autorisés
 		jsr why_no_scoll
 		beq no_scroll			; branchement forcé par sortie sp précédent
@@ -426,8 +426,9 @@ suite_port_guard
 	// clé 1
 	ldx #VILLE
 	lda _team_cles,x
-	and #2
-	sta on_a_clef_2
+	ora #1
+	sta _team_cles,x
+	sta on_a_clef_1
 	jsr eff_text		
 	rts	
 ;-------------------------------------------------------------
