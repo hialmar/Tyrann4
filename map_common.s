@@ -463,6 +463,8 @@ lp_efface
 	sta $bfb8,x
 	dex
 	bne lp_efface
+	sta $BF90,x
+	sta $bfb8,x
 out_eff_text
 	lda #$0
 	rts
