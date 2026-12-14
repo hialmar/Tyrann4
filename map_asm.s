@@ -390,6 +390,8 @@ choix_perso
 		beq mer_bateau
 		cmp #1
 		beq mer_bateau
+		cmp #$65
+		beq mer_bateau
 		lda #FALSE
 		sta est_en_mer					; drapeau  à 0 : on n'est pas en mer
 		lda direction_scroll
@@ -837,6 +839,10 @@ return
 aff_text
 .(
 	lda tuile_sous_pos_perso			; valeur tuile sous perso
+	cmp #$65
+	bne suite_aff_text
+	jmp hadrian_wall
+suite_aff_text	
 	sec				; prépare retenue pour soustraction
 	sbc #$55		; la première ville est numéroté #$50 (la dernière : #$64)
 	bmi hadrian_wall	; si pas sur ville, test suivant
@@ -1058,7 +1064,7 @@ herb_
 
 	lda tuile_sous_pos_perso
 	cmp #$54				; valeur tuile montagne et plante mortelle
-	bne _kraken
+	bne _encre_poulpe
 	ldx #0
 	lda t_herb_1,x
 	sta adr_ecr_txt+1
@@ -1078,6 +1084,36 @@ herb_
 	jsr write_phrase
 	jsr hit_key
 	jsr eff_text
+	ldx #1
+	lda #1
+	sta _team_ingredients,x
+	rts
+
+_encre_poulpe
+	lda tuile_sous_pos_perso
+	cmp #$65				; valeur tuile encre poulpe
+	bne _kraken
+	ldx #0
+	lda t_poulpe_1,x
+	sta adr_ecr_txt+1
+	lda #<t_poulpe_1+1
+	sta write_phrase+1
+	lda #>t_poulpe_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	ldx #0
+	lda t_poulpe_2,x
+	sta adr_ecr_txt+1
+	lda #<t_poulpe_2+1
+	sta write_phrase+1
+	lda #>t_poulpe_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+	ldx #2
+	lda #1
+	sta _team_ingredients,x
 	rts
 
 _kraken
@@ -1618,7 +1654,7 @@ _L2a
 _L2b
 	.byt $00,$0A,$10,$10,$10,$10,$32,$50,$10,$26,$34,$10,$10,$28,$31,$61,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$01,$00,$01,$00
 _L2c
-	.byt $00,$04,$0B,$0B,$0F,$10,$10,$2F,$1A,$34,$10,$10,$10,$11,$14,$08,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$01,$00,$01,$00
+	.byt $00,$04,$0B,$0B,$0F,$10,$10,$2F,$1A,$34,$10,$10,$10,$11,$14,$08,$00,$01,$00,$01,$65,$01,$00,$01,$00,$01,$00,$01,$01,$00,$01,$00
 _L2d
 	.byt $01,$00,$00,$00,$00,$0F,$5B,$51,$10,$10,$10,$10,$14,$15,$0B,$05,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$01,$00,$01,$00
 _L2e
@@ -1867,8 +1903,8 @@ _t63
 		.byt $05,$06,$09,$0A	; ISCA DUMNONIORUM (Exeter)
 _t64
 		.byt $05,$06,$09,$0A	; EBLANA POLIS (Dublin)
-
-
+_t65
+		.byt $03,$01,$00,$01
 
 ptr_t ;(pointeurs t pour tuiles)
 
@@ -1888,7 +1924,7 @@ ptr_t ;(pointeurs t pour tuiles)
 	.byt <_t4E,>_t4E,<_t4F,>_t4F,<_t50,>_t50,<_t51,>_t51,<_t52,>_t52,<_t53,>_t53
 	.byt <_t54,>_t54,<_t55,>_t55,<_t56,>_t56,<_t57,>_t57,<_t58,>_t58,<_t59,>_t59
 	.byt <_t5A,>_t5A,<_t5B,>_t5B,<_t5C,>_t5C,<_t5D,>_t5D,<_t5E,>_t5E,<_t5F,>_t5F
-	.byt <_t60,>_t60,<_t61,>_t61,<_t62,>_t62,<_t63,>_t63,<_t64,>_t64
+	.byt <_t60,>_t60,<_t61,>_t61,<_t62,>_t62,<_t63,>_t63,<_t64,>_t64,<_t65,>_t65
 
 
 ; -----------------------------------------------
@@ -2505,7 +2541,14 @@ t_herb_1
 	.asc "You find Aconitum napellus;",0
 t_herb_2
 	.byt $c5
-	.asc "do you pick it?",0
+	.asc "You save some.",0
+;--------------------------------------------------------------
+t_poulpe_1
+	.byt $97
+	.asc "You fish some Polypi.",0
+t_poulpe_2
+	.byt $c5
+	.asc "You save some ink.",0
 ;--------------------------------------------------------------
 t_kraken_1
 	.byt $94
