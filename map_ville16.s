@@ -426,8 +426,8 @@ suite_port_guard
 	// clé 1
 	ldx #VILLE
 	lda _team_cles,x
-	and #1
-	sta on_a_clef_1
+	and #2
+	sta on_a_clef_2
 	jsr eff_text		
 	rts	
 ;-------------------------------------------------------------
