@@ -398,6 +398,29 @@ port_guard
 	beq suite_port_guard
 	jmp _mot_de_passe
 suite_port_guard
+	lda laisser_passer
+	bne laisser_passer_ok
+	ldx #$00
+	lda t_port_guard_1,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_1+1
+	sta write_phrase+1
+	lda #>t_port_guard_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #$00
+	lda t_port_guard_2,x
+	sta adr_ecr_txt+1
+	lda #<t_port_guard_2+1
+	sta write_phrase+1
+	lda #>t_port_guard_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+	rts
+laisser_passer_ok	
 	jsr eff_tuile_spe
 	ldx #$00
 	lda t_port_guard_3,x
@@ -417,7 +440,13 @@ suite_port_guard
 	sta write_phrase+2	
 	jsr write_phrase
 	jsr hit_key
-	jsr eff_text		
+	jsr eff_text	
+	lda #TRUE
+	sta on_a_clef_2			; met à 1 drapeau clef 2
+	ldx #VILLE
+	lda _team_cles,x
+	ora #2
+	sta _team_cles,x	
 	rts	
 ;-------------------------------------------------------------
 _mot_de_passe
@@ -831,14 +860,9 @@ why_no_scoll
 .(
 		lda tuile_courante
 		cmp #$52	;portail 1 vous n'avez pas clef_1
-		bne chck_wns_56
+		bne chck_wns_58
 		jsr no_pasaran
 		rts
-chck_wns_56		
-		cmp #$56	; garde port vous n'avez pas laissez_passer port
-		bne chck_wns_58
-		jsr port_garde_nsc
-		rts	
 chck_wns_58		
 		cmp #$58	; garde vousn 'avez pas mot de pass
 		bne chck_wns_53
@@ -973,11 +997,11 @@ _L01
 _L02
 	.byt $1d,$1d,$13,$02,$01,$02,$01,$02,$01,$03,$03,$03,$04,$00,$13,$03,$04,$00,$13,$03,$03,$03,$03,$03,$03,$04,$00,$04,$00,$12
 _L03
-	.byt $1d,$41,$12,$00,$00,$00,$00,$00,$00,$00,$00,$00,$12,$00,$12,$00,$12,$00,$12,$14,$06,$0e,$14,$00,$55,$12,$00,$12,$63,$05
+	.byt $1d,$41,$12,$00,$00,$00,$00,$00,$00,$00,$00,$00,$12,$00,$12,$00,$12,$00,$12,$14,$06,$0e,$14,$00,$00,$12,$00,$12,$63,$05
 _L04
 	.byt $1d,$41,$11,$61,$00,$00,$00,$00,$13,$53,$03,$03,$12,$00,$05,$00,$12,$00,$12,$14,$0f,$10,$00,$00,$14,$13,$03,$13,$03,$04
 _L05
-	.byt $1d,$41,$3a,$3a,$3a,$3a,$3a,$3c,$12,$56,$00,$00,$12,$00,$00,$00,$12,$00,$12,$00,$00,$00,$00,$14,$14,$12,$00,$12,$00,$05
+	.byt $1d,$41,$3a,$3a,$3a,$3a,$3a,$3c,$12,$00,$00,$56,$12,$00,$00,$00,$12,$00,$12,$00,$00,$00,$00,$14,$14,$12,$00,$12,$00,$05
 _L06
 	.byt $1d,$1d,$41,$1d,$41,$1d,$41,$01,$03,$52,$45,$03,$11,$00,$04,$00,$12,$00,$01,$52,$03,$03,$03,$03,$03,$11,$00,$05,$00,$04
 _L07
