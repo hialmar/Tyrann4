@@ -7,7 +7,7 @@
 IF "%OSDK%"=="" GOTO ErCfg
 
 :: Goto Camp
-:: Goto MapAsm
+Goto MapAsm
 :: Goto Ville1
 :: Goto Ville2
 :: Goto Ville3
@@ -19,7 +19,7 @@ IF "%OSDK%"=="" GOTO ErCfg
 :: Goto Ville9
 :: Goto Ville10
 :: Goto Ville11
-Goto Ville12
+:: Goto Ville12
 :: Goto Ville13
 :: Goto Ville14
 :: Goto Ville15
