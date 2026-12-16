@@ -222,7 +222,7 @@ tuile_speciale_suite
 chck_54		; clef_1
 		lda tuile_courante
 		cmp #$54
-		bne chck_56
+		bne chck_58
 		lda #TRUE
 		sta on_a_clef_1					; met à 1 drapeau clef 1
 		ldx #VILLE
@@ -230,14 +230,6 @@ chck_54		; clef_1
 		ora #1
 		sta _team_cles,x
 		bne around_sortie
-chck_56							; a port  guard ask for laissez-passer
-		lda tuile_courante
-		cmp #$56				; 
-		bne chck_58
-		lda laisser_passer
-		bne around_sortie		; test:   $1b =1 => on a laissez-passer port	=> scroll et/ou delplacement autorisés
-		jsr why_no_scoll		
-		jmp no_scroll			; branchement forcé par sortie sp précédent	
 chck_58		; a guard ask for pass word
 		lda tuile_courante
 		cmp #$58				;
@@ -894,29 +886,7 @@ garde_nsc
 	jsr write_phrase	
 	jsr hit_key
 	jsr eff_text	
-	rts
-;-------------------------------------	
-port_garde_nsc	
-	ldx #$00
-	lda t_port_guard_1,x
-	sta adr_ecr_txt+1
-	lda #<t_port_guard_1+1
-	sta write_phrase+1
-	lda #>t_port_guard_1+1
-	sta write_phrase+2	
-	jsr write_phrase
-	
-	ldx #$00
-	lda t_port_guard_2,x
-	sta adr_ecr_txt+1
-	lda #<t_port_guard_2+1
-	sta write_phrase+1
-	lda #>t_port_guard_2+1
-	sta write_phrase+2	
-	jsr write_phrase
-	jsr hit_key
-	jsr eff_text
-	rts			
+	rts	
 .)
 ;-------------------------------------
 no_pasaran
