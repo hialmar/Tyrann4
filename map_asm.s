@@ -977,6 +977,12 @@ druid_hut
 	beq suite_dh
 	jmp herb_
 suite_dh	
+	ldx #0
+	lda _team_ingredients,x
+	cmp #3
+	bne suite_dh2
+	rts
+suite_dh2
 	jsr aff_druid
 	ldx #0
 	lda t_druid_hut_1,x
@@ -997,7 +1003,26 @@ suite_dh
 	jsr write_phrase
 	jsr hit_key
 	jsr eff_text
-	
+
+druid_hut_level
+	; check level of the druid
+	ldx #0
+druid_hut_level_loop1	
+	lda _character_cp,x
+	cmp #4
+	beq druid_hut_level_loop2
+	inx
+	cpx #6
+	bne druid_hut_level_loop1
+	jmp druid_hut_level_loop3
+druid_hut_level_loop2
+	lda _character_ni,x
+	cmp #5
+	beq druid_hut_ingredients
+	inx
+	cpx #6
+	bne druid_hut_level_loop1
+druid_hut_level_loop3
 	ldx #0
 	lda t_druid_hut_3,x
 	sta adr_ecr_txt+1
@@ -1017,7 +1042,24 @@ suite_dh
 	jsr write_phrase	
 	jsr hit_key
 	jsr eff_text
-	
+	rts
+
+druid_hut_ingredients
+
+	; check ingredients
+	ldx #1
+druid_hut_ig_loop1
+	lda _team_ingredients,x
+	cmp #1
+	bne druid_print_ingredients
+	inx
+	cpx #6
+	bne druid_hut_ig_loop1
+	jmp druid_hut_chk_done
+
+druid_print_ingredients
+	jmp druid_hut_chk_done
+druid_hut_ingredients2
 	ldx #$00
 	lda t_druid_hut_5,x
 	sta adr_ecr_txt+1
@@ -1038,6 +1080,12 @@ suite_dh
 	jsr hit_key
 	jsr eff_text	
 	
+	ldy #0
+	ldx #1
+	lda _team_ingredients,x
+	bne druid_hut_skip_flower
+
+
 	ldx #0
 	lda t_druid_hut_7,x
 	sta adr_ecr_txt+1
@@ -1046,7 +1094,12 @@ suite_dh
 	lda #>t_druid_hut_7+1
 	sta write_phrase+2	
 	jsr write_phrase		
-	
+	iny
+druid_hut_skip_flower	
+	ldx #2
+	lda _team_ingredients,x
+	bne druid_hut_skip_ink
+
 	ldx #0
 	lda t_druid_hut_8,x
 	sta adr_ecr_txt+1
@@ -1054,9 +1107,101 @@ suite_dh
 	sta write_phrase+1
 	lda #>t_druid_hut_8+1
 	sta write_phrase+2	
+	jsr write_phrase
+	iny
+druid_hut_skip_ink	
+	cpy #0
+	beq druid_hut_skip_eff1
+	jsr hit_key
+	jsr eff_text
+druid_hut_skip_eff1
+	ldy #0
+	ldx #3
+	lda _team_ingredients,x
+	bne druid_hut_skip_powder
+
+	ldx #0
+	lda t_druid_hut_9,x
+	sta adr_ecr_txt+1
+	lda #<t_druid_hut_9+1
+	sta write_phrase+1
+	lda #>t_druid_hut_9+1
+	sta write_phrase+2	
+	jsr write_phrase	
+	iny	
+druid_hut_skip_powder
+	ldx #4
+	lda _team_ingredients,x
+	cmp #1
+	beq druid_hut_skip_water
+
+	ldx #0
+	lda t_druid_hut_10,x
+	sta adr_ecr_txt+1
+	lda #<t_druid_hut_10+1
+	sta write_phrase+1
+	lda #>t_druid_hut_10+1
+	sta write_phrase+2	
+	jsr write_phrase	
+	iny	
+druid_hut_skip_water	
+	cpy #0
+	beq druid_hut_skip_eff2
+	jsr hit_key
+	jsr eff_text
+druid_hut_skip_eff2
+	ldy #0
+	ldx #5
+	lda _team_ingredients,x
+	bne druid_hut_skip_eggs
+	ldx #0
+	lda t_druid_hut_11,x
+	sta adr_ecr_txt+1
+	lda #<t_druid_hut_11+1
+	sta write_phrase+1
+	lda #>t_druid_hut_11+1
+	sta write_phrase+2	
+	jsr write_phrase		
+druid_hut_skip_eggs	
+	druid_hut_chk_over	
+	ldx #0
+	lda t_druid_hut_12,x
+	sta adr_ecr_txt+1
+	lda #<t_druid_hut_12+1
+	sta write_phrase+1
+	lda #>t_druid_hut_12+1
+	sta write_phrase+2	
 	jsr write_phrase		
 	jsr hit_key
 	jsr eff_text	
+	rts
+
+druid_hut_chk_done
+
+	ldx #0
+	lda t_druid_hut_13,x
+	sta adr_ecr_txt+1
+	lda #<t_druid_hut_13+1
+	sta write_phrase+1
+	lda #>t_druid_hut_13+1
+	sta write_phrase+2	
+	jsr write_phrase		
+	
+	ldx #0
+	lda t_druid_hut_14,x
+	sta adr_ecr_txt+1
+	lda #<t_druid_hut_14+1
+	sta write_phrase+1
+	lda #>t_druid_hut_14+1
+	sta write_phrase+2	
+	jsr write_phrase		
+	jsr hit_key
+	jsr eff_text	
+
+	ldx #0
+	lda #3
+	sta _team_ingredients,x
+
 	rts
 herb_
 
@@ -2528,16 +2673,34 @@ t_druid_hut_4
 	.asc "He refuses to open.",0
 t_druid_hut_5
 	.byt $93
-	.asc "He asks you for Aconitum napellus",0
+	.asc "He asks you for several ingredients",0
 t_druid_hut_6
 	.byt $bc
 	.asc "in exchange for his best spell.",0
 t_druid_hut_7
-	.byt $91
-	.asc "He thanks you for the Aconitum napellus",0
+	.byt $93
+	.asc "Aconitum napellus found in the Alps",0
 t_druid_hut_8
-	.byt $ba
-	.asc "and teaches you the KRAKENSLEEP spell",0
+	.byt $b9
+	.asc "Atramentum polypi found in Mare Nostrum",0
+t_druid_hut_9
+	.byt $91
+	.asc " Pulvis cornus tauri found in Hispania ",0
+t_druid_hut_10
+	.byt $b9
+	.asc " Aqua Agrippinensis found in Germania ",0	
+t_druid_hut_11
+	.byt $95
+	.asc "Ova sardinae found in Lusitania",0
+t_druid_hut_12
+	.byt $bd
+	.asc "Return with all the ingredients",0		
+t_druid_hut_13
+	.byt $93
+	.asc "The druid thanks you for everything",0
+t_druid_hut_14
+	.byt $b9
+	.asc "And teaches you the Kraken Sleep spell!",0			
 ;--------------------------------------------------------------
 
 t_herb_1
@@ -2548,7 +2711,7 @@ t_herb_2
 	.asc "You save some.",0
 ;--------------------------------------------------------------
 t_poulpe_1
-	.byt $97
+	.byt $9e
 	.asc "You fish some Polypi.",0
 t_poulpe_2
 	.byt $c5

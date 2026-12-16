@@ -24,7 +24,7 @@
 007a reg7 /Users/torguet/.wine/drive_c/Tyrann4/zp_crt.inc:32
 007c zp_compiler_save_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s:13
 0600 osdk_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s:18
-4f00 osdk_stack /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:17
+5100 osdk_stack /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:17
 0611 exitldx /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s:91
 0617 _main /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:101
 0611 _exit /Users/torguet/.wine/drive_c/OSDK_2_0/lib/header.s:90
@@ -66,18 +66,18 @@
 00c3 kraken_affiche /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:92
 0615 next_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:99
 0a59 SaveZeroPage /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:5
-47f2 _team_io_needed /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:99
-48b1 _load_t4_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:170
+49f2 _team_io_needed /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:99
+4ab1 _load_t4_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:170
 0c97 hires_et_atributs /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:643
 0c7c impl_car /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:621
 072f init_div_var /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:253
-1119 bandeau /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1184
+1224 bandeau /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1329
 063d main_loop /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:118
 0aed scrl_fenetre /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:121
-114e prt_nom_lieu /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1222
+1259 prt_nom_lieu /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1367
 07d6 aff_hero /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:339
 0e1d aff_text /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:837
-22f6 t_help_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2574
+24e2 t_help_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2737
 0c31 adr_ecr_txt /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:409
 0c2c write_phrase /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:405
 066c fin_temporisation /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:144
@@ -87,7 +87,7 @@
 06a0 sortie_main_fight /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:171
 06b1 sortie_main_stop /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:180
 0dbe wait_key /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:764
-1329 erase_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1547
+1434 erase_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1692
 08b8 chck_around /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:506
 0856 chck_bords /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:429
 0a71 chck_mvt_perso_fenetre /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:31
@@ -96,25 +96,25 @@
 06c3 _jump_to_next_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:192
 07bd ProgCombat /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:324
 07d1 ProgDir /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:332
-47df _team_x /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:53
-47e0 _team_y /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:55
-47e3 _team_boat /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:65
-48a4 _team_ligne_hg_map /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:129
-48a5 _team_rang_hg_map /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:130
-48a8 _team_tuile_perso_aff /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:133
-48a9 _team_index_perso /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:134
-48aa _team_direction_scroll /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:135
-48ab _team_tuile_sous_pos_perso /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:136
-48ac _team_numero_lieu /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:137
-48ad _team_sortie_victorieuse /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:138
-4dff _get /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:30
-4aba _save_t4_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:586
+49df _team_x /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:53
+49e0 _team_y /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:55
+49e3 _team_boat /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:65
+4aa4 _team_ligne_hg_map /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:129
+4aa5 _team_rang_hg_map /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:130
+4aa8 _team_tuile_perso_aff /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:133
+4aa9 _team_index_perso /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:134
+4aaa _team_direction_scroll /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:135
+4aab _team_tuile_sous_pos_perso /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:136
+4aac _team_numero_lieu /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:137
+4aad _team_sortie_victorieuse /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:138
+4fff _get /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:30
+4cba _save_t4_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:586
 0a65 RestoreZeroPage /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:16
-4dac _SwitchToCommand /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:109
-47ea _team_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:74
-47f3 _team_version /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:104
+4fac _SwitchToCommand /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:109
+49ea _team_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:74
+49f3 _team_version /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:104
 077b load_from_team /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:291
-47f0 _team_out /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:91
+49f0 _team_out /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:91
 07bc fin /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:320
 081d fin_aff_perso /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:380
 07e4 check_mer /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:348
@@ -164,17 +164,17 @@
 0b05 lp_L7 /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:135
 0b07 lp_C15 /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:137
 0b23 autre_ligne /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:153
-1a29 ptr_Lignes /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1674
+1b34 ptr_Lignes /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1819
 0b5e adr_ligne /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:205
 0b73 find_compsants /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:237
 0b8e aff__tuile /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:259
-1c91 ptr_t /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1913
+1d9c ptr_t /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2058
 0b85 adr_compo /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:248
 0b9f chck_68 /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:271
 0b94 aff_t /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:264
 0bc9 aff_demi_t /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:314
 0b9e pas_daff /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:269
-1337 tab_adr_hires /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1562
+1442 tab_adr_hires /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1707
 0bdd adr_screen_1 /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:336
 0be3 adr_screen_2 /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:340
 0bc5 skip_inc_ph /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:306
@@ -186,7 +186,7 @@
 0be0 adr_car_2 /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:338
 0bf5 skip_ret_1 /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:356
 0c03 end_maj_adr_ecr /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:363
-1a8b sous_tuile /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1688
+1b96 sous_tuile /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1833
 0c37 end_phrase /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:413
 0c3c hit_key /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:422
 0c43 ld_208 /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:427
@@ -196,9 +196,9 @@
 0c79 out_eff_text /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:468
 0c6a lp_efface /Users/torguet/.wine/drive_c/Tyrann4/map_common.s:461
 0c7e lp1_impl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:624
-1d5b dta_car_redef_p1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1938
+1e66 dta_car_redef_p1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2083
 0c8b lp2_impl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:631
-1e57 dta_car_redef_p2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2276
+1f62 dta_car_redef_p2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2421
 0dcb next_key_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:772
 0df5 end_key /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:803
 0dd1 next_key_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:776
@@ -209,13 +209,13 @@
 0def next_key_7 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:797
 0df8 gestion_ville /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:810
 0e17 return /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:828
-2053 ptr_v_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2490
+215e ptr_v_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2635
 0e26 suite_aff_text /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:843
 0ea6 hadrian_wall /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:900
 0e47 aff_text_suite /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:861
 0e31 tempo_demo /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:851
-22e4 t_tempo_demo_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2570
-1f7c ptr_v /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2450
+24d0 t_tempo_demo_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2733
+2087 ptr_v /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2595
 0e5e adr_nom_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:872
 0e65 lp_nom_v /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:876
 0e6a adr_ecr_nom /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:879
@@ -225,405 +225,429 @@
 0e80 suite_ask /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:893
 0eaf suite_hw /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:905
 0f48 druid_hut /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:974
-2073 t_h_wall_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2498
-2085 t_h_wall_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2501
-20a7 t_h_wall_3 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2504
-20c8 t_h_wall_4 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2507
-20d7 t_h_wall_5 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2510
-20f6 t_h_wall_6 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2513
+217e t_h_wall_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2643
+2190 t_h_wall_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2646
+21b2 t_h_wall_3 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2649
+21d3 t_h_wall_4 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2652
+21e2 t_h_wall_5 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2655
+2201 t_h_wall_6 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2658
 0f51 suite_dh /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:979
-1015 herb_ /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1061
-12ce aff_druid /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1469
-210f t_druid_hut_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2517
-2133 t_druid_hut_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2520
-214e t_druid_hut_3 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2523
-216e t_druid_hut_4 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2526
-2183 t_druid_hut_5 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2529
-21a6 t_druid_hut_6 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2532
-21c7 t_druid_hut_7 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2535
-21f0 t_druid_hut_8 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2538
-105a _encre_poulpe /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1093
-47e4 _team_ingredients /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:71
-2217 t_herb_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2543
-2234 t_herb_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2546
-10a3 _kraken /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1125
-2244 t_poulpe_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2550
-225b t_poulpe_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2553
-10ab test_nord /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1130
-1118 fin_txt /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1176
-12bc aff_kraken /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1455
-226f t_kraken_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2557
-2292 t_kraken_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2560
-22b1 t_kraken_3 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2563
-22d1 t_kraken_4 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2566
-1132 ini_adr_dta_bd /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1202
-111e ad_dta_bandeau /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1188
-1131 end_af_bd /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1198
-1125 ad_ec_bd /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1192
-1147 maj_adr_bd /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1213
-2312 dta_bandeau /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2579
-11db det_index /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1305
-1170 fin_ptr_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1243
-118e ini_adr_dta_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1264
-1288 eff_nom /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1418
-115d nb_ligne /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1230
-115f prt_lign /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1232
-1161 ad_dta_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1234
-1164 ad_ec_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1236
-1171 maj_adr_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1247
-117f sk_ret1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1254
-118d sk_ret2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1261
-2b83 ptr_dta_lieux /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2636
-11d7 get_value /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1299
-11d1 fin_ini_adnl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1295
-11e5 traite_mer /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1311
-1213 traite_terre /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1341
-1203 test_mare_germa /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1329
-11f4 test_m_nostrum_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1320
-1210 test_mare_exter /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1337
-1215 test_germania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1343
-124c test_gallia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1378
-1222 test_hibernia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1351
-1231 test_caledonia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1360
-123a test_britania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1366
-1249 test_brit_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1375
-1266 test_lusitania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1394
-1263 case_gallia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1391
-1275 test_hispania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1403
-1282 last_case_b /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1411
-1285 last_case_g /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1414
-12b1 ini_ad_v /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1445
-128f nb_l_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1422
-1291 nb_c_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1424
-129f end_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1432
-12a0 maj_ad_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1434
-12af end_maj_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1442
-12c3 init_adr_data_krak /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1461
-12e0 aff_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1483
-3543 dta_kraken /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2848
-131f adr_dta_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1535
-12d5 init_adr_data_druid /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1475
-3ddb dta_druid /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2933
-12f4 init_adr_ecr_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1499
-12e5 main_loop_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1487
-131d trans_1_ligne_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1532
-12ff mise_a_jour_adr_ecr_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1507
-130e mise_a_jour_adr_data_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1519
-1322 adr_ecr_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1537
-130d fin_maj_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1514
-131c fin_maj_data_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1527
-1336 end_era_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1555
-1409 _L00 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1574
-1429 _L01 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1576
-1449 _L02 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1578
-1469 _L03 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1580
-1489 _L04 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1582
-14a9 _L05 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1584
-14c9 _L06 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1586
-14e9 _L07 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1588
-1509 _L08 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1590
-1529 _L09 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1592
-1549 _L0a /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1594
-1569 _L0b /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1596
-1589 _L0c /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1598
-15a9 _L0d /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1600
-15c9 _L0e /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1602
-15e9 _L0f /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1604
-1609 _L10 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1606
-1629 _L11 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1608
-1649 _L12 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1610
-1669 _L13 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1612
-1689 _L14 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1614
-16a9 _L15 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1616
-16c9 _L16 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1618
-16e9 _L17 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1620
-1709 _L18 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1622
-1729 _L19 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1624
-1749 _L1a /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1626
-1769 _L1b /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1628
-1789 _L1c /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1630
-17a9 _L1d /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1632
-17c9 _L1e /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1634
-17e9 _L1f /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1636
-1809 _L20 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1638
-1829 _L21 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1640
-1849 _L22 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1642
-1869 _L23 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1644
-1889 _L24 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1646
-18a9 _L25 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1648
-18c9 _L26 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1650
-18e9 _L27 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1652
-1909 _L28 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1654
-1929 _L29 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1656
-1949 _L2a /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1658
-1969 _L2b /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1660
-1989 _L2c /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1662
-19a9 _L2d /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1664
-19c9 _L2e /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1666
-19e9 _L2f /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1668
-1a09 _L30 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1670
-1afd _t00 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1703
-1b01 _t01 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1705
-1b05 _t02 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1707
-1b09 _t03 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1709
-1b0d _t04 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1711
-1b11 _t05 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1713
-1b15 _t06 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1715
-1b19 _t07 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1717
-1b1d _t08 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1719
-1b21 _t09 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1721
-1b25 _t0A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1723
-1b29 _t0B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1725
-1b2d _t0C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1727
-1b31 _t0D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1729
-1b35 _t0E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1731
-1b39 _t0F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1733
-1b3d _t10 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1735
-1b41 _t11 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1737
-1b45 _t12 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1739
-1b49 _t13 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1741
-1b4d _t14 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1743
-1b51 _t15 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1745
-1b55 _t16 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1747
-1b59 _t17 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1749
-1b5d _t18 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1751
-1b61 _t19 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1753
-1b65 _t1A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1755
-1b69 _t1B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1757
-1b6d _t1C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1759
-1b71 _t1D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1761
-1b75 _t1E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1763
-1b79 _t1F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1765
-1b7d _t20 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1767
-1b81 _t21 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1769
-1b85 _t22 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1771
-1b89 _t23 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1773
-1b8d _t24 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1775
-1b91 _t25 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1777
-1b95 _t26 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1779
-1b99 _t27 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1781
-1b9d _t28 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1783
-1ba1 _t29 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1785
-1ba5 _t2A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1787
-1ba9 _t2B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1789
-1bad _t2C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1791
-1bb1 _t2D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1793
-1bb5 _t2E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1795
-1bb9 _t2F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1797
-1bbd _t30 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1799
-1bc1 _t31 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1801
-1bc5 _t32 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1803
-1bc9 _t33 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1805
-1bcd _t34 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1807
-1bd1 _t35 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1809
-1bd5 _t36 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1811
-1bd9 _t37 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1813
-1bdd _t38 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1815
-1be1 _t39 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1817
-1be5 _t3A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1819
-1be9 _t3B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1821
-1bed _t3C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1823
-1bf1 _t3D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1825
-1bf5 _t3E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1827
-1bf9 _t3F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1829
-1bfd _t40 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1831
-1c01 _t41 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1833
-1c05 _t42 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1835
-1c09 _t43 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1837
-1c0d _t44 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1839
-1c11 _t45 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1841
-1c15 _t46 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1843
-1c19 _t47 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1845
-1c1d _t48 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1847
-1c21 _t49 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1849
-1c25 _t4A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1851
-1c29 _t4B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1853
-1c2d _t4C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1855
-1c31 _t4D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1857
-1c35 _t4E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1859
-1c39 _t4F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1861
-1c3d _t50 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1863
-1c41 _t51 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1865
-1c45 _t52 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1867
-1c49 _t53 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1873
-1c4d _t54 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1875
-1c51 _t55 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1877
-1c55 _t56 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1882
-1c59 _t57 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1884
-1c5d _t58 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1886
-1c61 _t59 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1888
-1c65 _t5A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1890
-1c69 _t5B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1892
-1c6d _t5C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1894
-1c71 _t5D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1896
-1c75 _t5E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1898
-1c79 _t5F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1900
-1c7d _t60 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1902
-1c81 _t61 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1904
-1c85 _t62 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1906
-1c89 _t63 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1908
-1c8d _t64 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1910
-1eb1 v_00 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2401
-1ebc v_01 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2404
-1ec7 v_02 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2407
-1ed3 v_03 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2410
-1edd v_04 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2413
-1ee9 v_05 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2416
-1ef2 v_06 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2419
-1efa v_07 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2422
-1f07 v_08 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2425
-1f13 v_09 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2428
-1f23 v_0A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2431
-1f39 v_0B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2434
-1f46 v_0C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2437
-1f56 v_0D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2440
-1f60 v_0E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2443
-1f73 v_0F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2446
-1f9c v_00_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2457
-1fa7 v_01_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2459
-1fb2 v_02_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2461
-1fbd v_03_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2463
-1fc8 v_04_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2465
-1fd3 v_05_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2467
-1fde v_06_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2469
-1fe9 v_07_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2471
-1ff4 v_08_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2473
-1fff v_09_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2475
-200b v_0A_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2477
-2017 v_0B_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2479
-2023 v_0C_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2481
-202f v_0D_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2483
-203b v_0E_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2485
-2047 v_0F_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2487
-2b97 d_gallia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2650
-2c18 d_hispania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2669
-2d17 d_lusitania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2692
-2dec d_britania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2711
-2ea5 d_Germania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2731
-2f7a d_caledonia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2750
-304f d_hibernia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2769
-30fb d_Mare_n /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2787
-321c d_Mare_e /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2804
-3364 d_Mare_g /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2822
-4700 _character_name /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:8
-4760 _character_ri /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:11
-476c _character_cp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:13
-4772 _character_mp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:15
-4778 _character_cc /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:17
-477e _character_ct /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:19
-4784 _character_fo /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:21
-478a _character_ag /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:23
-4790 _character_in /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:25
-4796 _character_fm /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:27
-479c _character_pv /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:29
-47a2 _character_et /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:31
-47a8 _character_ok /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:33
-47ae _character_ni /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:35
-47b4 _character_xp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:37
-47c0 _character_wr /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:39
-47c6 _character_wl /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:41
-47cc _character_pt /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:43
-47d2 _character_ca /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:45
-47d8 _character_bt /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:47
-47de _team_s /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:51
-47e1 _team_boussole /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:60
-47e2 _team_filet /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:62
-47eb _team_dedans /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:79
-47ec _team_tl /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:82
-47ed _team_np /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:84
-47ee _team_nf /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:86
-47ef _team_pm /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:88
-47f1 _team_ca /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:94
-4800 _character_sad /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:110
-4830 _character_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:112
-4860 _team_cles /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:118
-4880 _team_x_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:120
-4881 _team_y_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:121
-4882 _team_tuile_perso_aff_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:122
-4883 _team_index_perso_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:123
-4884 _team_combats_coffres /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:127
-48a6 _team_ligne_hg_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:131
-48a7 _team_rang_hg_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:132
-48ae _team_tuile_sous_pos_perso_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:139
-48af _team_numero_lieu_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:140
-48b0 _team_end /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:141
-4ccc t_load_wait_1 /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:968
-4900 skip_load /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:220
-4d0f t_team_filemane /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:978
-4d67 _DiscLoad /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:60
-4ce4 t_io_error_1 /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:971
-493c read_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:274
-4aa6 get_next_byte /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:545
-4945 loop_read_write_name /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:281
-4965 read_name_over /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:303
-495d loop_skip_rest_of_name /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:296
-4a0c read_sad /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:398
-4a22 read_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:418
-4a33 skip_load_save_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:434
-4a48 end_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:448
-4a5c read_cles /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:466
-4a69 read_ingredients /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:485
-4a76 read_combats_coffres /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:499
-4aaf fin /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:552
-4ab0 put_next_byte /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:560
-4ab9 fin /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:567
-4cf8 t_save_wait_1 /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:974
-4b1f write_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:660
-4b25 loop_compute_namelen /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:665
-4b3c loop_write_name /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:681
-4b4b loop_skip_remaining /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:689
-4b57 read_name_over /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:696
-4bef write_sad /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:778
-4c05 write_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:798
-4c16 skip_save_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:814
-4c2b end_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:828
-4c3f write_cles /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:846
-4c4c write_ingredients /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:865
-4c59 write_combats_coffres /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:879
-4ccb skip_save /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:962
-4d1e _DiscSave /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:17
-4d18 _SPStorage /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:8
-4d19 _BackupSP /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:10
-4d85 _Sedoric /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:81
-4d91 sedoricloop1 /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:91
-4db8 sedoricloop2 /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:119
-4dd1 _hires /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:8
-4dd4 _text /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:9
-4dd7 _ping /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:10
-4dda _shoot /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:11
-4ddd _zap /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:12
-4de0 _explode /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:13
-4de3 _kbdclick1 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:14
-4de6 _kbdclick2 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:15
-4de9 _cls /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:16
-4dec _lores0 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:17
-4def _lores1 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:18
-4df2 _key /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:21
-4dfa key001 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:25
-4e26 grexit2 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/ggeneral.s:25
-4e07 getXparm /Users/torguet/.wine/drive_c/OSDK_2_0/lib/ggeneral.s:4
-4e10 getXloop /Users/torguet/.wine/drive_c/OSDK_2_0/lib/ggeneral.s:9
-4e23 grexit /Users/torguet/.wine/drive_c/OSDK_2_0/lib/ggeneral.s:23
-4e2a TableBit /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:1
-4e32 calculXY /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:6
-4e3c _SetBit /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:20
-4e4c _SetBitInternal /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:32
-4e57 _InvertBit /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:42
-4e67 _InvertBitInternal /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:54
-4e72 _TestBit /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:64
-4e82 _TestBitInternal /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:76
-5000 osdk_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:22
+1120 herb_ /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1206
+49e4 _team_ingredients /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:71
+0f5b suite_dh2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:985
+13d9 aff_druid /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1614
+221a t_druid_hut_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2662
+223e t_druid_hut_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2665
+0f8e druid_hut_level /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1007
+0f90 druid_hut_level_loop1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1010
+496c _character_cp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:13
+0f9f druid_hut_level_loop2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1018
+0fab druid_hut_level_loop3 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1025
+49ae _character_ni /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:35
+0fdc druid_hut_ingredients /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1047
+2259 t_druid_hut_3 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2668
+2279 t_druid_hut_4 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2671
+0fde druid_hut_ig_loop1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1051
+0fed druid_print_ingredients /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1060
+10e8 druid_hut_chk_done /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1179
+0ff0 druid_hut_ingredients2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1062
+228e t_druid_hut_5 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2674
+22b3 t_druid_hut_6 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2677
+103f druid_hut_skip_flower /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1098
+22d4 t_druid_hut_7 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2680
+105c druid_hut_skip_ink /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1112
+22f9 t_druid_hut_8 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2683
+1066 druid_hut_skip_eff1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1117
+1085 druid_hut_skip_powder /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1132
+2322 t_druid_hut_9 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2686
+10a4 druid_hut_skip_water /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1147
+234b t_druid_hut_10 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2689
+10ae druid_hut_skip_eff2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1152
+10cc druid_hut_skip_eggs /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1165
+2373 t_druid_hut_11 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2692
+10cc druid_hut_chk_over /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1166
+2394 t_druid_hut_12 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2695
+23b5 t_druid_hut_13 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2698
+23da t_druid_hut_14 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2701
+1165 _encre_poulpe /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1238
+2403 t_herb_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2706
+2420 t_herb_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2709
+11ae _kraken /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1270
+2430 t_poulpe_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2713
+2447 t_poulpe_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2716
+11b6 test_nord /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1275
+1223 fin_txt /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1321
+13c7 aff_kraken /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1600
+245b t_kraken_1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2720
+247e t_kraken_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2723
+249d t_kraken_3 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2726
+24bd t_kraken_4 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2729
+123d ini_adr_dta_bd /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1347
+1229 ad_dta_bandeau /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1333
+123c end_af_bd /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1343
+1230 ad_ec_bd /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1337
+1252 maj_adr_bd /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1358
+24fe dta_bandeau /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2742
+12e6 det_index /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1450
+127b fin_ptr_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1388
+1299 ini_adr_dta_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1409
+1393 eff_nom /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1563
+1268 nb_ligne /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1375
+126a prt_lign /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1377
+126c ad_dta_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1379
+126f ad_ec_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1381
+127c maj_adr_nl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1392
+128a sk_ret1 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1399
+1298 sk_ret2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1406
+2d6f ptr_dta_lieux /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2799
+12e2 get_value /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1444
+12dc fin_ini_adnl /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1440
+12f0 traite_mer /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1456
+131e traite_terre /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1486
+130e test_mare_germa /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1474
+12ff test_m_nostrum_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1465
+131b test_mare_exter /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1482
+1320 test_germania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1488
+1357 test_gallia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1523
+132d test_hibernia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1496
+133c test_caledonia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1505
+1345 test_britania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1511
+1354 test_brit_2 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1520
+1371 test_lusitania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1539
+136e case_gallia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1536
+1380 test_hispania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1548
+138d last_case_b /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1556
+1390 last_case_g /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1559
+13bc ini_ad_v /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1590
+139a nb_l_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1567
+139c nb_c_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1569
+13aa end_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1577
+13ab maj_ad_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1579
+13ba end_maj_vide /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1587
+13ce init_adr_data_krak /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1606
+13eb aff_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1628
+372f dta_kraken /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:3011
+142a adr_dta_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1680
+13e0 init_adr_data_druid /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1620
+3fc7 dta_druid /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:3096
+13ff init_adr_ecr_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1644
+13f0 main_loop_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1632
+1428 trans_1_ligne_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1677
+140a mise_a_jour_adr_ecr_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1652
+1419 mise_a_jour_adr_data_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1664
+142d adr_ecr_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1682
+1418 fin_maj_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1659
+1427 fin_maj_data_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1672
+1441 end_era_meet /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1700
+1514 _L00 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1719
+1534 _L01 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1721
+1554 _L02 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1723
+1574 _L03 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1725
+1594 _L04 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1727
+15b4 _L05 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1729
+15d4 _L06 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1731
+15f4 _L07 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1733
+1614 _L08 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1735
+1634 _L09 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1737
+1654 _L0a /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1739
+1674 _L0b /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1741
+1694 _L0c /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1743
+16b4 _L0d /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1745
+16d4 _L0e /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1747
+16f4 _L0f /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1749
+1714 _L10 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1751
+1734 _L11 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1753
+1754 _L12 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1755
+1774 _L13 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1757
+1794 _L14 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1759
+17b4 _L15 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1761
+17d4 _L16 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1763
+17f4 _L17 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1765
+1814 _L18 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1767
+1834 _L19 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1769
+1854 _L1a /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1771
+1874 _L1b /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1773
+1894 _L1c /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1775
+18b4 _L1d /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1777
+18d4 _L1e /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1779
+18f4 _L1f /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1781
+1914 _L20 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1783
+1934 _L21 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1785
+1954 _L22 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1787
+1974 _L23 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1789
+1994 _L24 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1791
+19b4 _L25 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1793
+19d4 _L26 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1795
+19f4 _L27 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1797
+1a14 _L28 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1799
+1a34 _L29 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1801
+1a54 _L2a /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1803
+1a74 _L2b /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1805
+1a94 _L2c /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1807
+1ab4 _L2d /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1809
+1ad4 _L2e /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1811
+1af4 _L2f /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1813
+1b14 _L30 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1815
+1c08 _t00 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1848
+1c0c _t01 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1850
+1c10 _t02 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1852
+1c14 _t03 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1854
+1c18 _t04 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1856
+1c1c _t05 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1858
+1c20 _t06 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1860
+1c24 _t07 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1862
+1c28 _t08 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1864
+1c2c _t09 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1866
+1c30 _t0A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1868
+1c34 _t0B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1870
+1c38 _t0C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1872
+1c3c _t0D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1874
+1c40 _t0E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1876
+1c44 _t0F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1878
+1c48 _t10 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1880
+1c4c _t11 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1882
+1c50 _t12 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1884
+1c54 _t13 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1886
+1c58 _t14 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1888
+1c5c _t15 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1890
+1c60 _t16 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1892
+1c64 _t17 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1894
+1c68 _t18 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1896
+1c6c _t19 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1898
+1c70 _t1A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1900
+1c74 _t1B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1902
+1c78 _t1C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1904
+1c7c _t1D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1906
+1c80 _t1E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1908
+1c84 _t1F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1910
+1c88 _t20 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1912
+1c8c _t21 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1914
+1c90 _t22 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1916
+1c94 _t23 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1918
+1c98 _t24 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1920
+1c9c _t25 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1922
+1ca0 _t26 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1924
+1ca4 _t27 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1926
+1ca8 _t28 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1928
+1cac _t29 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1930
+1cb0 _t2A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1932
+1cb4 _t2B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1934
+1cb8 _t2C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1936
+1cbc _t2D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1938
+1cc0 _t2E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1940
+1cc4 _t2F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1942
+1cc8 _t30 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1944
+1ccc _t31 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1946
+1cd0 _t32 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1948
+1cd4 _t33 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1950
+1cd8 _t34 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1952
+1cdc _t35 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1954
+1ce0 _t36 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1956
+1ce4 _t37 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1958
+1ce8 _t38 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1960
+1cec _t39 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1962
+1cf0 _t3A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1964
+1cf4 _t3B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1966
+1cf8 _t3C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1968
+1cfc _t3D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1970
+1d00 _t3E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1972
+1d04 _t3F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1974
+1d08 _t40 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1976
+1d0c _t41 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1978
+1d10 _t42 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1980
+1d14 _t43 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1982
+1d18 _t44 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1984
+1d1c _t45 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1986
+1d20 _t46 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1988
+1d24 _t47 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1990
+1d28 _t48 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1992
+1d2c _t49 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1994
+1d30 _t4A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1996
+1d34 _t4B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:1998
+1d38 _t4C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2000
+1d3c _t4D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2002
+1d40 _t4E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2004
+1d44 _t4F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2006
+1d48 _t50 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2008
+1d4c _t51 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2010
+1d50 _t52 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2012
+1d54 _t53 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2018
+1d58 _t54 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2020
+1d5c _t55 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2022
+1d60 _t56 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2027
+1d64 _t57 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2029
+1d68 _t58 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2031
+1d6c _t59 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2033
+1d70 _t5A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2035
+1d74 _t5B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2037
+1d78 _t5C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2039
+1d7c _t5D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2041
+1d80 _t5E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2043
+1d84 _t5F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2045
+1d88 _t60 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2047
+1d8c _t61 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2049
+1d90 _t62 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2051
+1d94 _t63 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2053
+1d98 _t64 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2055
+1fbc v_00 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2546
+1fc7 v_01 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2549
+1fd2 v_02 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2552
+1fde v_03 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2555
+1fe8 v_04 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2558
+1ff4 v_05 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2561
+1ffd v_06 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2564
+2005 v_07 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2567
+2012 v_08 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2570
+201e v_09 /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2573
+202e v_0A /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2576
+2044 v_0B /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2579
+2051 v_0C /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2582
+2061 v_0D /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2585
+206b v_0E /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2588
+207e v_0F /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2591
+20a7 v_00_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2602
+20b2 v_01_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2604
+20bd v_02_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2606
+20c8 v_03_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2608
+20d3 v_04_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2610
+20de v_05_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2612
+20e9 v_06_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2614
+20f4 v_07_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2616
+20ff v_08_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2618
+210a v_09_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2620
+2116 v_0A_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2622
+2122 v_0B_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2624
+212e v_0C_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2626
+213a v_0D_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2628
+2146 v_0E_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2630
+2152 v_0F_prog /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2632
+2d83 d_gallia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2813
+2e04 d_hispania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2832
+2f03 d_lusitania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2855
+2fd8 d_britania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2874
+3091 d_Germania /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2894
+3166 d_caledonia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2913
+323b d_hibernia /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2932
+32e7 d_Mare_n /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2950
+3408 d_Mare_e /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2967
+3550 d_Mare_g /Users/torguet/.wine/drive_c/Tyrann4/map_asm.s:2985
+4900 _character_name /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:8
+4960 _character_ri /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:11
+4972 _character_mp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:15
+4978 _character_cc /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:17
+497e _character_ct /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:19
+4984 _character_fo /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:21
+498a _character_ag /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:23
+4990 _character_in /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:25
+4996 _character_fm /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:27
+499c _character_pv /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:29
+49a2 _character_et /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:31
+49a8 _character_ok /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:33
+49b4 _character_xp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:37
+49c0 _character_wr /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:39
+49c6 _character_wl /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:41
+49cc _character_pt /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:43
+49d2 _character_ca /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:45
+49d8 _character_bt /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:47
+49de _team_s /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:51
+49e1 _team_boussole /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:60
+49e2 _team_filet /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:62
+49eb _team_dedans /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:79
+49ec _team_tl /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:82
+49ed _team_np /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:84
+49ee _team_nf /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:86
+49ef _team_pm /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:88
+49f1 _team_ca /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:94
+4a00 _character_sad /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:110
+4a30 _character_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:112
+4a60 _team_cles /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:118
+4a80 _team_x_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:120
+4a81 _team_y_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:121
+4a82 _team_tuile_perso_aff_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:122
+4a83 _team_index_perso_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:123
+4a84 _team_combats_coffres /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:127
+4aa6 _team_ligne_hg_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:131
+4aa7 _team_rang_hg_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:132
+4aae _team_tuile_sous_pos_perso_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:139
+4aaf _team_numero_lieu_ville /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:140
+4ab0 _team_end /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:141
+4ecc t_load_wait_1 /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:968
+4b00 skip_load /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:220
+4f0f t_team_filemane /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:978
+4f67 _DiscLoad /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:60
+4ee4 t_io_error_1 /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:971
+4b3c read_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:274
+4ca6 get_next_byte /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:545
+4b45 loop_read_write_name /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:281
+4b65 read_name_over /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:303
+4b5d loop_skip_rest_of_name /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:296
+4c0c read_sad /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:398
+4c22 read_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:418
+4c33 skip_load_save_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:434
+4c48 end_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:448
+4c5c read_cles /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:466
+4c69 read_ingredients /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:485
+4c76 read_combats_coffres /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:499
+4caf fin /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:552
+4cb0 put_next_byte /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:560
+4cb9 fin /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:567
+4ef8 t_save_wait_1 /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:974
+4d1f write_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:660
+4d25 loop_compute_namelen /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:665
+4d3c loop_write_name /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:681
+4d4b loop_skip_remaining /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:689
+4d57 read_name_over /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:696
+4def write_sad /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:778
+4e05 write_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:798
+4e16 skip_save_sp /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:814
+4e2b end_characters /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:828
+4e3f write_cles /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:846
+4e4c write_ingredients /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:865
+4e59 write_combats_coffres /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:879
+4ecb skip_save /Users/torguet/.wine/drive_c/Tyrann4/t4_team.s:962
+4f1e _DiscSave /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:17
+4f18 _SPStorage /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:8
+4f19 _BackupSP /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:10
+4f85 _Sedoric /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:81
+4f91 sedoricloop1 /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:91
+4fb8 sedoricloop2 /Users/torguet/.wine/drive_c/Tyrann4/sedoric_io.s:119
+4fd1 _hires /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:8
+4fd4 _text /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:9
+4fd7 _ping /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:10
+4fda _shoot /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:11
+4fdd _zap /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:12
+4fe0 _explode /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:13
+4fe3 _kbdclick1 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:14
+4fe6 _kbdclick2 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:15
+4fe9 _cls /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:16
+4fec _lores0 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:17
+4fef _lores1 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:18
+4ff2 _key /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:21
+4ffa key001 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/grsimple.s:25
+5026 grexit2 /Users/torguet/.wine/drive_c/OSDK_2_0/lib/ggeneral.s:25
+5007 getXparm /Users/torguet/.wine/drive_c/OSDK_2_0/lib/ggeneral.s:4
+5010 getXloop /Users/torguet/.wine/drive_c/OSDK_2_0/lib/ggeneral.s:9
+5023 grexit /Users/torguet/.wine/drive_c/OSDK_2_0/lib/ggeneral.s:23
+502a TableBit /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:1
+5032 calculXY /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:6
+503c _SetBit /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:20
+504c _SetBitInternal /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:32
+5057 _InvertBit /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:42
+5067 _InvertBitInternal /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:54
+5072 _TestBit /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:64
+5082 _TestBitInternal /Users/torguet/.wine/drive_c/Tyrann4/bit_ops.s:76
+5200 osdk_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:22
 0600 __text_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-4e8e __text_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-488e __text_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-4e8e __data_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-4e8e __data_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+508e __text_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+4a8e __text_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+508e __data_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+508e __data_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0000 __data_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-4f00 __bss_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-5000 __bss_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+5100 __bss_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+5200 __bss_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0100 __bss_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-4f00 __bss_clear_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
-5000 __bss_clear_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+5100 __bss_clear_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
+5200 __bss_clear_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0100 __bss_clear_size /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0004 __zero_start /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
 0054 __zero_end /Users/torguet/.wine/drive_c/OSDK_2_0/lib/tail.s:32
@@ -1658,2101 +1682,2227 @@
 0f4c 2:977
 0f4e 2:978
 0f51 2:980
-0f54 2:981
+0f53 2:981
 0f56 2:982
-0f59 2:983
-0f5c 2:984
-0f5e 2:985
-0f61 2:986
-0f63 2:987
-0f66 2:988
-0f69 2:990
-0f6b 2:991
-0f6e 2:992
-0f71 2:993
-0f73 2:994
-0f76 2:995
-0f78 2:996
-0f7b 2:997
-0f7e 2:998
-0f81 2:999
-0f84 2:1001
-0f86 2:1002
-0f89 2:1003
-0f8c 2:1004
-0f8e 2:1005
-0f91 2:1006
-0f93 2:1007
-0f96 2:1008
-0f99 2:1010
-0f9b 2:1011
-0f9e 2:1012
-0fa1 2:1013
-0fa3 2:1014
-0fa6 2:1015
-0fa8 2:1016
-0fab 2:1017
-0fae 2:1018
-0fb1 2:1019
-0fb4 2:1021
-0fb6 2:1022
-0fb9 2:1023
-0fbc 2:1024
-0fbe 2:1025
-0fc1 2:1026
-0fc3 2:1027
-0fc6 2:1028
-0fc9 2:1030
-0fcb 2:1031
-0fce 2:1032
-0fd1 2:1033
-0fd3 2:1034
-0fd6 2:1035
-0fd8 2:1036
-0fdb 2:1037
-0fde 2:1038
-0fe1 2:1039
-0fe4 2:1041
-0fe6 2:1042
-0fe9 2:1043
-0fec 2:1044
-0fee 2:1045
-0ff1 2:1046
-0ff3 2:1047
-0ff6 2:1048
-0ff9 2:1050
-0ffb 2:1051
-0ffe 2:1052
-1001 2:1053
-1003 2:1054
-1006 2:1055
-1008 2:1056
-100b 2:1057
-100e 2:1058
-1011 2:1059
-1014 2:1060
-1015 2:1063
-1017 2:1064
-1019 2:1065
-101b 2:1066
-101d 2:1067
-1020 2:1068
-1022 2:1069
-1024 2:1070
-1027 2:1071
-102a 2:1072
-102c 2:1073
-102f 2:1074
-1031 2:1075
-1034 2:1076
-1037 2:1078
-1039 2:1079
-103c 2:1080
-103f 2:1081
-1041 2:1082
-1044 2:1083
-1046 2:1084
-1049 2:1085
-104c 2:1086
-104f 2:1087
-1052 2:1088
-1054 2:1089
-1056 2:1090
-1059 2:1091
-105a 2:1094
-105c 2:1095
-105e 2:1096
-1060 2:1097
-1062 2:1098
-1064 2:1099
-1066 2:1100
-1069 2:1101
-106b 2:1102
-106d 2:1103
-1070 2:1104
-1073 2:1105
-1075 2:1106
-1078 2:1107
-107a 2:1108
-107d 2:1109
-1080 2:1110
-1082 2:1111
-1085 2:1112
-1088 2:1113
-108a 2:1114
-108d 2:1115
-108f 2:1116
-1092 2:1117
-1095 2:1118
-1098 2:1119
-109b 2:1120
-109d 2:1121
-109f 2:1122
-10a2 2:1123
-10a3 2:1126
-10a5 2:1127
-10a7 2:1128
-10a9 2:1129
-10ab 2:1131
-10ad 2:1132
-10af 2:1133
-10b1 2:1134
-10b3 2:1135
-10b5 2:1136
-10b8 2:1137
-10ba 2:1138
-10bd 2:1139
-10c0 2:1140
-10c2 2:1141
-10c5 2:1142
-10c7 2:1143
-10ca 2:1144
-10cd 2:1146
-10cf 2:1147
-10d2 2:1148
-10d5 2:1149
-10d7 2:1150
-10da 2:1151
-10dc 2:1152
-10df 2:1153
-10e2 2:1154
-10e5 2:1155
-10e8 2:1157
-10ea 2:1158
-10ed 2:1159
-10f0 2:1160
-10f2 2:1161
-10f5 2:1162
-10f7 2:1163
-10fa 2:1164
-10fd 2:1166
-10ff 2:1167
-1102 2:1168
-1105 2:1169
-1107 2:1170
-110a 2:1171
-110c 2:1172
-110f 2:1173
-1112 2:1174
-1115 2:1175
-1118 2:1177
-1119 2:1186
-111c 2:1187
-111e 2:1189
-1121 2:1190
-1123 2:1191
-1125 2:1193
-1128 2:1194
-1129 2:1195
-112b 2:1196
-112e 2:1197
-1131 2:1199
-1132 2:1203
-1134 2:1204
-1137 2:1205
-1139 2:1206
-113c 2:1207
-113e 2:1208
-1141 2:1209
-1143 2:1210
-1146 2:1211
-1147 2:1214
-114a 2:1215
-114d 2:1216
-114e 2:1224
-1151 2:1225
-1153 2:1226
-1155 2:1227
-1157 2:1228
-115a 2:1229
-115d 2:1231
-115f 2:1233
+0f58 2:983
+0f5a 2:984
+0f5b 2:986
+0f5e 2:987
+0f60 2:988
+0f63 2:989
+0f66 2:990
+0f68 2:991
+0f6b 2:992
+0f6d 2:993
+0f70 2:994
+0f73 2:996
+0f75 2:997
+0f78 2:998
+0f7b 2:999
+0f7d 2:1000
+0f80 2:1001
+0f82 2:1002
+0f85 2:1003
+0f88 2:1004
+0f8b 2:1005
+0f8e 2:1009
+0f90 2:1011
+0f93 2:1012
+0f95 2:1013
+0f97 2:1014
+0f98 2:1015
+0f9a 2:1016
+0f9c 2:1017
+0f9f 2:1019
+0fa2 2:1020
+0fa4 2:1021
+0fa6 2:1022
+0fa7 2:1023
+0fa9 2:1024
+0fab 2:1026
+0fad 2:1027
+0fb0 2:1028
+0fb3 2:1029
+0fb5 2:1030
+0fb8 2:1031
+0fba 2:1032
+0fbd 2:1033
+0fc0 2:1035
+0fc2 2:1036
+0fc5 2:1037
+0fc8 2:1038
+0fca 2:1039
+0fcd 2:1040
+0fcf 2:1041
+0fd2 2:1042
+0fd5 2:1043
+0fd8 2:1044
+0fdb 2:1045
+0fdc 2:1050
+0fde 2:1052
+0fe1 2:1053
+0fe3 2:1054
+0fe5 2:1055
+0fe6 2:1056
+0fe8 2:1057
+0fea 2:1058
+0fed 2:1061
+0ff0 2:1063
+0ff2 2:1064
+0ff5 2:1065
+0ff8 2:1066
+0ffa 2:1067
+0ffd 2:1068
+0fff 2:1069
+1002 2:1070
+1005 2:1072
+1007 2:1073
+100a 2:1074
+100d 2:1075
+100f 2:1076
+1012 2:1077
+1014 2:1078
+1017 2:1079
+101a 2:1080
+101d 2:1081
+1020 2:1083
+1022 2:1084
+1024 2:1085
+1027 2:1086
+1029 2:1089
+102b 2:1090
+102e 2:1091
+1031 2:1092
+1033 2:1093
+1036 2:1094
+1038 2:1095
+103b 2:1096
+103e 2:1097
+103f 2:1099
+1041 2:1100
+1044 2:1101
+1046 2:1103
+1048 2:1104
+104b 2:1105
+104e 2:1106
+1050 2:1107
+1053 2:1108
+1055 2:1109
+1058 2:1110
+105b 2:1111
+105c 2:1113
+105e 2:1114
+1060 2:1115
+1063 2:1116
+1066 2:1118
+1068 2:1119
+106a 2:1120
+106d 2:1121
+106f 2:1123
+1071 2:1124
+1074 2:1125
+1077 2:1126
+1079 2:1127
+107c 2:1128
+107e 2:1129
+1081 2:1130
+1084 2:1131
+1085 2:1133
+1087 2:1134
+108a 2:1135
+108c 2:1136
+108e 2:1138
+1090 2:1139
+1093 2:1140
+1096 2:1141
+1098 2:1142
+109b 2:1143
+109d 2:1144
+10a0 2:1145
+10a3 2:1146
+10a4 2:1148
+10a6 2:1149
+10a8 2:1150
+10ab 2:1151
+10ae 2:1153
+10b0 2:1154
+10b2 2:1155
+10b5 2:1156
+10b7 2:1157
+10b9 2:1158
+10bc 2:1159
+10bf 2:1160
+10c1 2:1161
+10c4 2:1162
+10c6 2:1163
+10c9 2:1164
+10cc 2:1167
+10ce 2:1168
+10d1 2:1169
+10d4 2:1170
+10d6 2:1171
+10d9 2:1172
+10db 2:1173
+10de 2:1174
+10e1 2:1175
+10e4 2:1176
+10e7 2:1177
+10e8 2:1181
+10ea 2:1182
+10ed 2:1183
+10f0 2:1184
+10f2 2:1185
+10f5 2:1186
+10f7 2:1187
+10fa 2:1188
+10fd 2:1190
+10ff 2:1191
+1102 2:1192
+1105 2:1193
+1107 2:1194
+110a 2:1195
+110c 2:1196
+110f 2:1197
+1112 2:1198
+1115 2:1199
+1118 2:1201
+111a 2:1202
+111c 2:1203
+111f 2:1205
+1120 2:1208
+1122 2:1209
+1124 2:1210
+1126 2:1211
+1128 2:1212
+112b 2:1213
+112d 2:1214
+112f 2:1215
+1132 2:1216
+1135 2:1217
+1137 2:1218
+113a 2:1219
+113c 2:1220
+113f 2:1221
+1142 2:1223
+1144 2:1224
+1147 2:1225
+114a 2:1226
+114c 2:1227
+114f 2:1228
+1151 2:1229
+1154 2:1230
+1157 2:1231
+115a 2:1232
+115d 2:1233
+115f 2:1234
 1161 2:1235
-1164 2:1237
-1167 2:1238
-1168 2:1239
-116a 2:1240
-116d 2:1241
-116e 2:1242
-1170 2:1244
-1171 2:1248
-1174 2:1249
-1175 2:1250
-1177 2:1251
-117a 2:1252
-117c 2:1253
-117f 2:1255
-1182 2:1256
-1183 2:1257
-1185 2:1258
-1188 2:1259
-118a 2:1260
-118d 2:1262
-118e 2:1265
-118f 2:1266
-1190 2:1267
-1191 2:1268
-1194 2:1269
-1197 2:1270
-1198 2:1271
-119b 2:1272
-119e 2:1273
-11a0 2:1274
-11a3 2:1275
-11a6 2:1276
-11a7 2:1277
-11aa 2:1278
-11ab 2:1279
-11ad 2:1280
-11b0 2:1281
-11b1 2:1282
-11b4 2:1283
-11b7 2:1284
-11b8 2:1285
-11ba 2:1286
-11bd 2:1287
-11c0 2:1288
-11c1 2:1289
-11c3 2:1290
-11c6 2:1291
-11c9 2:1292
-11cc 2:1293
-11ce 2:1294
-11d1 2:1296
-11d3 2:1297
-11d6 2:1298
-11d7 2:1300
-11da 2:1301
-11db 2:1306
-11dd 2:1307
-11df 2:1308
-11e1 2:1309
-11e3 2:1310
-11e5 2:1312
-11e7 2:1313
-11e9 2:1314
-11eb 2:1315
-11ed 2:1316
-11ef 2:1317
-11f1 2:1318
-11f3 2:1319
-11f4 2:1321
-11f6 2:1322
-11f8 2:1323
-11fa 2:1324
-11fc 2:1325
-11fe 2:1326
-1200 2:1327
-1202 2:1328
-1203 2:1330
-1205 2:1331
-1207 2:1332
-1209 2:1333
-120b 2:1334
-120d 2:1335
-120f 2:1336
-1210 2:1338
-1212 2:1339
-1213 2:1342
-1215 2:1344
-1217 2:1345
-1219 2:1346
-121b 2:1347
-121d 2:1348
-121f 2:1349
-1221 2:1350
-1222 2:1352
-1224 2:1353
-1226 2:1354
-1228 2:1355
-122a 2:1356
-122c 2:1357
-122e 2:1358
-1230 2:1359
-1231 2:1361
-1233 2:1362
-1235 2:1363
-1237 2:1364
-1239 2:1365
-123a 2:1367
-123c 2:1368
-123e 2:1369
-1240 2:1370
-1242 2:1371
-1244 2:1372
-1246 2:1373
-1248 2:1374
-1249 2:1376
-124b 2:1377
-124c 2:1379
-124e 2:1380
-1250 2:1381
-1252 2:1382
-1254 2:1383
-1256 2:1384
-1258 2:1385
-125a 2:1386
-125c 2:1387
-125e 2:1388
-1260 2:1389
-1262 2:1390
-1263 2:1392
-1265 2:1393
-1266 2:1395
-1268 2:1396
-126a 2:1397
-126c 2:1398
-126e 2:1399
-1270 2:1400
-1272 2:1401
-1274 2:1402
-1275 2:1404
-1277 2:1405
-1279 2:1406
-127b 2:1407
-127d 2:1408
-127f 2:1409
-1281 2:1410
-1282 2:1412
-1284 2:1413
-1285 2:1415
-1287 2:1416
-1288 2:1419
-128b 2:1420
-128d 2:1421
-128f 2:1423
-1291 2:1425
-1294 2:1426
-1295 2:1427
-1297 2:1428
-1298 2:1429
-129a 2:1430
-129d 2:1431
-129f 2:1433
-12a0 2:1435
-12a1 2:1436
-12a2 2:1437
-12a5 2:1438
-12a7 2:1439
-12aa 2:1440
-12ac 2:1441
-12af 2:1443
-12b0 2:1444
-12b1 2:1446
-12b3 2:1447
-12b6 2:1448
-12b8 2:1449
-12bb 2:1450
-12bc 2:1457
-12bf 2:1458
-12c2 2:1459
-12c3 2:1462
-12c5 2:1463
-12c8 2:1464
-12ca 2:1465
-12cd 2:1466
-12ce 2:1471
-12d1 2:1472
-12d4 2:1473
-12d5 2:1476
-12d7 2:1477
-12da 2:1478
-12dc 2:1479
-12df 2:1480
-12e0 2:1485
-12e3 2:1486
-12e5 2:1488
-12e8 2:1489
-12eb 2:1490
-12ee 2:1491
-12ef 2:1492
-12f1 2:1493
-12f3 2:1494
-12f4 2:1501
-12f6 2:1502
-12f9 2:1503
-12fb 2:1504
-12fe 2:1505
-12ff 2:1508
-1300 2:1509
-1303 2:1510
-1305 2:1511
-1308 2:1512
-130a 2:1513
-130d 2:1515
-130e 2:1521
-130f 2:1522
-1312 2:1523
-1314 2:1524
-1317 2:1525
-1319 2:1526
-131c 2:1528
-131d 2:1534
-131f 2:1536
-1322 2:1538
-1325 2:1539
-1326 2:1540
-1328 2:1541
-1329 2:1549
-132b 2:1550
-132d 2:1551
-132f 2:1552
-1332 2:1553
-1334 2:1554
-1336 2:1556
-1337 2:1563
-1355 2:1564
-1373 2:1565
-1391 2:1566
-13af 2:1567
-13cd 2:1568
-13eb 2:1569
-1409 2:1575
-1429 2:1577
-1449 2:1579
-1469 2:1581
-1489 2:1583
-14a9 2:1585
-14c9 2:1587
-14e9 2:1589
-1509 2:1591
-1529 2:1593
-1549 2:1595
-1569 2:1597
-1589 2:1599
-15a9 2:1601
-15c9 2:1603
-15e9 2:1605
-1609 2:1607
-1629 2:1609
-1649 2:1611
-1669 2:1613
-1689 2:1615
-16a9 2:1617
-16c9 2:1619
-16e9 2:1621
-1709 2:1623
-1729 2:1625
-1749 2:1627
-1769 2:1629
-1789 2:1631
-17a9 2:1633
-17c9 2:1635
-17e9 2:1637
-1809 2:1639
-1829 2:1641
-1849 2:1643
-1869 2:1645
-1889 2:1647
-18a9 2:1649
-18c9 2:1651
-18e9 2:1653
-1909 2:1655
-1929 2:1657
-1949 2:1659
-1969 2:1661
-1989 2:1663
-19a9 2:1665
-19c9 2:1667
-19e9 2:1669
-1a09 2:1671
-1a29 2:1675
-1a3d 2:1676
-1a51 2:1677
-1a65 2:1678
-1a79 2:1679
-1a8b 2:1689
-1a9f 2:1690
-1ab3 2:1691
-1ac7 2:1692
-1adb 2:1693
-1aef 2:1694
-1afd 2:1704
-1b01 2:1706
-1b05 2:1708
-1b09 2:1710
-1b0d 2:1712
-1b11 2:1714
-1b15 2:1716
-1b19 2:1718
-1b1d 2:1720
-1b21 2:1722
-1b25 2:1724
-1b29 2:1726
-1b2d 2:1728
-1b31 2:1730
-1b35 2:1732
-1b39 2:1734
-1b3d 2:1736
-1b41 2:1738
-1b45 2:1740
-1b49 2:1742
-1b4d 2:1744
-1b51 2:1746
-1b55 2:1748
-1b59 2:1750
-1b5d 2:1752
-1b61 2:1754
-1b65 2:1756
-1b69 2:1758
-1b6d 2:1760
-1b71 2:1762
-1b75 2:1764
-1b79 2:1766
-1b7d 2:1768
-1b81 2:1770
-1b85 2:1772
-1b89 2:1774
-1b8d 2:1776
-1b91 2:1778
-1b95 2:1780
-1b99 2:1782
-1b9d 2:1784
-1ba1 2:1786
-1ba5 2:1788
-1ba9 2:1790
-1bad 2:1792
-1bb1 2:1794
-1bb5 2:1796
-1bb9 2:1798
-1bbd 2:1800
-1bc1 2:1802
-1bc5 2:1804
-1bc9 2:1806
-1bcd 2:1808
-1bd1 2:1810
-1bd5 2:1812
-1bd9 2:1814
-1bdd 2:1816
-1be1 2:1818
-1be5 2:1820
-1be9 2:1822
-1bed 2:1824
-1bf1 2:1826
-1bf5 2:1828
-1bf9 2:1830
-1bfd 2:1832
-1c01 2:1834
-1c05 2:1836
-1c09 2:1838
-1c0d 2:1840
-1c11 2:1842
-1c15 2:1844
-1c19 2:1846
-1c1d 2:1848
-1c21 2:1850
-1c25 2:1852
-1c29 2:1854
-1c2d 2:1856
-1c31 2:1858
-1c35 2:1860
-1c39 2:1862
-1c3d 2:1864
-1c41 2:1866
-1c45 2:1868
-1c49 2:1874
-1c4d 2:1876
-1c51 2:1878
-1c55 2:1883
-1c59 2:1885
-1c5d 2:1887
-1c61 2:1889
-1c65 2:1891
-1c69 2:1893
-1c6d 2:1895
-1c71 2:1897
-1c75 2:1899
-1c79 2:1901
-1c7d 2:1903
-1c81 2:1905
-1c85 2:1907
-1c89 2:1909
-1c8d 2:1911
-1c91 2:1915
-1c9d 2:1916
-1ca9 2:1917
-1cb5 2:1918
-1cc1 2:1919
-1ccd 2:1920
-1cd9 2:1921
-1ce5 2:1922
-1cf1 2:1923
-1cfd 2:1924
-1d09 2:1925
-1d15 2:1926
-1d21 2:1927
-1d2d 2:1928
-1d39 2:1929
-1d45 2:1930
-1d51 2:1931
-1d5b 2:1940
-1d5c 2:1941
-1d5d 2:1942
-1d5e 2:1943
-1d5f 2:1944
-1d60 2:1945
-1d61 2:1948
-1d62 2:1949
-1d63 2:1950
-1d64 2:1951
-1d65 2:1952
-1d66 2:1953
-1d67 2:1957
-1d68 2:1958
-1d69 2:1959
-1d6a 2:1960
-1d6b 2:1961
-1d6c 2:1962
-1d6d 2:1965
-1d6e 2:1966
-1d6f 2:1967
-1d70 2:1968
-1d71 2:1969
-1d72 2:1970
-1d73 2:1973
-1d74 2:1974
-1d75 2:1975
-1d76 2:1976
-1d77 2:1977
-1d78 2:1978
-1d79 2:1981
-1d7a 2:1982
-1d7b 2:1983
-1d7c 2:1984
-1d7d 2:1985
-1d7e 2:1986
-1d7f 2:1989
-1d80 2:1990
-1d81 2:1991
-1d82 2:1992
-1d83 2:1993
-1d84 2:1994
-1d85 2:1997
-1d86 2:1998
-1d87 2:1999
-1d88 2:2000
-1d89 2:2001
-1d8a 2:2002
-1d8b 2:2005
-1d8c 2:2006
-1d8d 2:2007
-1d8e 2:2008
-1d8f 2:2009
-1d90 2:2010
-1d91 2:2013
-1d92 2:2014
-1d93 2:2015
-1d94 2:2016
-1d95 2:2017
-1d96 2:2018
-1d97 2:2021
-1d98 2:2022
-1d99 2:2023
-1d9a 2:2024
-1d9b 2:2025
-1d9c 2:2026
-1d9d 2:2029
-1d9e 2:2030
-1d9f 2:2031
-1da0 2:2032
-1da1 2:2033
-1da2 2:2034
-1da3 2:2037
-1da4 2:2038
-1da5 2:2039
-1da6 2:2040
-1da7 2:2041
-1da8 2:2042
-1da9 2:2045
-1daa 2:2046
-1dab 2:2047
-1dac 2:2048
-1dad 2:2049
-1dae 2:2050
-1daf 2:2053
-1db0 2:2054
-1db1 2:2055
-1db2 2:2056
-1db3 2:2057
-1db4 2:2058
-1db5 2:2061
-1db6 2:2062
-1db7 2:2063
-1db8 2:2064
-1db9 2:2065
-1dba 2:2066
-1dbb 2:2069
-1dbc 2:2070
-1dbd 2:2071
-1dbe 2:2072
-1dbf 2:2073
-1dc0 2:2074
-1dc1 2:2077
-1dc2 2:2078
-1dc3 2:2079
-1dc4 2:2080
-1dc5 2:2081
-1dc6 2:2082
-1dc7 2:2085
-1dc8 2:2086
-1dc9 2:2087
-1dca 2:2088
-1dcb 2:2089
-1dcc 2:2090
-1dcd 2:2093
-1dce 2:2094
-1dcf 2:2095
-1dd0 2:2096
-1dd1 2:2097
-1dd2 2:2098
-1dd3 2:2101
-1dd4 2:2102
-1dd5 2:2103
-1dd6 2:2104
-1dd7 2:2105
-1dd8 2:2106
-1dd9 2:2109
-1dda 2:2110
-1ddb 2:2111
-1ddc 2:2112
-1ddd 2:2113
-1dde 2:2114
-1ddf 2:2117
-1de0 2:2118
-1de1 2:2119
-1de2 2:2120
-1de3 2:2121
-1de4 2:2122
-1de5 2:2125
-1de6 2:2126
-1de7 2:2127
-1de8 2:2128
-1de9 2:2129
-1dea 2:2130
-1deb 2:2133
-1dec 2:2134
-1ded 2:2135
-1dee 2:2136
-1def 2:2137
-1df0 2:2138
-1df1 2:2141
-1df2 2:2142
-1df3 2:2143
-1df4 2:2144
-1df5 2:2145
-1df6 2:2146
-1df7 2:2149
-1df8 2:2150
-1df9 2:2151
-1dfa 2:2152
-1dfb 2:2153
-1dfc 2:2154
-1dfd 2:2157
-1dfe 2:2158
-1dff 2:2159
-1e00 2:2160
-1e01 2:2161
-1e02 2:2162
-1e03 2:2165
-1e04 2:2166
-1e05 2:2167
-1e06 2:2168
-1e07 2:2169
-1e08 2:2170
-1e09 2:2173
-1e0a 2:2174
-1e0b 2:2175
-1e0c 2:2176
-1e0d 2:2177
-1e0e 2:2178
-1e0f 2:2181
-1e10 2:2182
-1e11 2:2183
-1e12 2:2184
-1e13 2:2185
-1e14 2:2186
-1e15 2:2189
-1e16 2:2190
-1e17 2:2191
-1e18 2:2192
-1e19 2:2193
-1e1a 2:2194
-1e1b 2:2197
-1e1c 2:2198
-1e1d 2:2199
-1e1e 2:2200
-1e1f 2:2201
-1e20 2:2202
-1e21 2:2205
-1e22 2:2206
-1e23 2:2207
-1e24 2:2208
-1e25 2:2209
-1e26 2:2210
-1e27 2:2213
-1e28 2:2214
-1e29 2:2215
-1e2a 2:2216
-1e2b 2:2217
-1e2c 2:2218
-1e2d 2:2221
-1e2e 2:2222
-1e2f 2:2223
-1e30 2:2224
-1e31 2:2225
-1e32 2:2226
-1e33 2:2229
-1e34 2:2230
-1e35 2:2231
-1e36 2:2232
-1e37 2:2233
-1e38 2:2234
-1e39 2:2237
-1e3a 2:2238
-1e3b 2:2239
-1e3c 2:2240
-1e3d 2:2241
-1e3e 2:2242
-1e3f 2:2245
-1e40 2:2246
-1e41 2:2247
-1e42 2:2248
-1e43 2:2249
-1e44 2:2250
-1e45 2:2253
-1e46 2:2254
-1e47 2:2255
-1e48 2:2256
-1e49 2:2257
-1e4a 2:2258
-1e4b 2:2261
-1e4c 2:2262
-1e4d 2:2263
-1e4e 2:2264
-1e4f 2:2265
-1e50 2:2266
-1e51 2:2269
-1e52 2:2270
-1e53 2:2271
-1e54 2:2272
-1e55 2:2273
-1e56 2:2274
-1e57 2:2278
-1e58 2:2279
-1e59 2:2280
-1e5a 2:2281
-1e5b 2:2282
-1e5c 2:2283
-1e5d 2:2286
-1e5e 2:2287
-1e5f 2:2288
-1e60 2:2289
-1e61 2:2290
-1e62 2:2291
-1e63 2:2294
-1e64 2:2295
-1e65 2:2296
-1e66 2:2297
-1e67 2:2298
-1e68 2:2299
-1e69 2:2302
-1e6a 2:2303
-1e6b 2:2304
-1e6c 2:2305
-1e6d 2:2306
-1e6e 2:2307
-1e6f 2:2310
-1e70 2:2311
-1e71 2:2312
-1e72 2:2313
-1e73 2:2314
-1e74 2:2315
-1e75 2:2318
-1e76 2:2319
-1e77 2:2320
-1e78 2:2321
-1e79 2:2322
-1e7a 2:2323
-1e7b 2:2326
-1e7c 2:2327
-1e7d 2:2328
-1e7e 2:2329
-1e7f 2:2330
-1e80 2:2331
-1e81 2:2334
-1e82 2:2335
-1e83 2:2336
-1e84 2:2337
-1e85 2:2338
-1e86 2:2339
-1e87 2:2342
-1e88 2:2343
-1e89 2:2344
-1e8a 2:2345
-1e8b 2:2346
-1e8c 2:2347
-1e8d 2:2350
-1e8e 2:2351
-1e8f 2:2352
-1e90 2:2353
-1e91 2:2354
-1e92 2:2355
-1e93 2:2358
-1e94 2:2359
-1e95 2:2360
-1e96 2:2361
-1e97 2:2362
-1e98 2:2363
-1e99 2:2366
-1e9a 2:2367
-1e9b 2:2368
-1e9c 2:2369
-1e9d 2:2370
-1e9e 2:2371
-1e9f 2:2374
-1ea0 2:2375
-1ea1 2:2376
-1ea2 2:2377
-1ea3 2:2378
-1ea4 2:2379
-1ea5 2:2382
-1ea6 2:2383
-1ea7 2:2384
-1ea8 2:2385
-1ea9 2:2386
-1eaa 2:2387
-1eab 2:2390
-1eac 2:2391
-1ead 2:2392
-1eae 2:2393
-1eaf 2:2394
-1eb0 2:2395
-1eb1 2:2402
-1eb2 2:2403
-1ebc 2:2405
-1ebd 2:2406
-1ec7 2:2408
-1ec8 2:2409
-1ed3 2:2411
-1ed4 2:2412
-1edd 2:2414
-1ede 2:2415
-1ee9 2:2417
-1eea 2:2418
-1ef2 2:2420
-1ef3 2:2421
-1efa 2:2423
-1efb 2:2424
-1f07 2:2426
-1f08 2:2427
-1f13 2:2429
-1f14 2:2430
-1f23 2:2432
-1f24 2:2433
-1f39 2:2435
-1f3a 2:2436
-1f46 2:2438
-1f47 2:2439
-1f56 2:2441
-1f57 2:2442
-1f60 2:2444
-1f61 2:2445
-1f73 2:2447
-1f74 2:2448
-1f7c 2:2452
-1f88 2:2453
-1f94 2:2454
-1f9c 2:2458
-1fa7 2:2460
-1fb2 2:2462
-1fbd 2:2464
-1fc8 2:2466
-1fd3 2:2468
-1fde 2:2470
-1fe9 2:2472
-1ff4 2:2474
-1fff 2:2476
-200b 2:2478
-2017 2:2480
-2023 2:2482
-202f 2:2484
-203b 2:2486
-2047 2:2488
-2053 2:2492
-205f 2:2493
-206b 2:2494
-2073 2:2499
-2074 2:2500
-2085 2:2502
-2086 2:2503
-20a7 2:2505
-20a8 2:2506
-20c8 2:2508
-20c9 2:2509
-20d7 2:2511
-20d8 2:2512
-20f6 2:2514
-20f7 2:2515
-210f 2:2518
-2110 2:2519
-2133 2:2521
-2134 2:2522
-214e 2:2524
-214f 2:2525
-216e 2:2527
-216f 2:2528
-2183 2:2530
-2184 2:2531
-21a6 2:2533
-21a7 2:2534
-21c7 2:2536
-21c8 2:2537
-21f0 2:2539
-21f1 2:2540
-2217 2:2544
-2218 2:2545
-2234 2:2547
-2235 2:2548
-2244 2:2551
-2245 2:2552
-225b 2:2554
-225c 2:2555
-226f 2:2558
-2270 2:2559
-2292 2:2561
-2293 2:2562
-22b1 2:2564
-22b2 2:2565
-22d1 2:2567
-22d2 2:2568
-22e4 2:2571
-22e5 2:2572
-22f6 2:2575
-22f7 2:2576
-2312 2:2580
-233a 2:2581
-2362 2:2582
-238a 2:2583
-23b2 2:2584
-23da 2:2585
-2402 2:2586
-242a 2:2587
-2452 2:2588
-247a 2:2589
-24a2 2:2590
-24ca 2:2591
-24f2 2:2592
-251a 2:2593
-2542 2:2594
-256a 2:2595
-2592 2:2596
-25ba 2:2597
-25e2 2:2598
-260a 2:2599
-2632 2:2600
-265a 2:2601
-2682 2:2602
-26aa 2:2603
-26d2 2:2604
-26fa 2:2605
-2722 2:2606
-274a 2:2607
-2772 2:2608
-279a 2:2609
-27c2 2:2610
-27ea 2:2611
-2812 2:2612
-283a 2:2613
-2862 2:2614
-288a 2:2615
-28b2 2:2616
-28da 2:2617
-2902 2:2618
-292a 2:2619
-2952 2:2620
-297a 2:2621
-29a2 2:2622
-29ca 2:2623
-29f2 2:2624
-2a1a 2:2625
-2a42 2:2626
-2a6a 2:2627
-2a92 2:2628
-2aba 2:2629
-2ae2 2:2630
-2b0a 2:2631
-2b32 2:2632
-2b5a 2:2633
-2b83 2:2638
-2b85 2:2639
-2b87 2:2640
-2b89 2:2641
-2b8b 2:2642
-2b8d 2:2643
-2b8f 2:2644
-2b91 2:2645
-2b93 2:2646
-2b95 2:2647
-2b97 2:2652
-2b9a 2:2653
-2ba3 2:2654
-2bac 2:2655
-2bb5 2:2656
-2bbe 2:2657
-2bc7 2:2658
-2bd0 2:2659
-2bd9 2:2660
-2be2 2:2661
-2beb 2:2662
-2bf4 2:2663
-2bfd 2:2664
-2c06 2:2665
-2c0f 2:2666
-2c18 2:2671
-2c1b 2:2672
-2c29 2:2673
-2c37 2:2674
-2c45 2:2675
-2c53 2:2676
-2c61 2:2677
-2c6f 2:2678
-2c7d 2:2679
-2c8b 2:2680
-2c99 2:2681
-2ca7 2:2682
-2cb5 2:2683
-2cc3 2:2684
-2cd1 2:2685
-2cdf 2:2686
-2ced 2:2687
-2cfb 2:2688
-2d09 2:2689
-2d17 2:2694
-2d1a 2:2695
-2d29 2:2696
-2d38 2:2697
-2d47 2:2698
-2d56 2:2699
-2d65 2:2700
-2d74 2:2701
-2d83 2:2702
-2d92 2:2703
-2da1 2:2704
-2db0 2:2705
-2dbf 2:2706
-2dce 2:2707
-2ddd 2:2708
-2dec 2:2713
-2def 2:2714
-2dfc 2:2715
-2e09 2:2716
-2e16 2:2717
-2e23 2:2718
-2e30 2:2719
-2e3d 2:2720
-2e4a 2:2721
-2e57 2:2722
-2e64 2:2723
-2e71 2:2724
-2e7e 2:2725
-2e8b 2:2726
-2e98 2:2727
-2ea5 2:2733
-2ea8 2:2734
-2eb7 2:2735
-2ec6 2:2736
-2ed5 2:2737
-2ee4 2:2738
-2ef3 2:2739
-2f02 2:2740
-2f11 2:2741
-2f20 2:2742
-2f2f 2:2743
-2f3e 2:2744
-2f4d 2:2745
-2f5c 2:2746
-2f6b 2:2747
-2f7a 2:2752
-2f7d 2:2753
-2f8c 2:2754
-2f9b 2:2755
-2faa 2:2756
-2fb9 2:2757
-2fc8 2:2758
-2fd7 2:2759
-2fe6 2:2760
-2ff5 2:2761
-3004 2:2762
-3013 2:2763
-3022 2:2764
-3031 2:2765
-3040 2:2766
-304f 2:2771
-3052 2:2772
-305f 2:2773
-306c 2:2774
-3079 2:2775
-3086 2:2776
-3093 2:2777
-30a0 2:2778
-30ad 2:2779
-30ba 2:2780
-30c7 2:2781
-30d4 2:2782
-30e1 2:2783
-30ee 2:2784
-30fb 2:2789
-30fe 2:2790
-3114 2:2791
-312a 2:2792
-3140 2:2793
-3156 2:2794
-316c 2:2795
-3182 2:2796
-3198 2:2797
-31ae 2:2798
-31c4 2:2799
-31da 2:2800
-31f0 2:2801
-3206 2:2802
-321c 2:2806
-321f 2:2807
-3238 2:2808
-3251 2:2809
-326a 2:2810
-3283 2:2811
-329c 2:2812
-32b5 2:2813
-32ce 2:2814
-32e7 2:2815
-3300 2:2816
-3319 2:2817
-3332 2:2818
-334b 2:2819
-3364 2:2824
-3367 2:2825
-3383 2:2826
-339f 2:2827
-33bb 2:2828
-33d7 2:2829
-33f3 2:2830
-340f 2:2831
-342b 2:2832
-3447 2:2833
-3463 2:2834
-347f 2:2835
-349b 2:2836
-34b7 2:2837
-34d3 2:2838
-34ef 2:2839
-350b 2:2840
-3527 2:2841
-3543 2:2873
-356b 2:2874
-3593 2:2875
-35bb 2:2876
-35e3 2:2877
-360b 2:2878
-3633 2:2879
-365b 2:2880
-3683 2:2881
-36ab 2:2882
-36d3 2:2883
-36fb 2:2884
-3723 2:2885
-374b 2:2886
-3773 2:2887
-379b 2:2888
-37c3 2:2889
-37eb 2:2890
-3813 2:2891
-383b 2:2892
-3863 2:2893
-388b 2:2894
-38b3 2:2895
-38db 2:2896
-3903 2:2897
-392b 2:2898
-3953 2:2899
-397b 2:2900
-39a3 2:2901
-39cb 2:2902
-39f3 2:2903
-3a1b 2:2904
-3a43 2:2905
-3a6b 2:2906
-3a93 2:2907
-3abb 2:2908
-3ae3 2:2909
-3b0b 2:2910
-3b33 2:2911
-3b5b 2:2912
-3b83 2:2913
-3bab 2:2914
-3bd3 2:2915
-3bfb 2:2916
-3c23 2:2917
-3c4b 2:2918
-3c73 2:2919
-3c9b 2:2920
-3cc3 2:2921
-3ceb 2:2922
-3d13 2:2923
-3d3b 2:2924
-3d63 2:2925
-3d8b 2:2926
-3db3 2:2927
-3ddb 2:2935
-3e03 2:2936
-3e2b 2:2937
-3e53 2:2938
-3e7b 2:2939
-3ea3 2:2940
-3ecb 2:2941
-3ef3 2:2942
-3f1b 2:2943
-3f43 2:2944
-3f6b 2:2945
-3f93 2:2946
-3fbb 2:2947
-3fe3 2:2948
-400b 2:2949
-4033 2:2950
-405b 2:2951
-4083 2:2952
-40ab 2:2953
-40d3 2:2954
-40fb 2:2955
-4123 2:2956
-414b 2:2957
-4173 2:2958
-419b 2:2959
-41c3 2:2960
-41eb 2:2961
-4213 2:2962
-423b 2:2963
-4263 2:2964
-428b 2:2965
-42b3 2:2966
-42db 2:2967
-4303 2:2968
-432b 2:2969
-4353 2:2970
-437b 2:2971
-43a3 2:2972
-43cb 2:2973
-43f3 2:2974
-441b 2:2975
-4443 2:2976
-446b 2:2977
-4493 2:2978
-44bb 2:2979
-44e3 2:2980
-450b 2:2981
-4533 2:2982
-455b 2:2983
-4583 2:2984
-45ab 2:2985
-45d3 2:2986
-45fb 2:2987
-4623 2:2988
-464b 4:7
-4700 4:8
-4760 4:11
-476c 4:13
-4772 4:15
-4778 4:17
-477e 4:19
-4784 4:21
-478a 4:23
-4790 4:25
-4796 4:27
-479c 4:29
-47a2 4:31
-47a8 4:33
-47ae 4:35
-47b4 4:37
-47c0 4:39
-47c6 4:41
-47cc 4:43
-47d2 4:45
-47d8 4:47
-47de 4:51
-47df 4:53
-47e0 4:55
-47e1 4:60
-47e2 4:62
-47e3 4:65
-47e4 4:71
-47ea 4:74
-47eb 4:79
-47ec 4:82
-47ed 4:84
-47ee 4:86
-47ef 4:88
-47f0 4:91
-47f1 4:94
-47f2 4:99
-47f3 4:104
-47f4 4:108
-4800 4:110
-4830 4:112
-4860 4:118
-4880 4:120
-4881 4:121
-4882 4:122
-4883 4:123
-4884 4:127
-48a4 4:129
-48a5 4:130
-48a6 4:131
-48a7 4:132
-48a8 4:133
-48a9 4:134
-48aa 4:135
-48ab 4:136
-48ac 4:137
-48ad 4:138
-48ae 4:139
-48af 4:140
-48b0 4:141
-48b1 4:175
-48b3 4:176
-48b6 4:178
-48b9 4:179
-48bb 4:180
-48be 4:182
-48c0 4:183
-48c3 4:184
-48c6 4:185
-48c8 4:186
-48cb 4:187
-48cd 4:188
-48d0 4:189
-48d3 4:192
-48d6 4:193
-48d8 4:195
-48da 4:196
-48dc 4:197
-48de 4:198
-48df 4:199
-48e1 4:200
-48e3 4:201
-48e4 4:202
-48e7 4:203
-48e8 4:204
-48ea 4:205
-48ec 4:206
-48ef 4:207
-48f2 4:208
-48f4 4:209
-48f7 4:210
-48f9 4:211
-48fc 4:212
-48ff 4:213
-4900 4:224
-4902 4:225
-4904 4:226
-4906 4:227
-4908 4:230
-490a 4:231
-490c 4:232
-490f 4:233
-4910 4:235
-4912 4:236
-4915 4:237
-4916 4:239
-4918 4:240
-491b 4:241
-491c 4:243
-491e 4:244
-4921 4:245
-4922 4:247
-4924 4:248
-4927 4:249
-4928 4:251
-492a 4:252
-492d 4:253
-492e 4:264
-4930 4:265
-4932 4:266
-4934 4:267
-4936 4:268
-4938 4:269
-493a 4:270
-493c 4:275
-493f 4:276
-4941 4:279
-4943 4:280
-4945 4:284
-4948 4:285
-494a 4:286
-494d 4:287
-494f 4:288
-4951 4:289
-4953 4:290
-4955 4:291
-4957 4:292
-4959 4:293
-495b 4:295
-495d 4:299
-4960 4:300
-4961 4:301
-4963 4:302
-4965 4:306
-4967 4:307
-4969 4:308
-496c 4:309
-496e 4:310
-4970 4:311
-4972 4:312
-4974 4:313
-4976 4:320
-4979 4:321
-497b 4:322
-497e 4:323
-4980 4:324
-4983 4:325
-4985 4:326
-4988 4:327
-498a 4:328
-498c 4:330
-498f 4:331
-4992 4:334
-4995 4:335
-4998 4:337
-499b 4:338
-499e 4:340
-49a1 4:341
-49a4 4:343
-49a7 4:344
-49aa 4:346
-49ad 4:347
-49b0 4:349
-49b3 4:350
-49b6 4:352
-49b9 4:353
-49bc 4:356
-49bf 4:357
-49c2 4:359
-49c5 4:360
-49c8 4:362
-49cb 4:363
-49ce 4:365
-49d1 4:366
-49d4 4:368
-49d7 4:369
-49d9 4:370
-49dc 4:371
-49de 4:372
-49e1 4:373
-49e3 4:374
-49e6 4:375
-49e8 4:377
-49ea 4:378
-49ed 4:379
-49f0 4:381
-49f3 4:382
-49f6 4:384
-49f9 4:385
-49fc 4:387
-49ff 4:388
-4a02 4:390
-4a05 4:391
-4a08 4:396
-4a0a 4:397
-4a0c 4:399
-4a0f 4:400
-4a11 4:401
-4a14 4:402
-4a16 4:403
-4a18 4:404
-4a1a 4:405
-4a1c 4:406
-4a1e 4:416
-4a20 4:417
-4a22 4:419
-4a24 4:420
-4a27 4:421
-4a29 4:422
-4a2b 4:431
-4a2e 4:432
-4a30 4:433
-4a33 4:435
-4a35 4:436
-4a37 4:437
-4a39 4:438
-4a3b 4:440
-4a3d 4:443
-4a3f 4:444
-4a41 4:445
-4a43 4:446
-4a45 4:447
-4a48 4:451
-4a4b 4:452
-4a4e 4:455
-4a51 4:456
-4a54 4:460
-4a57 4:461
-4a5a 4:465
-4a5c 4:467
-4a5f 4:468
-4a62 4:469
-4a63 4:470
-4a65 4:471
-4a67 4:484
-4a69 4:486
-4a6c 4:487
-4a6f 4:488
-4a70 4:489
-4a72 4:490
-4a74 4:498
-4a76 4:500
-4a79 4:501
-4a7c 4:502
-4a7d 4:503
-4a7f 4:504
-4a81 4:507
-4a84 4:508
-4a87 4:511
-4a8a 4:512
-4a8d 4:516
-4a90 4:517
-4a93 4:520
-4a96 4:521
-4a99 4:524
-4a9c 4:525
-4a9f 4:528
-4aa2 4:530
-4aa5 4:539
-4aa6 4:547
-4aa8 4:548
-4aa9 4:549
-4aab 4:550
-4aad 4:551
-4aaf 4:553
-4ab0 4:562
-4ab2 4:563
-4ab3 4:564
-4ab5 4:565
-4ab7 4:566
-4ab9 4:568
-4aba 4:591
-4abc 4:592
-4abf 4:594
-4ac2 4:595
-4ac4 4:596
-4ac7 4:598
-4ac9 4:599
-4acc 4:600
-4acf 4:601
-4ad1 4:602
-4ad4 4:603
-4ad6 4:604
-4ad9 4:605
-4adc 4:607
-4ade 4:608
-4ae0 4:609
-4ae2 4:610
-4ae4 4:612
-4ae6 4:613
-4ae8 4:614
-4aea 4:615
-4aeb 4:616
-4aee 4:617
-4af0 4:618
-4af1 4:620
-4af4 4:621
-4af6 4:622
-4af7 4:624
-4afa 4:625
-4afc 4:626
-4afd 4:628
-4b00 4:629
-4b02 4:630
-4b03 4:632
-4b06 4:633
-4b08 4:634
-4b09 4:636
-4b0c 4:637
-4b0e 4:638
-4b0f 4:649
-4b11 4:650
-4b13 4:651
-4b15 4:652
-4b17 4:653
-4b19 4:654
-4b1b 4:655
-4b1d 4:656
-4b1f 4:662
-4b21 4:663
-4b23 4:664
-4b25 4:666
-4b28 4:667
-4b29 4:668
-4b2b 4:669
-4b2d 4:670
-4b2f 4:671
-4b31 4:672
-4b32 4:673
-4b33 4:674
-4b36 4:678
-4b38 4:679
-4b3a 4:680
-4b3c 4:682
-4b3f 4:683
-4b41 4:684
-4b44 4:685
-4b45 4:686
-4b47 4:687
-4b49 4:688
-4b4b 4:690
-4b4d 4:691
-4b4f 4:692
-4b51 4:693
-4b53 4:694
-4b55 4:695
-4b57 4:697
-4b59 4:699
-4b5b 4:700
-4b5e 4:701
-4b61 4:702
-4b63 4:703
-4b65 4:704
-4b68 4:705
-4b6b 4:706
-4b6d 4:707
-4b6f 4:709
-4b72 4:710
-4b75 4:713
-4b78 4:714
-4b7b 4:716
-4b7e 4:717
-4b81 4:719
-4b84 4:720
-4b87 4:722
-4b8a 4:723
-4b8d 4:725
-4b90 4:726
-4b93 4:728
-4b96 4:729
-4b99 4:731
-4b9c 4:732
-4b9f 4:735
-4ba2 4:736
-4ba5 4:738
-4ba8 4:739
-4bab 4:741
-4bae 4:742
-4bb1 4:744
-4bb4 4:745
-4bb7 4:747
-4bb9 4:748
-4bbc 4:749
-4bbf 4:750
-4bc1 4:751
-4bc3 4:752
-4bc6 4:753
-4bc9 4:754
-4bcb 4:757
-4bcd 4:758
-4bd0 4:760
-4bd3 4:761
-4bd6 4:763
-4bd9 4:764
-4bdc 4:766
-4bdf 4:767
-4be2 4:769
-4be5 4:770
-4be8 4:771
-4beb 4:776
-4bed 4:777
-4bef 4:779
-4bf1 4:780
-4bf4 4:781
-4bf7 4:782
-4bf9 4:783
-4bfb 4:784
-4bfd 4:785
-4bff 4:786
-4c01 4:796
-4c03 4:797
-4c05 4:799
-4c07 4:800
-4c0a 4:801
-4c0c 4:802
-4c0e 4:811
-4c10 4:812
-4c13 4:813
-4c16 4:815
-4c18 4:816
-4c1a 4:817
-4c1c 4:818
-4c1e 4:820
-4c20 4:823
-4c22 4:824
-4c24 4:825
-4c26 4:826
-4c28 4:827
-4c2b 4:831
-4c2e 4:832
-4c31 4:835
-4c34 4:836
-4c37 4:840
-4c3a 4:841
-4c3d 4:845
-4c3f 4:847
-4c42 4:848
-4c45 4:849
-4c46 4:850
-4c48 4:851
-4c4a 4:864
-4c4c 4:866
-4c4f 4:867
-4c52 4:868
-4c53 4:869
-4c55 4:870
-4c57 4:878
-4c59 4:880
-4c5c 4:881
-4c5f 4:882
-4c60 4:883
-4c62 4:884
-4c64 4:887
-4c67 4:888
-4c6a 4:891
-4c6d 4:892
-4c70 4:896
-4c73 4:897
-4c76 4:900
-4c79 4:901
-4c7c 4:904
-4c7f 4:905
-4c82 4:909
-4c85 4:910
-4c88 4:919
-4c8b 4:920
-4c8d 4:922
-4c8f 4:924
-4c91 4:925
-4c93 4:926
-4c95 4:927
-4c96 4:928
-4c98 4:929
-4c9a 4:930
-4c9b 4:932
-4c9d 4:933
-4c9f 4:934
-4ca0 4:935
-4ca2 4:936
-4ca4 4:937
-4ca5 4:939
-4ca7 4:940
-4ca9 4:941
-4caa 4:942
-4cac 4:943
-4cae 4:944
-4caf 4:945
-4cb2 4:946
-4cb3 4:947
-4cb5 4:948
-4cb7 4:949
-4cba 4:950
-4cbd 4:951
-4cbf 4:952
-4cc2 4:953
-4cc4 4:954
-4cc7 4:955
-4cca 4:956
-4ccb 4:963
-4ccc 4:969
-4ccd 4:970
-4ce4 4:972
-4ce5 4:973
-4cf8 4:975
-4cf9 4:976
-4d0f 4:979
-4d18 5:8
-4d19 5:12
-4d1a 5:13
-4d1d 5:14
-4d1e 5:19
-4d1f 5:20
-4d21 5:21
-4d23 5:22
-4d25 5:23
-4d26 5:24
-4d28 5:25
-4d2a 5:27
-4d2d 5:28
-4d2f 5:29
-4d32 5:32
-4d34 5:33
-4d36 5:34
-4d39 5:35
-4d3a 5:36
-4d3c 5:37
-4d3f 5:38
-4d40 5:39
-4d42 5:40
-4d45 5:41
-4d46 5:42
-4d48 5:43
-4d4b 5:45
-4d4d 5:46
-4d50 5:47
-4d52 5:48
-4d55 5:49
-4d57 5:50
-4d5a 5:51
-4d5d 5:52
-4d60 5:53
-4d61 5:54
-4d64 5:55
-4d66 5:56
-4d67 5:62
-4d68 5:63
-4d6a 5:64
-4d6c 5:65
-4d6e 5:66
-4d6f 5:67
-4d71 5:68
-4d73 5:70
-4d76 5:72
-4d78 5:73
-4d7b 5:74
-4d7e 5:75
-4d7f 5:76
-4d82 5:77
-4d84 5:78
-4d85 5:83
-4d87 5:84
-4d89 5:85
-4d8b 5:86
-4d8c 5:87
-4d8e 5:88
-4d90 5:89
-4d91 5:92
-4d93 5:93
-4d96 5:94
-4d97 5:95
-4d99 5:96
-4d9b 5:97
-4d9d 5:98
-4da0 5:100
-4da2 5:101
-4da4 5:102
-4da6 5:104
-4da9 5:105
-4dac 5:111
-4dae 5:112
-4db0 5:113
-4db2 5:114
-4db3 5:115
-4db5 5:116
-4db7 5:117
-4db8 5:120
-4dba 5:121
-4dbd 5:122
-4dbe 5:123
-4dc0 5:124
-4dc2 5:125
-4dc4 5:126
-4dc7 5:128
-4dc9 5:130
-4dca 5:132
-4dcc 5:133
-4dce 5:135
-4dd1 6:8
-4dd4 6:9
-4dd7 6:10
-4dda 6:11
-4ddd 6:12
-4de0 6:13
-4de3 6:14
-4de6 6:15
-4de9 6:16
-4dec 6:17
-4def 6:18
-4df2 6:22
-4df5 6:23
-4df7 6:24
-4dfa 6:26
-4dfc 6:27
-4dff 6:31
-4e02 6:32
-4e04 6:33
-4e07 7:5
-4e09 7:6
-4e0c 7:7
-4e0e 7:8
-4e10 7:10
-4e12 7:11
-4e15 7:12
-4e16 7:13
-4e17 7:14
-4e19 7:15
-4e1c 7:16
-4e1d 7:17
-4e1e 7:18
-4e20 7:19
-4e22 7:20
-4e23 7:24
-4e26 7:26
-4e27 7:27
-4e29 7:28
-4e2a 8:2
-4e32 8:9
-4e33 8:10
-4e34 8:11
-4e35 8:12
-4e36 8:13
-4e38 8:14
-4e3a 8:15
-4e3b 8:16
-4e3c 8:22
-4e3e 8:23
-4e40 8:24
-4e42 8:25
-4e43 8:26
-4e45 8:27
-4e47 8:28
-4e48 8:29
-4e4a 8:30
-4e4c 8:34
-4e4f 8:35
-4e51 8:36
-4e54 8:37
-4e56 8:38
-4e57 8:44
-4e59 8:45
-4e5b 8:46
-4e5d 8:47
-4e5e 8:48
-4e60 8:49
-4e62 8:50
-4e63 8:51
-4e65 8:52
-4e67 8:56
-4e6a 8:57
-4e6c 8:58
-4e6f 8:59
-4e71 8:60
-4e72 8:66
-4e74 8:67
-4e76 8:68
-4e78 8:69
-4e79 8:70
-4e7b 8:71
-4e7d 8:72
-4e7e 8:73
-4e80 8:74
-4e82 8:78
-4e85 8:79
-4e87 8:80
-4e8a 8:81
-4e8b 8:82
-4e8d 8:83
-4e8e 9:15
-4f00 9:18
-5000 9:31
+1164 2:1236
+1165 2:1239
+1167 2:1240
+1169 2:1241
+116b 2:1242
+116d 2:1243
+116f 2:1244
+1171 2:1245
+1174 2:1246
+1176 2:1247
+1178 2:1248
+117b 2:1249
+117e 2:1250
+1180 2:1251
+1183 2:1252
+1185 2:1253
+1188 2:1254
+118b 2:1255
+118d 2:1256
+1190 2:1257
+1193 2:1258
+1195 2:1259
+1198 2:1260
+119a 2:1261
+119d 2:1262
+11a0 2:1263
+11a3 2:1264
+11a6 2:1265
+11a8 2:1266
+11aa 2:1267
+11ad 2:1268
+11ae 2:1271
+11b0 2:1272
+11b2 2:1273
+11b4 2:1274
+11b6 2:1276
+11b8 2:1277
+11ba 2:1278
+11bc 2:1279
+11be 2:1280
+11c0 2:1281
+11c3 2:1282
+11c5 2:1283
+11c8 2:1284
+11cb 2:1285
+11cd 2:1286
+11d0 2:1287
+11d2 2:1288
+11d5 2:1289
+11d8 2:1291
+11da 2:1292
+11dd 2:1293
+11e0 2:1294
+11e2 2:1295
+11e5 2:1296
+11e7 2:1297
+11ea 2:1298
+11ed 2:1299
+11f0 2:1300
+11f3 2:1302
+11f5 2:1303
+11f8 2:1304
+11fb 2:1305
+11fd 2:1306
+1200 2:1307
+1202 2:1308
+1205 2:1309
+1208 2:1311
+120a 2:1312
+120d 2:1313
+1210 2:1314
+1212 2:1315
+1215 2:1316
+1217 2:1317
+121a 2:1318
+121d 2:1319
+1220 2:1320
+1223 2:1322
+1224 2:1331
+1227 2:1332
+1229 2:1334
+122c 2:1335
+122e 2:1336
+1230 2:1338
+1233 2:1339
+1234 2:1340
+1236 2:1341
+1239 2:1342
+123c 2:1344
+123d 2:1348
+123f 2:1349
+1242 2:1350
+1244 2:1351
+1247 2:1352
+1249 2:1353
+124c 2:1354
+124e 2:1355
+1251 2:1356
+1252 2:1359
+1255 2:1360
+1258 2:1361
+1259 2:1369
+125c 2:1370
+125e 2:1371
+1260 2:1372
+1262 2:1373
+1265 2:1374
+1268 2:1376
+126a 2:1378
+126c 2:1380
+126f 2:1382
+1272 2:1383
+1273 2:1384
+1275 2:1385
+1278 2:1386
+1279 2:1387
+127b 2:1389
+127c 2:1393
+127f 2:1394
+1280 2:1395
+1282 2:1396
+1285 2:1397
+1287 2:1398
+128a 2:1400
+128d 2:1401
+128e 2:1402
+1290 2:1403
+1293 2:1404
+1295 2:1405
+1298 2:1407
+1299 2:1410
+129a 2:1411
+129b 2:1412
+129c 2:1413
+129f 2:1414
+12a2 2:1415
+12a3 2:1416
+12a6 2:1417
+12a9 2:1418
+12ab 2:1419
+12ae 2:1420
+12b1 2:1421
+12b2 2:1422
+12b5 2:1423
+12b6 2:1424
+12b8 2:1425
+12bb 2:1426
+12bc 2:1427
+12bf 2:1428
+12c2 2:1429
+12c3 2:1430
+12c5 2:1431
+12c8 2:1432
+12cb 2:1433
+12cc 2:1434
+12ce 2:1435
+12d1 2:1436
+12d4 2:1437
+12d7 2:1438
+12d9 2:1439
+12dc 2:1441
+12de 2:1442
+12e1 2:1443
+12e2 2:1445
+12e5 2:1446
+12e6 2:1451
+12e8 2:1452
+12ea 2:1453
+12ec 2:1454
+12ee 2:1455
+12f0 2:1457
+12f2 2:1458
+12f4 2:1459
+12f6 2:1460
+12f8 2:1461
+12fa 2:1462
+12fc 2:1463
+12fe 2:1464
+12ff 2:1466
+1301 2:1467
+1303 2:1468
+1305 2:1469
+1307 2:1470
+1309 2:1471
+130b 2:1472
+130d 2:1473
+130e 2:1475
+1310 2:1476
+1312 2:1477
+1314 2:1478
+1316 2:1479
+1318 2:1480
+131a 2:1481
+131b 2:1483
+131d 2:1484
+131e 2:1487
+1320 2:1489
+1322 2:1490
+1324 2:1491
+1326 2:1492
+1328 2:1493
+132a 2:1494
+132c 2:1495
+132d 2:1497
+132f 2:1498
+1331 2:1499
+1333 2:1500
+1335 2:1501
+1337 2:1502
+1339 2:1503
+133b 2:1504
+133c 2:1506
+133e 2:1507
+1340 2:1508
+1342 2:1509
+1344 2:1510
+1345 2:1512
+1347 2:1513
+1349 2:1514
+134b 2:1515
+134d 2:1516
+134f 2:1517
+1351 2:1518
+1353 2:1519
+1354 2:1521
+1356 2:1522
+1357 2:1524
+1359 2:1525
+135b 2:1526
+135d 2:1527
+135f 2:1528
+1361 2:1529
+1363 2:1530
+1365 2:1531
+1367 2:1532
+1369 2:1533
+136b 2:1534
+136d 2:1535
+136e 2:1537
+1370 2:1538
+1371 2:1540
+1373 2:1541
+1375 2:1542
+1377 2:1543
+1379 2:1544
+137b 2:1545
+137d 2:1546
+137f 2:1547
+1380 2:1549
+1382 2:1550
+1384 2:1551
+1386 2:1552
+1388 2:1553
+138a 2:1554
+138c 2:1555
+138d 2:1557
+138f 2:1558
+1390 2:1560
+1392 2:1561
+1393 2:1564
+1396 2:1565
+1398 2:1566
+139a 2:1568
+139c 2:1570
+139f 2:1571
+13a0 2:1572
+13a2 2:1573
+13a3 2:1574
+13a5 2:1575
+13a8 2:1576
+13aa 2:1578
+13ab 2:1580
+13ac 2:1581
+13ad 2:1582
+13b0 2:1583
+13b2 2:1584
+13b5 2:1585
+13b7 2:1586
+13ba 2:1588
+13bb 2:1589
+13bc 2:1591
+13be 2:1592
+13c1 2:1593
+13c3 2:1594
+13c6 2:1595
+13c7 2:1602
+13ca 2:1603
+13cd 2:1604
+13ce 2:1607
+13d0 2:1608
+13d3 2:1609
+13d5 2:1610
+13d8 2:1611
+13d9 2:1616
+13dc 2:1617
+13df 2:1618
+13e0 2:1621
+13e2 2:1622
+13e5 2:1623
+13e7 2:1624
+13ea 2:1625
+13eb 2:1630
+13ee 2:1631
+13f0 2:1633
+13f3 2:1634
+13f6 2:1635
+13f9 2:1636
+13fa 2:1637
+13fc 2:1638
+13fe 2:1639
+13ff 2:1646
+1401 2:1647
+1404 2:1648
+1406 2:1649
+1409 2:1650
+140a 2:1653
+140b 2:1654
+140e 2:1655
+1410 2:1656
+1413 2:1657
+1415 2:1658
+1418 2:1660
+1419 2:1666
+141a 2:1667
+141d 2:1668
+141f 2:1669
+1422 2:1670
+1424 2:1671
+1427 2:1673
+1428 2:1679
+142a 2:1681
+142d 2:1683
+1430 2:1684
+1431 2:1685
+1433 2:1686
+1434 2:1694
+1436 2:1695
+1438 2:1696
+143a 2:1697
+143d 2:1698
+143f 2:1699
+1441 2:1701
+1442 2:1708
+1460 2:1709
+147e 2:1710
+149c 2:1711
+14ba 2:1712
+14d8 2:1713
+14f6 2:1714
+1514 2:1720
+1534 2:1722
+1554 2:1724
+1574 2:1726
+1594 2:1728
+15b4 2:1730
+15d4 2:1732
+15f4 2:1734
+1614 2:1736
+1634 2:1738
+1654 2:1740
+1674 2:1742
+1694 2:1744
+16b4 2:1746
+16d4 2:1748
+16f4 2:1750
+1714 2:1752
+1734 2:1754
+1754 2:1756
+1774 2:1758
+1794 2:1760
+17b4 2:1762
+17d4 2:1764
+17f4 2:1766
+1814 2:1768
+1834 2:1770
+1854 2:1772
+1874 2:1774
+1894 2:1776
+18b4 2:1778
+18d4 2:1780
+18f4 2:1782
+1914 2:1784
+1934 2:1786
+1954 2:1788
+1974 2:1790
+1994 2:1792
+19b4 2:1794
+19d4 2:1796
+19f4 2:1798
+1a14 2:1800
+1a34 2:1802
+1a54 2:1804
+1a74 2:1806
+1a94 2:1808
+1ab4 2:1810
+1ad4 2:1812
+1af4 2:1814
+1b14 2:1816
+1b34 2:1820
+1b48 2:1821
+1b5c 2:1822
+1b70 2:1823
+1b84 2:1824
+1b96 2:1834
+1baa 2:1835
+1bbe 2:1836
+1bd2 2:1837
+1be6 2:1838
+1bfa 2:1839
+1c08 2:1849
+1c0c 2:1851
+1c10 2:1853
+1c14 2:1855
+1c18 2:1857
+1c1c 2:1859
+1c20 2:1861
+1c24 2:1863
+1c28 2:1865
+1c2c 2:1867
+1c30 2:1869
+1c34 2:1871
+1c38 2:1873
+1c3c 2:1875
+1c40 2:1877
+1c44 2:1879
+1c48 2:1881
+1c4c 2:1883
+1c50 2:1885
+1c54 2:1887
+1c58 2:1889
+1c5c 2:1891
+1c60 2:1893
+1c64 2:1895
+1c68 2:1897
+1c6c 2:1899
+1c70 2:1901
+1c74 2:1903
+1c78 2:1905
+1c7c 2:1907
+1c80 2:1909
+1c84 2:1911
+1c88 2:1913
+1c8c 2:1915
+1c90 2:1917
+1c94 2:1919
+1c98 2:1921
+1c9c 2:1923
+1ca0 2:1925
+1ca4 2:1927
+1ca8 2:1929
+1cac 2:1931
+1cb0 2:1933
+1cb4 2:1935
+1cb8 2:1937
+1cbc 2:1939
+1cc0 2:1941
+1cc4 2:1943
+1cc8 2:1945
+1ccc 2:1947
+1cd0 2:1949
+1cd4 2:1951
+1cd8 2:1953
+1cdc 2:1955
+1ce0 2:1957
+1ce4 2:1959
+1ce8 2:1961
+1cec 2:1963
+1cf0 2:1965
+1cf4 2:1967
+1cf8 2:1969
+1cfc 2:1971
+1d00 2:1973
+1d04 2:1975
+1d08 2:1977
+1d0c 2:1979
+1d10 2:1981
+1d14 2:1983
+1d18 2:1985
+1d1c 2:1987
+1d20 2:1989
+1d24 2:1991
+1d28 2:1993
+1d2c 2:1995
+1d30 2:1997
+1d34 2:1999
+1d38 2:2001
+1d3c 2:2003
+1d40 2:2005
+1d44 2:2007
+1d48 2:2009
+1d4c 2:2011
+1d50 2:2013
+1d54 2:2019
+1d58 2:2021
+1d5c 2:2023
+1d60 2:2028
+1d64 2:2030
+1d68 2:2032
+1d6c 2:2034
+1d70 2:2036
+1d74 2:2038
+1d78 2:2040
+1d7c 2:2042
+1d80 2:2044
+1d84 2:2046
+1d88 2:2048
+1d8c 2:2050
+1d90 2:2052
+1d94 2:2054
+1d98 2:2056
+1d9c 2:2060
+1da8 2:2061
+1db4 2:2062
+1dc0 2:2063
+1dcc 2:2064
+1dd8 2:2065
+1de4 2:2066
+1df0 2:2067
+1dfc 2:2068
+1e08 2:2069
+1e14 2:2070
+1e20 2:2071
+1e2c 2:2072
+1e38 2:2073
+1e44 2:2074
+1e50 2:2075
+1e5c 2:2076
+1e66 2:2085
+1e67 2:2086
+1e68 2:2087
+1e69 2:2088
+1e6a 2:2089
+1e6b 2:2090
+1e6c 2:2093
+1e6d 2:2094
+1e6e 2:2095
+1e6f 2:2096
+1e70 2:2097
+1e71 2:2098
+1e72 2:2102
+1e73 2:2103
+1e74 2:2104
+1e75 2:2105
+1e76 2:2106
+1e77 2:2107
+1e78 2:2110
+1e79 2:2111
+1e7a 2:2112
+1e7b 2:2113
+1e7c 2:2114
+1e7d 2:2115
+1e7e 2:2118
+1e7f 2:2119
+1e80 2:2120
+1e81 2:2121
+1e82 2:2122
+1e83 2:2123
+1e84 2:2126
+1e85 2:2127
+1e86 2:2128
+1e87 2:2129
+1e88 2:2130
+1e89 2:2131
+1e8a 2:2134
+1e8b 2:2135
+1e8c 2:2136
+1e8d 2:2137
+1e8e 2:2138
+1e8f 2:2139
+1e90 2:2142
+1e91 2:2143
+1e92 2:2144
+1e93 2:2145
+1e94 2:2146
+1e95 2:2147
+1e96 2:2150
+1e97 2:2151
+1e98 2:2152
+1e99 2:2153
+1e9a 2:2154
+1e9b 2:2155
+1e9c 2:2158
+1e9d 2:2159
+1e9e 2:2160
+1e9f 2:2161
+1ea0 2:2162
+1ea1 2:2163
+1ea2 2:2166
+1ea3 2:2167
+1ea4 2:2168
+1ea5 2:2169
+1ea6 2:2170
+1ea7 2:2171
+1ea8 2:2174
+1ea9 2:2175
+1eaa 2:2176
+1eab 2:2177
+1eac 2:2178
+1ead 2:2179
+1eae 2:2182
+1eaf 2:2183
+1eb0 2:2184
+1eb1 2:2185
+1eb2 2:2186
+1eb3 2:2187
+1eb4 2:2190
+1eb5 2:2191
+1eb6 2:2192
+1eb7 2:2193
+1eb8 2:2194
+1eb9 2:2195
+1eba 2:2198
+1ebb 2:2199
+1ebc 2:2200
+1ebd 2:2201
+1ebe 2:2202
+1ebf 2:2203
+1ec0 2:2206
+1ec1 2:2207
+1ec2 2:2208
+1ec3 2:2209
+1ec4 2:2210
+1ec5 2:2211
+1ec6 2:2214
+1ec7 2:2215
+1ec8 2:2216
+1ec9 2:2217
+1eca 2:2218
+1ecb 2:2219
+1ecc 2:2222
+1ecd 2:2223
+1ece 2:2224
+1ecf 2:2225
+1ed0 2:2226
+1ed1 2:2227
+1ed2 2:2230
+1ed3 2:2231
+1ed4 2:2232
+1ed5 2:2233
+1ed6 2:2234
+1ed7 2:2235
+1ed8 2:2238
+1ed9 2:2239
+1eda 2:2240
+1edb 2:2241
+1edc 2:2242
+1edd 2:2243
+1ede 2:2246
+1edf 2:2247
+1ee0 2:2248
+1ee1 2:2249
+1ee2 2:2250
+1ee3 2:2251
+1ee4 2:2254
+1ee5 2:2255
+1ee6 2:2256
+1ee7 2:2257
+1ee8 2:2258
+1ee9 2:2259
+1eea 2:2262
+1eeb 2:2263
+1eec 2:2264
+1eed 2:2265
+1eee 2:2266
+1eef 2:2267
+1ef0 2:2270
+1ef1 2:2271
+1ef2 2:2272
+1ef3 2:2273
+1ef4 2:2274
+1ef5 2:2275
+1ef6 2:2278
+1ef7 2:2279
+1ef8 2:2280
+1ef9 2:2281
+1efa 2:2282
+1efb 2:2283
+1efc 2:2286
+1efd 2:2287
+1efe 2:2288
+1eff 2:2289
+1f00 2:2290
+1f01 2:2291
+1f02 2:2294
+1f03 2:2295
+1f04 2:2296
+1f05 2:2297
+1f06 2:2298
+1f07 2:2299
+1f08 2:2302
+1f09 2:2303
+1f0a 2:2304
+1f0b 2:2305
+1f0c 2:2306
+1f0d 2:2307
+1f0e 2:2310
+1f0f 2:2311
+1f10 2:2312
+1f11 2:2313
+1f12 2:2314
+1f13 2:2315
+1f14 2:2318
+1f15 2:2319
+1f16 2:2320
+1f17 2:2321
+1f18 2:2322
+1f19 2:2323
+1f1a 2:2326
+1f1b 2:2327
+1f1c 2:2328
+1f1d 2:2329
+1f1e 2:2330
+1f1f 2:2331
+1f20 2:2334
+1f21 2:2335
+1f22 2:2336
+1f23 2:2337
+1f24 2:2338
+1f25 2:2339
+1f26 2:2342
+1f27 2:2343
+1f28 2:2344
+1f29 2:2345
+1f2a 2:2346
+1f2b 2:2347
+1f2c 2:2350
+1f2d 2:2351
+1f2e 2:2352
+1f2f 2:2353
+1f30 2:2354
+1f31 2:2355
+1f32 2:2358
+1f33 2:2359
+1f34 2:2360
+1f35 2:2361
+1f36 2:2362
+1f37 2:2363
+1f38 2:2366
+1f39 2:2367
+1f3a 2:2368
+1f3b 2:2369
+1f3c 2:2370
+1f3d 2:2371
+1f3e 2:2374
+1f3f 2:2375
+1f40 2:2376
+1f41 2:2377
+1f42 2:2378
+1f43 2:2379
+1f44 2:2382
+1f45 2:2383
+1f46 2:2384
+1f47 2:2385
+1f48 2:2386
+1f49 2:2387
+1f4a 2:2390
+1f4b 2:2391
+1f4c 2:2392
+1f4d 2:2393
+1f4e 2:2394
+1f4f 2:2395
+1f50 2:2398
+1f51 2:2399
+1f52 2:2400
+1f53 2:2401
+1f54 2:2402
+1f55 2:2403
+1f56 2:2406
+1f57 2:2407
+1f58 2:2408
+1f59 2:2409
+1f5a 2:2410
+1f5b 2:2411
+1f5c 2:2414
+1f5d 2:2415
+1f5e 2:2416
+1f5f 2:2417
+1f60 2:2418
+1f61 2:2419
+1f62 2:2423
+1f63 2:2424
+1f64 2:2425
+1f65 2:2426
+1f66 2:2427
+1f67 2:2428
+1f68 2:2431
+1f69 2:2432
+1f6a 2:2433
+1f6b 2:2434
+1f6c 2:2435
+1f6d 2:2436
+1f6e 2:2439
+1f6f 2:2440
+1f70 2:2441
+1f71 2:2442
+1f72 2:2443
+1f73 2:2444
+1f74 2:2447
+1f75 2:2448
+1f76 2:2449
+1f77 2:2450
+1f78 2:2451
+1f79 2:2452
+1f7a 2:2455
+1f7b 2:2456
+1f7c 2:2457
+1f7d 2:2458
+1f7e 2:2459
+1f7f 2:2460
+1f80 2:2463
+1f81 2:2464
+1f82 2:2465
+1f83 2:2466
+1f84 2:2467
+1f85 2:2468
+1f86 2:2471
+1f87 2:2472
+1f88 2:2473
+1f89 2:2474
+1f8a 2:2475
+1f8b 2:2476
+1f8c 2:2479
+1f8d 2:2480
+1f8e 2:2481
+1f8f 2:2482
+1f90 2:2483
+1f91 2:2484
+1f92 2:2487
+1f93 2:2488
+1f94 2:2489
+1f95 2:2490
+1f96 2:2491
+1f97 2:2492
+1f98 2:2495
+1f99 2:2496
+1f9a 2:2497
+1f9b 2:2498
+1f9c 2:2499
+1f9d 2:2500
+1f9e 2:2503
+1f9f 2:2504
+1fa0 2:2505
+1fa1 2:2506
+1fa2 2:2507
+1fa3 2:2508
+1fa4 2:2511
+1fa5 2:2512
+1fa6 2:2513
+1fa7 2:2514
+1fa8 2:2515
+1fa9 2:2516
+1faa 2:2519
+1fab 2:2520
+1fac 2:2521
+1fad 2:2522
+1fae 2:2523
+1faf 2:2524
+1fb0 2:2527
+1fb1 2:2528
+1fb2 2:2529
+1fb3 2:2530
+1fb4 2:2531
+1fb5 2:2532
+1fb6 2:2535
+1fb7 2:2536
+1fb8 2:2537
+1fb9 2:2538
+1fba 2:2539
+1fbb 2:2540
+1fbc 2:2547
+1fbd 2:2548
+1fc7 2:2550
+1fc8 2:2551
+1fd2 2:2553
+1fd3 2:2554
+1fde 2:2556
+1fdf 2:2557
+1fe8 2:2559
+1fe9 2:2560
+1ff4 2:2562
+1ff5 2:2563
+1ffd 2:2565
+1ffe 2:2566
+2005 2:2568
+2006 2:2569
+2012 2:2571
+2013 2:2572
+201e 2:2574
+201f 2:2575
+202e 2:2577
+202f 2:2578
+2044 2:2580
+2045 2:2581
+2051 2:2583
+2052 2:2584
+2061 2:2586
+2062 2:2587
+206b 2:2589
+206c 2:2590
+207e 2:2592
+207f 2:2593
+2087 2:2597
+2093 2:2598
+209f 2:2599
+20a7 2:2603
+20b2 2:2605
+20bd 2:2607
+20c8 2:2609
+20d3 2:2611
+20de 2:2613
+20e9 2:2615
+20f4 2:2617
+20ff 2:2619
+210a 2:2621
+2116 2:2623
+2122 2:2625
+212e 2:2627
+213a 2:2629
+2146 2:2631
+2152 2:2633
+215e 2:2637
+216a 2:2638
+2176 2:2639
+217e 2:2644
+217f 2:2645
+2190 2:2647
+2191 2:2648
+21b2 2:2650
+21b3 2:2651
+21d3 2:2653
+21d4 2:2654
+21e2 2:2656
+21e3 2:2657
+2201 2:2659
+2202 2:2660
+221a 2:2663
+221b 2:2664
+223e 2:2666
+223f 2:2667
+2259 2:2669
+225a 2:2670
+2279 2:2672
+227a 2:2673
+228e 2:2675
+228f 2:2676
+22b3 2:2678
+22b4 2:2679
+22d4 2:2681
+22d5 2:2682
+22f9 2:2684
+22fa 2:2685
+2322 2:2687
+2323 2:2688
+234b 2:2690
+234c 2:2691
+2373 2:2693
+2374 2:2694
+2394 2:2696
+2395 2:2697
+23b5 2:2699
+23b6 2:2700
+23da 2:2702
+23db 2:2703
+2403 2:2707
+2404 2:2708
+2420 2:2710
+2421 2:2711
+2430 2:2714
+2431 2:2715
+2447 2:2717
+2448 2:2718
+245b 2:2721
+245c 2:2722
+247e 2:2724
+247f 2:2725
+249d 2:2727
+249e 2:2728
+24bd 2:2730
+24be 2:2731
+24d0 2:2734
+24d1 2:2735
+24e2 2:2738
+24e3 2:2739
+24fe 2:2743
+2526 2:2744
+254e 2:2745
+2576 2:2746
+259e 2:2747
+25c6 2:2748
+25ee 2:2749
+2616 2:2750
+263e 2:2751
+2666 2:2752
+268e 2:2753
+26b6 2:2754
+26de 2:2755
+2706 2:2756
+272e 2:2757
+2756 2:2758
+277e 2:2759
+27a6 2:2760
+27ce 2:2761
+27f6 2:2762
+281e 2:2763
+2846 2:2764
+286e 2:2765
+2896 2:2766
+28be 2:2767
+28e6 2:2768
+290e 2:2769
+2936 2:2770
+295e 2:2771
+2986 2:2772
+29ae 2:2773
+29d6 2:2774
+29fe 2:2775
+2a26 2:2776
+2a4e 2:2777
+2a76 2:2778
+2a9e 2:2779
+2ac6 2:2780
+2aee 2:2781
+2b16 2:2782
+2b3e 2:2783
+2b66 2:2784
+2b8e 2:2785
+2bb6 2:2786
+2bde 2:2787
+2c06 2:2788
+2c2e 2:2789
+2c56 2:2790
+2c7e 2:2791
+2ca6 2:2792
+2cce 2:2793
+2cf6 2:2794
+2d1e 2:2795
+2d46 2:2796
+2d6f 2:2801
+2d71 2:2802
+2d73 2:2803
+2d75 2:2804
+2d77 2:2805
+2d79 2:2806
+2d7b 2:2807
+2d7d 2:2808
+2d7f 2:2809
+2d81 2:2810
+2d83 2:2815
+2d86 2:2816
+2d8f 2:2817
+2d98 2:2818
+2da1 2:2819
+2daa 2:2820
+2db3 2:2821
+2dbc 2:2822
+2dc5 2:2823
+2dce 2:2824
+2dd7 2:2825
+2de0 2:2826
+2de9 2:2827
+2df2 2:2828
+2dfb 2:2829
+2e04 2:2834
+2e07 2:2835
+2e15 2:2836
+2e23 2:2837
+2e31 2:2838
+2e3f 2:2839
+2e4d 2:2840
+2e5b 2:2841
+2e69 2:2842
+2e77 2:2843
+2e85 2:2844
+2e93 2:2845
+2ea1 2:2846
+2eaf 2:2847
+2ebd 2:2848
+2ecb 2:2849
+2ed9 2:2850
+2ee7 2:2851
+2ef5 2:2852
+2f03 2:2857
+2f06 2:2858
+2f15 2:2859
+2f24 2:2860
+2f33 2:2861
+2f42 2:2862
+2f51 2:2863
+2f60 2:2864
+2f6f 2:2865
+2f7e 2:2866
+2f8d 2:2867
+2f9c 2:2868
+2fab 2:2869
+2fba 2:2870
+2fc9 2:2871
+2fd8 2:2876
+2fdb 2:2877
+2fe8 2:2878
+2ff5 2:2879
+3002 2:2880
+300f 2:2881
+301c 2:2882
+3029 2:2883
+3036 2:2884
+3043 2:2885
+3050 2:2886
+305d 2:2887
+306a 2:2888
+3077 2:2889
+3084 2:2890
+3091 2:2896
+3094 2:2897
+30a3 2:2898
+30b2 2:2899
+30c1 2:2900
+30d0 2:2901
+30df 2:2902
+30ee 2:2903
+30fd 2:2904
+310c 2:2905
+311b 2:2906
+312a 2:2907
+3139 2:2908
+3148 2:2909
+3157 2:2910
+3166 2:2915
+3169 2:2916
+3178 2:2917
+3187 2:2918
+3196 2:2919
+31a5 2:2920
+31b4 2:2921
+31c3 2:2922
+31d2 2:2923
+31e1 2:2924
+31f0 2:2925
+31ff 2:2926
+320e 2:2927
+321d 2:2928
+322c 2:2929
+323b 2:2934
+323e 2:2935
+324b 2:2936
+3258 2:2937
+3265 2:2938
+3272 2:2939
+327f 2:2940
+328c 2:2941
+3299 2:2942
+32a6 2:2943
+32b3 2:2944
+32c0 2:2945
+32cd 2:2946
+32da 2:2947
+32e7 2:2952
+32ea 2:2953
+3300 2:2954
+3316 2:2955
+332c 2:2956
+3342 2:2957
+3358 2:2958
+336e 2:2959
+3384 2:2960
+339a 2:2961
+33b0 2:2962
+33c6 2:2963
+33dc 2:2964
+33f2 2:2965
+3408 2:2969
+340b 2:2970
+3424 2:2971
+343d 2:2972
+3456 2:2973
+346f 2:2974
+3488 2:2975
+34a1 2:2976
+34ba 2:2977
+34d3 2:2978
+34ec 2:2979
+3505 2:2980
+351e 2:2981
+3537 2:2982
+3550 2:2987
+3553 2:2988
+356f 2:2989
+358b 2:2990
+35a7 2:2991
+35c3 2:2992
+35df 2:2993
+35fb 2:2994
+3617 2:2995
+3633 2:2996
+364f 2:2997
+366b 2:2998
+3687 2:2999
+36a3 2:3000
+36bf 2:3001
+36db 2:3002
+36f7 2:3003
+3713 2:3004
+372f 2:3036
+3757 2:3037
+377f 2:3038
+37a7 2:3039
+37cf 2:3040
+37f7 2:3041
+381f 2:3042
+3847 2:3043
+386f 2:3044
+3897 2:3045
+38bf 2:3046
+38e7 2:3047
+390f 2:3048
+3937 2:3049
+395f 2:3050
+3987 2:3051
+39af 2:3052
+39d7 2:3053
+39ff 2:3054
+3a27 2:3055
+3a4f 2:3056
+3a77 2:3057
+3a9f 2:3058
+3ac7 2:3059
+3aef 2:3060
+3b17 2:3061
+3b3f 2:3062
+3b67 2:3063
+3b8f 2:3064
+3bb7 2:3065
+3bdf 2:3066
+3c07 2:3067
+3c2f 2:3068
+3c57 2:3069
+3c7f 2:3070
+3ca7 2:3071
+3ccf 2:3072
+3cf7 2:3073
+3d1f 2:3074
+3d47 2:3075
+3d6f 2:3076
+3d97 2:3077
+3dbf 2:3078
+3de7 2:3079
+3e0f 2:3080
+3e37 2:3081
+3e5f 2:3082
+3e87 2:3083
+3eaf 2:3084
+3ed7 2:3085
+3eff 2:3086
+3f27 2:3087
+3f4f 2:3088
+3f77 2:3089
+3f9f 2:3090
+3fc7 2:3098
+3fef 2:3099
+4017 2:3100
+403f 2:3101
+4067 2:3102
+408f 2:3103
+40b7 2:3104
+40df 2:3105
+4107 2:3106
+412f 2:3107
+4157 2:3108
+417f 2:3109
+41a7 2:3110
+41cf 2:3111
+41f7 2:3112
+421f 2:3113
+4247 2:3114
+426f 2:3115
+4297 2:3116
+42bf 2:3117
+42e7 2:3118
+430f 2:3119
+4337 2:3120
+435f 2:3121
+4387 2:3122
+43af 2:3123
+43d7 2:3124
+43ff 2:3125
+4427 2:3126
+444f 2:3127
+4477 2:3128
+449f 2:3129
+44c7 2:3130
+44ef 2:3131
+4517 2:3132
+453f 2:3133
+4567 2:3134
+458f 2:3135
+45b7 2:3136
+45df 2:3137
+4607 2:3138
+462f 2:3139
+4657 2:3140
+467f 2:3141
+46a7 2:3142
+46cf 2:3143
+46f7 2:3144
+471f 2:3145
+4747 2:3146
+476f 2:3147
+4797 2:3148
+47bf 2:3149
+47e7 2:3150
+480f 2:3151
+4837 4:7
+4900 4:8
+4960 4:11
+496c 4:13
+4972 4:15
+4978 4:17
+497e 4:19
+4984 4:21
+498a 4:23
+4990 4:25
+4996 4:27
+499c 4:29
+49a2 4:31
+49a8 4:33
+49ae 4:35
+49b4 4:37
+49c0 4:39
+49c6 4:41
+49cc 4:43
+49d2 4:45
+49d8 4:47
+49de 4:51
+49df 4:53
+49e0 4:55
+49e1 4:60
+49e2 4:62
+49e3 4:65
+49e4 4:71
+49ea 4:74
+49eb 4:79
+49ec 4:82
+49ed 4:84
+49ee 4:86
+49ef 4:88
+49f0 4:91
+49f1 4:94
+49f2 4:99
+49f3 4:104
+49f4 4:108
+4a00 4:110
+4a30 4:112
+4a60 4:118
+4a80 4:120
+4a81 4:121
+4a82 4:122
+4a83 4:123
+4a84 4:127
+4aa4 4:129
+4aa5 4:130
+4aa6 4:131
+4aa7 4:132
+4aa8 4:133
+4aa9 4:134
+4aaa 4:135
+4aab 4:136
+4aac 4:137
+4aad 4:138
+4aae 4:139
+4aaf 4:140
+4ab0 4:141
+4ab1 4:175
+4ab3 4:176
+4ab6 4:178
+4ab9 4:179
+4abb 4:180
+4abe 4:182
+4ac0 4:183
+4ac3 4:184
+4ac6 4:185
+4ac8 4:186
+4acb 4:187
+4acd 4:188
+4ad0 4:189
+4ad3 4:192
+4ad6 4:193
+4ad8 4:195
+4ada 4:196
+4adc 4:197
+4ade 4:198
+4adf 4:199
+4ae1 4:200
+4ae3 4:201
+4ae4 4:202
+4ae7 4:203
+4ae8 4:204
+4aea 4:205
+4aec 4:206
+4aef 4:207
+4af2 4:208
+4af4 4:209
+4af7 4:210
+4af9 4:211
+4afc 4:212
+4aff 4:213
+4b00 4:224
+4b02 4:225
+4b04 4:226
+4b06 4:227
+4b08 4:230
+4b0a 4:231
+4b0c 4:232
+4b0f 4:233
+4b10 4:235
+4b12 4:236
+4b15 4:237
+4b16 4:239
+4b18 4:240
+4b1b 4:241
+4b1c 4:243
+4b1e 4:244
+4b21 4:245
+4b22 4:247
+4b24 4:248
+4b27 4:249
+4b28 4:251
+4b2a 4:252
+4b2d 4:253
+4b2e 4:264
+4b30 4:265
+4b32 4:266
+4b34 4:267
+4b36 4:268
+4b38 4:269
+4b3a 4:270
+4b3c 4:275
+4b3f 4:276
+4b41 4:279
+4b43 4:280
+4b45 4:284
+4b48 4:285
+4b4a 4:286
+4b4d 4:287
+4b4f 4:288
+4b51 4:289
+4b53 4:290
+4b55 4:291
+4b57 4:292
+4b59 4:293
+4b5b 4:295
+4b5d 4:299
+4b60 4:300
+4b61 4:301
+4b63 4:302
+4b65 4:306
+4b67 4:307
+4b69 4:308
+4b6c 4:309
+4b6e 4:310
+4b70 4:311
+4b72 4:312
+4b74 4:313
+4b76 4:320
+4b79 4:321
+4b7b 4:322
+4b7e 4:323
+4b80 4:324
+4b83 4:325
+4b85 4:326
+4b88 4:327
+4b8a 4:328
+4b8c 4:330
+4b8f 4:331
+4b92 4:334
+4b95 4:335
+4b98 4:337
+4b9b 4:338
+4b9e 4:340
+4ba1 4:341
+4ba4 4:343
+4ba7 4:344
+4baa 4:346
+4bad 4:347
+4bb0 4:349
+4bb3 4:350
+4bb6 4:352
+4bb9 4:353
+4bbc 4:356
+4bbf 4:357
+4bc2 4:359
+4bc5 4:360
+4bc8 4:362
+4bcb 4:363
+4bce 4:365
+4bd1 4:366
+4bd4 4:368
+4bd7 4:369
+4bd9 4:370
+4bdc 4:371
+4bde 4:372
+4be1 4:373
+4be3 4:374
+4be6 4:375
+4be8 4:377
+4bea 4:378
+4bed 4:379
+4bf0 4:381
+4bf3 4:382
+4bf6 4:384
+4bf9 4:385
+4bfc 4:387
+4bff 4:388
+4c02 4:390
+4c05 4:391
+4c08 4:396
+4c0a 4:397
+4c0c 4:399
+4c0f 4:400
+4c11 4:401
+4c14 4:402
+4c16 4:403
+4c18 4:404
+4c1a 4:405
+4c1c 4:406
+4c1e 4:416
+4c20 4:417
+4c22 4:419
+4c24 4:420
+4c27 4:421
+4c29 4:422
+4c2b 4:431
+4c2e 4:432
+4c30 4:433
+4c33 4:435
+4c35 4:436
+4c37 4:437
+4c39 4:438
+4c3b 4:440
+4c3d 4:443
+4c3f 4:444
+4c41 4:445
+4c43 4:446
+4c45 4:447
+4c48 4:451
+4c4b 4:452
+4c4e 4:455
+4c51 4:456
+4c54 4:460
+4c57 4:461
+4c5a 4:465
+4c5c 4:467
+4c5f 4:468
+4c62 4:469
+4c63 4:470
+4c65 4:471
+4c67 4:484
+4c69 4:486
+4c6c 4:487
+4c6f 4:488
+4c70 4:489
+4c72 4:490
+4c74 4:498
+4c76 4:500
+4c79 4:501
+4c7c 4:502
+4c7d 4:503
+4c7f 4:504
+4c81 4:507
+4c84 4:508
+4c87 4:511
+4c8a 4:512
+4c8d 4:516
+4c90 4:517
+4c93 4:520
+4c96 4:521
+4c99 4:524
+4c9c 4:525
+4c9f 4:528
+4ca2 4:530
+4ca5 4:539
+4ca6 4:547
+4ca8 4:548
+4ca9 4:549
+4cab 4:550
+4cad 4:551
+4caf 4:553
+4cb0 4:562
+4cb2 4:563
+4cb3 4:564
+4cb5 4:565
+4cb7 4:566
+4cb9 4:568
+4cba 4:591
+4cbc 4:592
+4cbf 4:594
+4cc2 4:595
+4cc4 4:596
+4cc7 4:598
+4cc9 4:599
+4ccc 4:600
+4ccf 4:601
+4cd1 4:602
+4cd4 4:603
+4cd6 4:604
+4cd9 4:605
+4cdc 4:607
+4cde 4:608
+4ce0 4:609
+4ce2 4:610
+4ce4 4:612
+4ce6 4:613
+4ce8 4:614
+4cea 4:615
+4ceb 4:616
+4cee 4:617
+4cf0 4:618
+4cf1 4:620
+4cf4 4:621
+4cf6 4:622
+4cf7 4:624
+4cfa 4:625
+4cfc 4:626
+4cfd 4:628
+4d00 4:629
+4d02 4:630
+4d03 4:632
+4d06 4:633
+4d08 4:634
+4d09 4:636
+4d0c 4:637
+4d0e 4:638
+4d0f 4:649
+4d11 4:650
+4d13 4:651
+4d15 4:652
+4d17 4:653
+4d19 4:654
+4d1b 4:655
+4d1d 4:656
+4d1f 4:662
+4d21 4:663
+4d23 4:664
+4d25 4:666
+4d28 4:667
+4d29 4:668
+4d2b 4:669
+4d2d 4:670
+4d2f 4:671
+4d31 4:672
+4d32 4:673
+4d33 4:674
+4d36 4:678
+4d38 4:679
+4d3a 4:680
+4d3c 4:682
+4d3f 4:683
+4d41 4:684
+4d44 4:685
+4d45 4:686
+4d47 4:687
+4d49 4:688
+4d4b 4:690
+4d4d 4:691
+4d4f 4:692
+4d51 4:693
+4d53 4:694
+4d55 4:695
+4d57 4:697
+4d59 4:699
+4d5b 4:700
+4d5e 4:701
+4d61 4:702
+4d63 4:703
+4d65 4:704
+4d68 4:705
+4d6b 4:706
+4d6d 4:707
+4d6f 4:709
+4d72 4:710
+4d75 4:713
+4d78 4:714
+4d7b 4:716
+4d7e 4:717
+4d81 4:719
+4d84 4:720
+4d87 4:722
+4d8a 4:723
+4d8d 4:725
+4d90 4:726
+4d93 4:728
+4d96 4:729
+4d99 4:731
+4d9c 4:732
+4d9f 4:735
+4da2 4:736
+4da5 4:738
+4da8 4:739
+4dab 4:741
+4dae 4:742
+4db1 4:744
+4db4 4:745
+4db7 4:747
+4db9 4:748
+4dbc 4:749
+4dbf 4:750
+4dc1 4:751
+4dc3 4:752
+4dc6 4:753
+4dc9 4:754
+4dcb 4:757
+4dcd 4:758
+4dd0 4:760
+4dd3 4:761
+4dd6 4:763
+4dd9 4:764
+4ddc 4:766
+4ddf 4:767
+4de2 4:769
+4de5 4:770
+4de8 4:771
+4deb 4:776
+4ded 4:777
+4def 4:779
+4df1 4:780
+4df4 4:781
+4df7 4:782
+4df9 4:783
+4dfb 4:784
+4dfd 4:785
+4dff 4:786
+4e01 4:796
+4e03 4:797
+4e05 4:799
+4e07 4:800
+4e0a 4:801
+4e0c 4:802
+4e0e 4:811
+4e10 4:812
+4e13 4:813
+4e16 4:815
+4e18 4:816
+4e1a 4:817
+4e1c 4:818
+4e1e 4:820
+4e20 4:823
+4e22 4:824
+4e24 4:825
+4e26 4:826
+4e28 4:827
+4e2b 4:831
+4e2e 4:832
+4e31 4:835
+4e34 4:836
+4e37 4:840
+4e3a 4:841
+4e3d 4:845
+4e3f 4:847
+4e42 4:848
+4e45 4:849
+4e46 4:850
+4e48 4:851
+4e4a 4:864
+4e4c 4:866
+4e4f 4:867
+4e52 4:868
+4e53 4:869
+4e55 4:870
+4e57 4:878
+4e59 4:880
+4e5c 4:881
+4e5f 4:882
+4e60 4:883
+4e62 4:884
+4e64 4:887
+4e67 4:888
+4e6a 4:891
+4e6d 4:892
+4e70 4:896
+4e73 4:897
+4e76 4:900
+4e79 4:901
+4e7c 4:904
+4e7f 4:905
+4e82 4:909
+4e85 4:910
+4e88 4:919
+4e8b 4:920
+4e8d 4:922
+4e8f 4:924
+4e91 4:925
+4e93 4:926
+4e95 4:927
+4e96 4:928
+4e98 4:929
+4e9a 4:930
+4e9b 4:932
+4e9d 4:933
+4e9f 4:934
+4ea0 4:935
+4ea2 4:936
+4ea4 4:937
+4ea5 4:939
+4ea7 4:940
+4ea9 4:941
+4eaa 4:942
+4eac 4:943
+4eae 4:944
+4eaf 4:945
+4eb2 4:946
+4eb3 4:947
+4eb5 4:948
+4eb7 4:949
+4eba 4:950
+4ebd 4:951
+4ebf 4:952
+4ec2 4:953
+4ec4 4:954
+4ec7 4:955
+4eca 4:956
+4ecb 4:963
+4ecc 4:969
+4ecd 4:970
+4ee4 4:972
+4ee5 4:973
+4ef8 4:975
+4ef9 4:976
+4f0f 4:979
+4f18 5:8
+4f19 5:12
+4f1a 5:13
+4f1d 5:14
+4f1e 5:19
+4f1f 5:20
+4f21 5:21
+4f23 5:22
+4f25 5:23
+4f26 5:24
+4f28 5:25
+4f2a 5:27
+4f2d 5:28
+4f2f 5:29
+4f32 5:32
+4f34 5:33
+4f36 5:34
+4f39 5:35
+4f3a 5:36
+4f3c 5:37
+4f3f 5:38
+4f40 5:39
+4f42 5:40
+4f45 5:41
+4f46 5:42
+4f48 5:43
+4f4b 5:45
+4f4d 5:46
+4f50 5:47
+4f52 5:48
+4f55 5:49
+4f57 5:50
+4f5a 5:51
+4f5d 5:52
+4f60 5:53
+4f61 5:54
+4f64 5:55
+4f66 5:56
+4f67 5:62
+4f68 5:63
+4f6a 5:64
+4f6c 5:65
+4f6e 5:66
+4f6f 5:67
+4f71 5:68
+4f73 5:70
+4f76 5:72
+4f78 5:73
+4f7b 5:74
+4f7e 5:75
+4f7f 5:76
+4f82 5:77
+4f84 5:78
+4f85 5:83
+4f87 5:84
+4f89 5:85
+4f8b 5:86
+4f8c 5:87
+4f8e 5:88
+4f90 5:89
+4f91 5:92
+4f93 5:93
+4f96 5:94
+4f97 5:95
+4f99 5:96
+4f9b 5:97
+4f9d 5:98
+4fa0 5:100
+4fa2 5:101
+4fa4 5:102
+4fa6 5:104
+4fa9 5:105
+4fac 5:111
+4fae 5:112
+4fb0 5:113
+4fb2 5:114
+4fb3 5:115
+4fb5 5:116
+4fb7 5:117
+4fb8 5:120
+4fba 5:121
+4fbd 5:122
+4fbe 5:123
+4fc0 5:124
+4fc2 5:125
+4fc4 5:126
+4fc7 5:128
+4fc9 5:130
+4fca 5:132
+4fcc 5:133
+4fce 5:135
+4fd1 6:8
+4fd4 6:9
+4fd7 6:10
+4fda 6:11
+4fdd 6:12
+4fe0 6:13
+4fe3 6:14
+4fe6 6:15
+4fe9 6:16
+4fec 6:17
+4fef 6:18
+4ff2 6:22
+4ff5 6:23
+4ff7 6:24
+4ffa 6:26
+4ffc 6:27
+4fff 6:31
+5002 6:32
+5004 6:33
+5007 7:5
+5009 7:6
+500c 7:7
+500e 7:8
+5010 7:10
+5012 7:11
+5015 7:12
+5016 7:13
+5017 7:14
+5019 7:15
+501c 7:16
+501d 7:17
+501e 7:18
+5020 7:19
+5022 7:20
+5023 7:24
+5026 7:26
+5027 7:27
+5029 7:28
+502a 8:2
+5032 8:9
+5033 8:10
+5034 8:11
+5035 8:12
+5036 8:13
+5038 8:14
+503a 8:15
+503b 8:16
+503c 8:22
+503e 8:23
+5040 8:24
+5042 8:25
+5043 8:26
+5045 8:27
+5047 8:28
+5048 8:29
+504a 8:30
+504c 8:34
+504f 8:35
+5051 8:36
+5054 8:37
+5056 8:38
+5057 8:44
+5059 8:45
+505b 8:46
+505d 8:47
+505e 8:48
+5060 8:49
+5062 8:50
+5063 8:51
+5065 8:52
+5067 8:56
+506a 8:57
+506c 8:58
+506f 8:59
+5071 8:60
+5072 8:66
+5074 8:67
+5076 8:68
+5078 8:69
+5079 8:70
+507b 8:71
+507d 8:72
+507e 8:73
+5080 8:74
+5082 8:78
+5085 8:79
+5087 8:80
+508a 8:81
+508b 8:82
+508d 8:83
+508e 9:15
+5100 9:18
+5200 9:31

@@ -79,7 +79,7 @@ ville_83
  M$=" IMPOSSIBLE !":FD=145
  S$=CHR$(FD)+N$(P)+" "+C$(CP(P))+" "+STR$(RI(P))+" se "+CHR$(144)
  L=2:GOSUB ville_27 
- REM PRINT@20,3;"IG(4)",IG(4) 
+ REM FOR I=1TO6:PRINT@10+2*I,15;IG(I):NEXT 
  PRINT@6,3;" Your choice ";:GOSUB ville_ReadChoice 
  IFCH>NTHEN ville_58 
  IFCH=0THEN ville_56 
@@ -90,7 +90,7 @@ ville_59
  IFCP(P)=5ORCP(P)=6THEN ville_71 
  IFCH>2ANDCP(P)<4THEN ville_62 
  IFCP(P)=4ANDCH=7THEN ville_62 
- IFCH=8ANDIG(4)=1THEN eau_cologne 
+ IFCH=8ANDIG(5)=2THEN eau_cologne 
 ville_71
  M$=IT$(CH+SS):GOSUB ville_72 
  GOTO ville_65 
@@ -105,7 +105,8 @@ ville_74
  SA(P,I)=SS+CH
  RETURN
 eau_cologne
- IG(4)=2
+ IG(5)=1
+ RI(P)=RI(P)-PR%(CH+SS)
  M$="You create your own"
  T=INT((38-LEN(M$))/2)
  PING:CLS:PRINT:PRINT@T,5;CHR$(FD);" ";M$;" ";CHR$(144)

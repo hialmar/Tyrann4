@@ -644,7 +644,8 @@ eau_du_rhin
 	bne coffre_
 	ldx #4
 	lda _team_ingredients,x
-	beq suite_eau_du_rhin
+	cmp #2
+	bne suite_eau_du_rhin
 	jsr eff_tuile_spe
 	rts
 suite_eau_du_rhin	
@@ -682,7 +683,7 @@ suite_eau_du_rhin
 	jsr hit_key	
 	; inc $43					;on a aqua rhenana
 	ldx #4
-	lda #1
+	lda #2
 	sta _team_ingredients,x
 	jsr eff_tuile_spe
 sk_ef_1	
