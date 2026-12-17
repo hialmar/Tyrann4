@@ -38,10 +38,10 @@
 5290 e_25BB
 7300 osdk_end
 5200 __text_start
-719a __text_end
-1f9a __text_size
-719a __data_start
-719a __data_end
+71a0 __text_end
+1fa0 __text_size
+71a0 __data_start
+71a0 __data_end
 0000 __data_size
 7200 __bss_start
 7300 __bss_end

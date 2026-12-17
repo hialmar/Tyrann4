@@ -150,6 +150,9 @@ fin_temporisation
 	beq sortie_main_fight
 	cmp#$b6					; S pour stopper
 	beq sortie_main_stop
+	lda sortie_victorieuse
+	cmp#$ff
+	beq sortie_main_win
 	jsr wait_key			; scanne les 4 touches flèchées pour scroll
 	jsr erase_meet			; si image rencontre affichée force toute directions vers le bas et efface image
 	jsr chck_around			; regarde valeur tuile sous et autour perso	pour validation (ou non) scroll
@@ -179,13 +182,24 @@ sortie_main_fight
 	jsr _jump_to_next_prog
 sortie_main_stop
 	ldy #$0         ; grab string pointer
-	lda #<ProgDir
+	lda #<ProgMenu
 	sta next_prog
 	iny
-	lda #>ProgDir
+	lda #>ProgMenu
 	sta next_prog+1
 	dey
 	jsr _jump_to_next_prog
+sortie_main_win
+	lda #0
+	sta sortie_victorieuse
+	ldy #$0         ; grab string pointer
+	lda #<ProgWin
+	sta next_prog
+	iny
+	lda #>ProgWin
+	sta next_prog+1
+	dey
+	jsr _jump_to_next_prog	
 	rts
 .)
 
@@ -223,8 +237,11 @@ _jump_to_next_prog
 	jsr $ec21               ; back to text mode
 	lda #$cc
 	sta numero_lieu
-
+	lda sortie_victorieuse
+	cmp#$ff
+	beq skip_get
 	jsr _get
+skip_get	
 	lda #1
 	sta _team_io_needed
 	jsr _save_t4_characters
@@ -329,8 +346,12 @@ ProgCamp
 	.asc "CAMP.COM"
 	.byt 0
 
-ProgDir
+ProgMenu
 	.asc "MENU"
+	.byt 0
+
+ProgWin
+	.asc "WIN"
 	.byt 0
 
 ;-------------------------
@@ -903,6 +924,32 @@ hadrian_wall
 	beq suite_hw
 	jmp druid_hut
 suite_hw	
+    ldx #16
+    lda _team_cles,x
+    and #16
+	bne wall_pass
+wall_no_pass
+	ldx #0
+	lda t_fort_guard_1,x
+	sta adr_ecr_txt+1
+	lda #<t_fort_guard_1+1
+	sta write_phrase+1
+	lda #>t_fort_guard_1+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #0
+	lda t_fort_guard_2,x
+	sta adr_ecr_txt+1
+	lda #<t_fort_guard_2+1
+	sta write_phrase+1
+	lda #>t_fort_guard_2+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text
+	rts
+wall_pass
 	ldx #0
 	lda t_h_wall_1,x
 	sta adr_ecr_txt+1
@@ -922,7 +969,6 @@ suite_hw
 	jsr write_phrase
 	jsr hit_key
 	jsr eff_text
-	
 	
 	ldx #0
 	lda t_h_wall_3,x
@@ -963,11 +1009,34 @@ suite_hw
 	jsr write_phrase		
 	jsr hit_key
 	jsr eff_text
+
+	ldx #0
+	lda t_h_wall_7,x
+	sta adr_ecr_txt+1
+	lda #<t_h_wall_7+1
+	sta write_phrase+1
+	lda #>t_h_wall_7+1
+	sta write_phrase+2	
+	jsr write_phrase		
+
+	ldx #0
+	lda t_h_wall_8,x
+	sta adr_ecr_txt+1
+	lda #<t_h_wall_8+1
+	sta write_phrase+1
+	lda #>t_h_wall_8+1
+	sta write_phrase+2	
+	jsr write_phrase	
+	jsr hit_key
+	jsr eff_text
+
+	lda direction_scroll
+	cmp #$86
+	bne fin_wall
 ;sortie vers ecran HIRES ;-)
-	lda #$80
+	lda #$ff
 	sta sortie_victorieuse				;drapeau mur atteint
-	lda #$86
-	sta direction_scroll				; simule appui sur 'Y' pour sortie carte
+fin_wall
 	rts
 ;-----------------------------------------------------
 
@@ -1271,14 +1340,22 @@ _kraken
 	lda tuile_sous_pos_perso					; il faut être en mer
 	beq	test_nord
 	cmp #$01 									; il faut être en mer
-	bne fin_txt
+	beq test_nord
+	jmp fin_txt
 test_nord	
 	lda kraken_enerve
-	beq fin_txt
+	bne test_nord_suite
+go_fin	
+	jmp fin_txt
+test_nord_suite	
 	lda ligne_hg_map
 	cmp #$10				; et tenter de passer au nord de la ligne 16 de la carte
-	bpl fin_txt     ;  remettre bpl en fin de beta
+	bpl go_fin     ;  remettre bpl en fin de beta
 	jsr aff_kraken
+	ldx #0
+	lda _team_ingredients,x
+	cmp #3
+	beq kraken_ok
 	ldx #0
 	lda t_kraken_1,x
 	sta adr_ecr_txt+1
@@ -1318,6 +1395,28 @@ test_nord
 	jsr write_phrase
 	jsr hit_key
 	jsr eff_text	
+kraken_ok
+	ldx #0
+	lda t_kraken_5,x
+	sta adr_ecr_txt+1
+	lda #<t_kraken_5+1
+	sta write_phrase+1
+	lda #>t_kraken_5+1
+	sta write_phrase+2	
+	jsr write_phrase
+	
+	ldx #0
+	lda t_kraken_6,x
+	sta adr_ecr_txt+1
+	lda #<t_kraken_6+1
+	sta write_phrase+1
+	lda #>t_kraken_6+1
+	sta write_phrase+2	
+	jsr write_phrase
+	jsr hit_key
+	jsr eff_text	
+	lda #0
+	sta kraken_enerve
 fin_txt	
 	rts
 .)
@@ -2640,6 +2739,13 @@ ptr_v_prog ;(pointeurs v pour villes)
 
 
 ;--------------------------------------------------------------
+t_fort_guard_1
+	.byt $93
+	.asc "The guard will only allow you access",0
+t_fort_guard_2	
+	.byt $bb	
+	.asc "to the fort if you present your pass",0
+;--------------------------------------------------------------
 t_h_wall_1
 	.byt $9c
 	.asc "Congratulations!",0
@@ -2658,6 +2764,12 @@ t_h_wall_5
 t_h_wall_6
 	.byt $c0
 	.asc "MISSIO: Beyond the Wall",0
+t_h_wall_7
+	.byt $92
+	.asc "Do you want to see the end credits ?",0
+t_h_wall_8
+	.byt $c0
+	.asc "                        ",0
 ;--------------------------------------------------------------
 t_druid_hut_1
 	.byt $93
@@ -2723,11 +2835,19 @@ t_kraken_1
 t_kraken_2
 	.byt $be
 	.asc "from going any further north.",0
-t_kraken_3
-	.byt $95
+t_kraken_3	
+	.byt $94	
+;	.asc "The spell appeases the kraken.",0
+	.asc "You must turn back. None may pass",0 
+t_kraken_4	
+	.byt $bc	
+;	.asc "It lets you pass.",0
+	.asc "beyond this point without the ward",0
+t_kraken_5	
+	.byt $94	
 	.asc "The spell appeases the kraken.",0
-t_kraken_4
-	.byt $c4
+t_kraken_6	
+	.byt $bc	
 	.asc "It lets you pass.",0
 
 t_tempo_demo_1

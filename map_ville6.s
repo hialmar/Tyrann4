@@ -716,7 +716,7 @@ suite_coffre
 	jsr hit_key
 	lda direction_scroll
 	cmp #$86
-	bne sk_ef
+	bne fin_txt
 	; inc nb_coffres_non_ouverts
 	; ajout d'une somme aléatoire
 	jsr _random

@@ -507,13 +507,13 @@ pause
 
 :: %OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\TIMGPERSOS.tap BUILD\TITEMS.tap  BUILD\L1King.tap BUILD\TXTPER1.tap BUILD\L2Dorne.tap BUILD\TXTPER2.tap BUILD\L3Storm.tap BUILD\TXTPER3.tap BUILD\L4HighGa.tap BUILD\TXTPER4.tap BUILD\L5Pike.tap BUILD\TXTPER5.tap BUILD\L6Eyrie.tap BUILD\TXTPER6.tap BUILD\L7Caster.tap BUILD\TXTPER7.tap BUILD\L8River.tap BUILD\TXTPER8.tap BUILD\L9Winter.tap BUILD\TXTPER9.tap BUILD\TXTPER10.tap BUILD\TPRIX.tap BUILD\monstres.tap t4_data.dsk
 
-%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\camp.tap BUILD\map.tap BUILD\pmap.tap BUILD\ville1.tap BUILD\pville1.tap BUILD\ville2.tap BUILD\ville3.tap BUILD\ville4.tap BUILD\ville5.tap BUILD\ville6.tap BUILD\ville7.tap BUILD\ville8.tap t4_prog.dsk
+%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\camp.tap BUILD\map.tap BUILD\pmap.tap BUILD\ville1.tap BUILD\pville1.tap BUILD\pville2.tap BUILD\ville2.tap BUILD\ville3.tap BUILD\pville3.tap t4_prog.dsk
 
-%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\ville8.tap BUILD\ville9.tap BUILD\ville10.tap BUILD\pville2.tap BUILD\pville3.tap BUILD\pville4.tap BUILD\pville5.tap BUILD\pville6.tap BUILD\pville7.tap BUILD\pville8.tap BUILD\pville9.tap t4_prog1.dsk
+%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\ville4.tap BUILD\pville4.tap BUILD\ville5.tap BUILD\pville5.tap BUILD\ville6.tap BUILD\pville6.tap BUILD\ville7.tap BUILD\pville7.tap t4_prog1.dsk
 
-%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\pville10.tap BUILD\ville11.tap BUILD\pville11.tap BUILD\ville12.tap BUILD\ville13.tap BUILD\ville14.tap BUILD\ville15.tap BUILD\ville16.tap BUILD\pville12.tap BUILD\pville13.tap t4_prog2.dsk
+%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\ville8.tap BUILD\pville8.tap BUILD\ville9.tap BUILD\pville9.tap BUILD\ville10.tap BUILD\pville10.tap BUILD\ville11.tap BUILD\pville11.tap t4_prog2.dsk
 
-%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\pville14.tap BUILD\pville15.tap BUILD\pville16.tap t4_prog3.dsk
+%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\ville12.tap BUILD\pville12.tap BUILD\ville13.tap BUILD\pville13.tap BUILD\ville14.tap BUILD\pville14.tap BUILD\ville15.tap BUILD\pville15.tap BUILD\ville16.tap  BUILD\pville16.tap t4_prog3.dsk
 
 pause
 
