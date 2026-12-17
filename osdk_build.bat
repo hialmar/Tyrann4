@@ -511,7 +511,9 @@ pause
 
 %OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\ville8.tap BUILD\ville9.tap BUILD\ville10.tap BUILD\pville2.tap BUILD\pville3.tap BUILD\pville4.tap BUILD\pville5.tap BUILD\pville6.tap BUILD\pville7.tap BUILD\pville8.tap BUILD\pville9.tap t4_prog1.dsk
 
-%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\pville10.tap BUILD\ville11.tap BUILD\pville11.tap BUILD\ville12.tap BUILD\ville13.tap BUILD\ville14.tap BUILD\ville15.tap BUILD\ville16.tap t4_prog2.dsk
+%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\pville10.tap BUILD\ville11.tap BUILD\pville11.tap BUILD\ville12.tap BUILD\ville13.tap BUILD\ville14.tap BUILD\ville15.tap BUILD\ville16.tap BUILD\pville12.tap BUILD\pville13.tap t4_prog2.dsk
+
+%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\pville14.tap BUILD\pville15.tap BUILD\pville16.tap t4_prog3.dsk
 
 pause
 
@@ -522,6 +524,7 @@ pause
 %OSDK%\bin\old2mfm t4_prog.dsk
 %OSDK%\bin\old2mfm t4_prog1.dsk
 %OSDK%\bin\old2mfm t4_prog2.dsk
+%OSDK%\bin\old2mfm t4_prog3.dsk
 :: copy t4_prog.dsk c:\Euphoric\disks
 
 GOTO End

@@ -43,16 +43,10 @@ init_div_var
 suite_init1
 	lda on_a_clef_2
 	beq suite_init2
-	ldx #25
-	lda #0
-	sta _L40,x
-suite_init2
-	lda mot_de_passe
-	beq suite_init2_2
 	ldx #11
 	lda #0
 	sta _L05,x
-suite_init2_2
+suite_init2
 	ldx #VILLE
 	lda _team_combats_coffres,x
 	and #1

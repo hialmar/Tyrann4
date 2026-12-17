@@ -37,9 +37,9 @@ init_div_var
 	; attention, si on les deplace il faudra changer ces adresses !!!
 	lda on_a_clef_1
 	beq suite_init1
-	ldx #6
+	ldx #27
 	lda #0
-	sta _L39,x
+	sta _L43,x
 suite_init1
 	lda on_a_clef_2
 	beq suite_init2
@@ -47,12 +47,6 @@ suite_init1
 	lda #0
 	sta _L43,x
 suite_init2
-	lda mot_de_passe
-	beq suite_init2_2
-	ldx #27
-	lda #0
-	sta _L43,x
-suite_init2_2
 	ldx #VILLE
 	lda _team_combats_coffres,x
 	and #1
