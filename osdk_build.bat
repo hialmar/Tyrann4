@@ -7,7 +7,7 @@
 IF "%OSDK%"=="" GOTO ErCfg
 
 :: Goto Camp
-Goto MapAsm
+:: Goto MapAsm
 :: Goto Ville1
 :: Goto Ville2
 :: Goto Ville3
@@ -24,7 +24,7 @@ Goto MapAsm
 :: Goto Ville14
 :: Goto Ville15
 :: Goto Ville16
-:: Goto PMap
+Goto PMap
 :: Goto PVille1
 :: Goto PVille2
 :: Goto PVille3
@@ -254,7 +254,7 @@ CALL osdk_config_map_asm.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map.comp Compressed\cmap.s dta_map
-Copy /b pbase.s Compressed\cmap.s pmap.s
+Type pbase.s Compressed\cmap.s > pmap.s
 CALL osdk_config_pmap.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap.htm %OSDKNAME% %OSDK%\documentation\documentation.css

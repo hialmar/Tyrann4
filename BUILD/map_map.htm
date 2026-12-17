@@ -34,16 +34,17 @@
 <tr><td>521<td><a href='#_load_t4_characters'>_load_t4_characters</a>
 <tr><td>256<td><a href='#__bss_clear_start'>__bss_clear_start</a>
 <tr><td>244<td><a href='#_L30'>_L30</a>
+<tr><td>214<td><a href='#__data_end'>__data_end</a>
 <tr><td>199<td><a href='#_main'>_main</a>
-<tr><td>114<td><a href='#__data_end'>__data_end</a>
 <tr><td>96<td><a href='#_character_name'>_character_name</a>
 <tr><td>73<td><a href='#_DiscSave'>_DiscSave</a>
 <tr><td>73<td><a href='#_encre_poulpe'>_encre_poulpe</a>
-<tr><td>61<td><a href='#_get'>_get</a>
 <tr><td>48<td><a href='#_character_sp'>_character_sp</a>
-<tr><td>48<td><a href='#_character_sad'>_character_sad</a>
+<tr><td>43<td><a href='#_get'>_get</a>
+<tr><td>42<td><a href='#_character_sad'>_character_sad</a>
 <tr><td>39<td><a href='#_Sedoric'>_Sedoric</a>
 <tr><td>37<td><a href='#_SwitchToCommand'>_SwitchToCommand</a>
+<tr><td>32<td><a href='#_team_combats_coffres'>_team_combats_coffres</a>
 <tr><td>32<td><a href='#_team_cles'>_team_cles</a>
 <tr><td>32<td><a href='#_L2f'>_L2f</a>
 <tr><td>32<td><a href='#_L2e'>_L2e</a>
@@ -54,7 +55,6 @@
 <tr><td>32<td><a href='#_L29'>_L29</a>
 <tr><td>32<td><a href='#_L28'>_L28</a>
 <tr><td>32<td><a href='#_L27'>_L27</a>
-<tr><td>32<td><a href='#_L26'>_L26</a>
 </tbody>
 </table>
 <br>
@@ -1067,7 +1067,9 @@
 <tr>
 <td>$4af3</td><td align="right" id='_team_version'>13</td><td align="right">13</td><td>_team_version</td></tr>
 <tr>
-<td><b>$4b00</b></td><td align="right" id='_character_sad'>48</td><td align="right">48</td><td>_character_sad</td></tr>
+<td><b>$4b00</b></td><td align="right" id='_character_sad'>42</td><td align="right">42</td><td>_character_sad</td></tr>
+<tr>
+<td>$4b2a</td><td align="right" id='__text_size'>6</td><td align="right">6</td><td>__text_size</td></tr>
 <tr>
 <td>$4b30</td><td align="right" id='_character_sp'>48</td><td align="right">48</td><td>_character_sp</td></tr>
 <tr>
@@ -1081,9 +1083,7 @@
 <tr>
 <td>$4b83</td><td align="right" id='_team_index_perso_ville'>1</td><td align="right">1</td><td>_team_index_perso_ville</td></tr>
 <tr>
-<td>$4b84</td><td align="right" id='_team_combats_coffres'>10</td><td align="right">10</td><td>_team_combats_coffres</td></tr>
-<tr>
-<td>$4b8e</td><td align="right" id='__text_size'>22</td><td align="right">22</td><td>__text_size</td></tr>
+<td>$4b84</td><td align="right" id='_team_combats_coffres'>32</td><td align="right">32</td><td>_team_combats_coffres</td></tr>
 <tr>
 <td>$4ba4</td><td align="right" id='_team_ligne_hg_map'>1</td><td align="right">1</td><td>_team_ligne_hg_map</td></tr>
 <tr>
@@ -1181,75 +1181,59 @@
 <tr>
 <td>$500f</td><td colspan="2" align="right">9</td><td>t_team_filemane</td></tr>
 <tr>
-<td>$5018</td><td align="right" id='_SPStorage'>1</td><td align="right">1</td><td>_SPStorage</td></tr>
+<td>$5018</td><td align="right" id='_hires'>3</td><td align="right">3</td><td>_hires</td></tr>
 <tr>
-<td>$5019</td><td align="right" id='_BackupSP'>5</td><td align="right">5</td><td>_BackupSP</td></tr>
+<td>$501b</td><td align="right" id='_text'>3</td><td align="right">3</td><td>_text</td></tr>
 <tr>
-<td>$501e</td><td align="right" id='_DiscSave'>73</td><td align="right">73</td><td>_DiscSave</td></tr>
+<td>$501e</td><td align="right" id='_ping'>3</td><td align="right">3</td><td>_ping</td></tr>
 <tr>
-<td>$5067</td><td align="right" id='_DiscLoad'>30</td><td align="right">30</td><td>_DiscLoad</td></tr>
+<td>$5021</td><td align="right" id='_shoot'>3</td><td align="right">3</td><td>_shoot</td></tr>
 <tr>
-<td>$5085</td><td align="right" id='_Sedoric'>39</td><td align="right">12</td><td>_Sedoric</td></tr>
+<td>$5024</td><td align="right" id='_zap'>3</td><td align="right">3</td><td>_zap</td></tr>
 <tr>
-<td>$5091</td><td colspan="2" align="right">27</td><td>sedoricloop1</td></tr>
+<td>$5027</td><td align="right" id='_explode'>3</td><td align="right">3</td><td>_explode</td></tr>
 <tr>
-<td>$50ac</td><td align="right" id='_SwitchToCommand'>37</td><td align="right">12</td><td>_SwitchToCommand</td></tr>
+<td>$502a</td><td align="right" id='_kbdclick1'>3</td><td align="right">3</td><td>_kbdclick1</td></tr>
 <tr>
-<td>$50b8</td><td colspan="2" align="right">25</td><td>sedoricloop2</td></tr>
+<td>$502d</td><td align="right" id='_kbdclick2'>3</td><td align="right">3</td><td>_kbdclick2</td></tr>
 <tr>
-<td>$50d1</td><td align="right" id='_hires'>3</td><td align="right">3</td><td>_hires</td></tr>
+<td>$5030</td><td align="right" id='_cls'>3</td><td align="right">3</td><td>_cls</td></tr>
 <tr>
-<td>$50d4</td><td align="right" id='_text'>3</td><td align="right">3</td><td>_text</td></tr>
+<td>$5033</td><td align="right" id='_lores0'>3</td><td align="right">3</td><td>_lores0</td></tr>
 <tr>
-<td>$50d7</td><td align="right" id='_ping'>3</td><td align="right">3</td><td>_ping</td></tr>
+<td>$5036</td><td align="right" id='_lores1'>3</td><td align="right">3</td><td>_lores1</td></tr>
 <tr>
-<td>$50da</td><td align="right" id='_shoot'>3</td><td align="right">3</td><td>_shoot</td></tr>
+<td>$5039</td><td align="right" id='_key'>13</td><td align="right">8</td><td>_key</td></tr>
 <tr>
-<td>$50dd</td><td align="right" id='_zap'>3</td><td align="right">3</td><td>_zap</td></tr>
+<td>$5041</td><td colspan="2" align="right">5</td><td>key001</td></tr>
 <tr>
-<td>$50e0</td><td align="right" id='_explode'>3</td><td align="right">3</td><td>_explode</td></tr>
+<td>$5046</td><td align="right" id='_get'>43</td><td align="right">8</td><td>_get</td></tr>
 <tr>
-<td>$50e3</td><td align="right" id='_kbdclick1'>3</td><td align="right">3</td><td>_kbdclick1</td></tr>
+<td>$504e</td><td colspan="2" align="right">9</td><td>getXparm</td></tr>
 <tr>
-<td>$50e6</td><td align="right" id='_kbdclick2'>3</td><td align="right">3</td><td>_kbdclick2</td></tr>
+<td>$5057</td><td colspan="2" align="right">19</td><td>getXloop</td></tr>
 <tr>
-<td>$50e9</td><td align="right" id='_cls'>3</td><td align="right">3</td><td>_cls</td></tr>
+<td>$506a</td><td colspan="2" align="right">3</td><td>grexit</td></tr>
 <tr>
-<td>$50ec</td><td align="right" id='_lores0'>3</td><td align="right">3</td><td>_lores0</td></tr>
+<td>$506d</td><td colspan="2" align="right">4</td><td>grexit2</td></tr>
 <tr>
-<td>$50ef</td><td align="right" id='_lores1'>3</td><td align="right">3</td><td>_lores1</td></tr>
+<td>$5071</td><td align="right" id='_SPStorage'>1</td><td align="right">1</td><td>_SPStorage</td></tr>
 <tr>
-<td>$50f2</td><td align="right" id='_key'>13</td><td align="right">8</td><td>_key</td></tr>
+<td>$5072</td><td align="right" id='_BackupSP'>5</td><td align="right">5</td><td>_BackupSP</td></tr>
 <tr>
-<td>$50fa</td><td colspan="2" align="right">5</td><td>key001</td></tr>
+<td>$5077</td><td align="right" id='_DiscSave'>73</td><td align="right">73</td><td>_DiscSave</td></tr>
 <tr>
-<td>$50ff</td><td align="right" id='_get'>61</td><td align="right">8</td><td>_get</td></tr>
+<td>$50c0</td><td align="right" id='_DiscLoad'>30</td><td align="right">30</td><td>_DiscLoad</td></tr>
 <tr>
-<td>$5107</td><td colspan="2" align="right">9</td><td>getXparm</td></tr>
+<td>$50de</td><td align="right" id='_Sedoric'>39</td><td align="right">12</td><td>_Sedoric</td></tr>
 <tr>
-<td>$5110</td><td colspan="2" align="right">19</td><td>getXloop</td></tr>
+<td>$50ea</td><td colspan="2" align="right">27</td><td>sedoricloop1</td></tr>
 <tr>
-<td>$5123</td><td colspan="2" align="right">3</td><td>grexit</td></tr>
+<td>$5105</td><td align="right" id='_SwitchToCommand'>37</td><td align="right">12</td><td>_SwitchToCommand</td></tr>
 <tr>
-<td>$5126</td><td colspan="2" align="right">4</td><td>grexit2</td></tr>
+<td>$5111</td><td colspan="2" align="right">25</td><td>sedoricloop2</td></tr>
 <tr>
-<td>$512a</td><td colspan="2" align="right">8</td><td>TableBit</td></tr>
-<tr>
-<td>$5132</td><td colspan="2" align="right">10</td><td>calculXY</td></tr>
-<tr>
-<td>$513c</td><td align="right" id='_SetBit'>16</td><td align="right">16</td><td>_SetBit</td></tr>
-<tr>
-<td>$514c</td><td align="right" id='_SetBitInternal'>11</td><td align="right">11</td><td>_SetBitInternal</td></tr>
-<tr>
-<td>$5157</td><td align="right" id='_InvertBit'>16</td><td align="right">16</td><td>_InvertBit</td></tr>
-<tr>
-<td>$5167</td><td align="right" id='_InvertBitInternal'>11</td><td align="right">11</td><td>_InvertBitInternal</td></tr>
-<tr>
-<td>$5172</td><td align="right" id='_TestBit'>16</td><td align="right">16</td><td>_TestBit</td></tr>
-<tr>
-<td>$5182</td><td align="right" id='_TestBitInternal'>12</td><td align="right">12</td><td>_TestBitInternal</td></tr>
-<tr>
-<td>$518e</td><td align="right" id='__data_end'>114</td><td align="right">114</td><td>__data_end, __data_start, __text_end</td></tr>
+<td>$512a</td><td align="right" id='__data_end'>214</td><td align="right">214</td><td>__data_end, __data_start, __text_end</td></tr>
 <tr>
 <td><b>$5200</b></td><td align="right" id='__bss_clear_start'>256</td><td align="right">256</td><td>__bss_clear_start, __bss_start, osdk_stack</td></tr>
 <tr>

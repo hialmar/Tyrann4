@@ -22,6 +22,7 @@ _main
 	LDY #$00
 	LDA #$01 	; Valeur initiale de $6E pour 255C STA $6E entrer dans la boucle principale
 	STA $6E
+	SEI
 	
 ;**** Boucle principale   ***
 
@@ -62,6 +63,7 @@ e_2588
 	LDA $59 	; adresse de fin
 	SBC $5B
 	BCC e_255E 	; si pas fini on boucle
+	CLI
 	JMP $0600 	; si fini, lance le jeu : SORTIE    <== ATTENTION ADRESSE D'EXECUTION A CHANGER EN FONCTION  ($600 est l'adresse de MAP.com)
 
 ; Nous allons étudier la routine ci-dessous, pour le cas
