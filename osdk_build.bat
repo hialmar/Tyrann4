@@ -7,7 +7,7 @@
 IF "%OSDK%"=="" GOTO ErCfg
 
 :: Goto Camp
-:: Goto MapAsm
+Goto MapAsm
 :: Goto Ville1
 :: Goto Ville2
 :: Goto Ville3
@@ -24,7 +24,7 @@ IF "%OSDK%"=="" GOTO ErCfg
 :: Goto Ville14
 :: Goto Ville15
 :: Goto Ville16
-Goto PMap
+:: Goto PMap
 :: Goto PVille1
 :: Goto PVille2
 :: Goto PVille3
@@ -254,7 +254,7 @@ CALL osdk_config_map_asm.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map.comp Compressed\cmap.s dta_map
-Type pbase.s Compressed\cmap.s > pmap.s
+Type Compressed\map_fp.s pbase.s Compressed\cmap.s > pmap.s
 CALL osdk_config_pmap.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -265,26 +265,26 @@ Goto GestionSymbols
 :PVille1
 CALL osdk_config_map_ville1.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
-CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\ville1.comp
-CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\ville1.comp Compressed\cville1.s dta_map
-Type pbase.s Compressed\cville1.s > pville1.s
-CALL osdk_config_pville1.bat
+CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville1.comp
+CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville1.comp Compressed\cmap_ville1.s dta_map
+Type Compressed\map_ville1_fp.s pbase.s Compressed\cmap_ville1.s > pmap_ville1.s
+CALL osdk_config_pmap_ville1.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
-%OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pville1.htm %OSDKNAME% %OSDK%\documentation\documentation.css
-Copy BUILD\symbols BUILD\symbols_pville1
+%OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville1.htm %OSDKNAME% %OSDK%\documentation\documentation.css
+Copy BUILD\symbols BUILD\symbols_pmap_ville1
 
 Goto GestionSymbols
 
 :PVille2
 CALL osdk_config_map_ville2.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
-CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\Ville_2.comp
-CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\Ville_2.comp Compressed\cVille_2.s dta_map
-Type pbase.s Compressed\cVille_2.s > pville2.s
+CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville2.comp
+CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville2.comp Compressed\cmap_ville2.s dta_map
+Type Compressed\map_ville2_fp.s pbase.s Compressed\cmap_ville2.s > pville2.s
 CALL osdk_config_pmap_ville2.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
-%OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pville2.htm %OSDKNAME% %OSDK%\documentation\documentation.css
-Copy BUILD\symbols BUILD\symbols_pville2
+%OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville2.htm %OSDKNAME% %OSDK%\documentation\documentation.css
+Copy BUILD\symbols BUILD\symbols_pmap_ville2
 
 Goto GestionSymbols
 
@@ -293,7 +293,7 @@ CALL osdk_config_map_ville3.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville3.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville3.comp Compressed\cmap_ville3.s dta_map
-Type pbase.s Compressed\cmap_ville3.s > pville3.s
+Type Compressed\map_ville3_fp.s pbase.s Compressed\cmap_ville3.s > pville3.s
 CALL osdk_config_pmap_ville3.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville3.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -306,7 +306,7 @@ CALL osdk_config_map_ville4.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville4.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville4.comp Compressed\cmap_ville4.s dta_map
-Type pbase.s Compressed\cmap_ville4.s > pville4.s
+Type Compressed\map_ville4_fp.s pbase.s Compressed\cmap_ville4.s > pville4.s
 CALL osdk_config_pmap_ville4.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville4.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -319,7 +319,7 @@ CALL osdk_config_map_ville5.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville5.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville5.comp Compressed\cmap_ville5.s dta_map
-Type pbase.s Compressed\cmap_ville5.s > pville5.s
+Type Compressed\map_ville5_fp.s pbase.s Compressed\cmap_ville5.s > pville5.s
 CALL osdk_config_pmap_ville5.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville5.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -332,7 +332,7 @@ CALL osdk_config_map_ville6.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville6.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville6.comp Compressed\cmap_ville6.s dta_map
-Type pbase.s Compressed\cmap_ville6.s > pville6.s
+Type Compressed\map_ville6_fp.s pbase.s Compressed\cmap_ville6.s > pville6.s
 CALL osdk_config_pmap_ville6.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville6.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -345,7 +345,7 @@ CALL osdk_config_map_ville7.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville7.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville7.comp Compressed\cmap_ville7.s dta_map
-Type pbase.s Compressed\cmap_ville7.s > pville7.s
+Type Compressed\map_ville7_fp.s pbase.s Compressed\cmap_ville7.s > pville7.s
 CALL osdk_config_pmap_ville7.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville7.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -358,7 +358,7 @@ CALL osdk_config_map_ville8.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville8.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville8.comp Compressed\cmap_ville8.s dta_map
-Type pbase.s Compressed\cmap_ville8.s > pville8.s
+Type Compressed\map_ville8_fp.s pbase.s Compressed\cmap_ville8.s > pville8.s
 CALL osdk_config_pmap_ville8.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville8.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -371,7 +371,7 @@ CALL osdk_config_map_ville9.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville9.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville9.comp Compressed\cmap_ville9.s dta_map
-Type pbase.s Compressed\cmap_ville9.s > pville9.s
+Type Compressed\map_ville9_fp.s pbase.s Compressed\cmap_ville9.s > pville9.s
 CALL osdk_config_pmap_ville9.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville9.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -384,7 +384,7 @@ CALL osdk_config_map_ville10.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville10.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville10.comp Compressed\cmap_ville10.s dta_map
-Type pbase.s Compressed\cmap_ville10.s > pville10.s
+Type Compressed\map_ville10_fp.s pbase.s Compressed\cmap_ville10.s > pville10.s
 CALL osdk_config_pmap_ville10.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville10.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -397,7 +397,7 @@ CALL osdk_config_map_ville11.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville11.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville11.comp Compressed\cmap_ville11.s dta_map
-Type pbase.s Compressed\cmap_ville11.s > pville11.s
+Type Compressed\map_ville11_fp.s pbase.s Compressed\cmap_ville11.s > pville11.s
 CALL osdk_config_pmap_ville11.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville11.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -410,7 +410,7 @@ CALL osdk_config_map_ville12.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville12.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville12.comp Compressed\cmap_ville12.s dta_map
-Type pbase.s Compressed\cmap_ville12.s > pville12.s
+Type Compressed\map_ville12_fp.s pbase.s Compressed\cmap_ville12.s > pville12.s
 CALL osdk_config_pmap_ville12.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville12.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -423,7 +423,7 @@ CALL osdk_config_map_ville13.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville13.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville13.comp Compressed\cmap_ville13.s dta_map
-Type pbase.s Compressed\cmap_ville13.s > pville13.s
+Type Compressed\map_ville13_fp.s pbase.s Compressed\cmap_ville13.s > pville13.s
 CALL osdk_config_pmap_ville13.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville13.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -436,7 +436,7 @@ CALL osdk_config_map_ville14.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville14.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville14.comp Compressed\cmap_ville14.s dta_map
-Type pbase.s Compressed\cmap_ville14.s > pville14.s
+Type Compressed\map_ville14_fp.s pbase.s Compressed\cmap_ville14.s > pville14.s
 CALL osdk_config_pmap_ville14.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville14.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -449,7 +449,7 @@ CALL osdk_config_map_ville15.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville15.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville15.comp Compressed\cmap_ville15.s dta_map
-Type pbase.s Compressed\cmap_ville15.s > pville15.s
+Type Compressed\map_ville15_fp.s pbase.s Compressed\cmap_ville15.s > pville15.s
 CALL osdk_config_pmap_ville15.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville15.htm %OSDKNAME% %OSDK%\documentation\documentation.css
@@ -462,7 +462,7 @@ CALL osdk_config_map_ville16.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 CALL %OSDK%\bin\FilePack.exe -p0 BUILD\final.out Compressed\map_ville16.comp
 CALL %OSDK%\bin\bin2txt.exe -s1 -f2 Compressed\map_ville16.comp Compressed\cmap_ville16.s dta_map
-Type pbase.s Compressed\cmap_ville16.s > pville16.s
+Type Compressed\map_ville16_fp.s pbase.s Compressed\cmap_ville16.s > pville16.s
 CALL osdk_config_pmap_ville16.bat
 CALL %OSDK%\bin\make.bat %OSDKFILE%
 %OSDK%\bin\MemMap.exe -s30 build\symbols build\map_pmap_ville16.htm %OSDKNAME% %OSDK%\documentation\documentation.css

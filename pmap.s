@@ -1,3 +1,5 @@
+#define run_adress $600 	; Come from original TAP executable 
+#define unpacked_size $4b2a 	; Come from original TAP executable 
 ;******************************************************************
 ;*****         Routine de décompactage algorithme LZ77         ****
 ;*** code et commentaires issus de l'article que j'ai publié    ***
@@ -7,13 +9,13 @@
 
 ;***  initialisation adresses  ***
 _main
-	LDA #$00
-	STA $58 	; $58-59 => $0600
-	LDA #$06	; adresse de début
+	LDA #<run_adress
+	STA $58 	; $58-59 => run_addres
+	LDA #>run_adress	; adresse de début
 	STA $59 	; de la table décompactée 
-	LDA #$8D	;
-	STA $5A 	; $5A-5B => $3c8d
-	LDA #$3C 	; Adresse de fin
+	LDA #<(run_adress+unpacked_size) 	;
+	STA $5A 	; $5A-5B => run_address+unpacked_size
+	LDA #>(run_adress+unpacked_size) 	; Adresse de fin
 	STA $5B 	; de la table décompactée
 	LDA #<dta_map	;							<== A MODIFIER EN FONCION DU NOM DES DATA (ex : dta_ville1)
 	STA $56 	; $56-57 => adr dta_titre1
