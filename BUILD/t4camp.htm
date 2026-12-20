@@ -1,0 +1,1216 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN">
+<HTML lang=fr dir=ltr>
+	<HEAD>
+		<meta name="robots" content="noindex">
+		<meta http-equiv="Content-Type" content="text/html;charset=iso-8859-1">
+		<title>t4camp</title>
+		<link href="C:\OSDK_2_0\documentation\documentation.css" rel="stylesheet" type="text/css">
+	</HEAD>
+	<BODY>
+<hr>
+<center>t4camp</center>
+<hr>
+<table>
+<tr>
+<td valign=top>
+<a name="Normal"></a>
+<h1>Normal memory</h1>
+<table class='memmap'>
+<thead>
+<tr>
+<th colspan=2>Largest 9 sections</th>
+</tr>
+<tr>
+<th>Size</th><th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>37631<td><a href='#__bss_clear_end'>__bss_clear_end</a>
+<tr><td>7132<td><a href='#_healing'>_healing</a>
+<tr><td>1536<td><a href='#__text_size'>__text_size</a>
+<tr><td>1280<td><a href='#__bss_clear_size'>__bss_clear_size</a>
+<tr><td>1020<td><a href='#_main'>_main</a>
+<tr><td>256<td><a href='#__bss_clear_start'>__bss_clear_start</a>
+<tr><td>19<td><a href='#__data_end'>__data_end</a>
+<tr><td>17<td><a href='#__text_start'>__text_start</a>
+<tr><td>4<td><a href='#_exit'>_exit</a>
+</tbody>
+</table>
+<br>
+<table class='memmap'>
+<thead>
+<tr>
+<th colspan=4>Section layout</th>
+</tr>
+<tr>
+<th>Address</th><th colspan="2">Size</th><th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>$100</b></td><td align="right" id='__bss_clear_size'>1280</td><td align="right">1280</td><td>__bss_clear_size, __bss_size</td></tr>
+<tr>
+<td><b>$600</b></td><td align="right" id='__text_start'>17</td><td align="right">17</td><td>__text_start, osdk_start</td></tr>
+<tr>
+<td>$611</td><td align="right" id='_exit'>4</td><td align="right">4</td><td>_exit, exitldx</td></tr>
+<tr>
+<td>$615</td><td align="right" id='_main'>1020</td><td align="right">18</td><td>_main</td></tr>
+<tr>
+<td>$627</td><td colspan="2" align="right">3</td><td>lp_new_camp</td></tr>
+<tr>
+<td>$62a</td><td colspan="2" align="right">9</td><td>choix_1</td></tr>
+<tr>
+<td>$633</td><td colspan="2" align="right">20</td><td>mnu_bgmgo</td></tr>
+<tr>
+<td>$647</td><td colspan="2" align="right">14</td><td>ch_give_money</td></tr>
+<tr>
+<td>$655</td><td colspan="2" align="right">3</td><td>ch_give_object</td></tr>
+<tr>
+<td>$658</td><td colspan="2" align="right">12</td><td>out_choix</td></tr>
+<tr>
+<td>$664</td><td colspan="2" align="right">10</td><td>choix_2</td></tr>
+<tr>
+<td>$66e</td><td colspan="2" align="right">10</td><td>choix_3</td></tr>
+<tr>
+<td>$678</td><td colspan="2" align="right">10</td><td>choix_4</td></tr>
+<tr>
+<td>$682</td><td colspan="2" align="right">1</td><td>choix_5</td></tr>
+<tr>
+<td>$683</td><td colspan="2" align="right">24</td><td>eff_hires_complet</td></tr>
+<tr>
+<td>$69b</td><td colspan="2" align="right">24</td><td>eff_demi_hires</td></tr>
+<tr>
+<td>$6b3</td><td colspan="2" align="right">2</td><td>eff_hires</td></tr>
+<tr>
+<td>$6b5</td><td colspan="2" align="right">8</td><td>lp_y</td></tr>
+<tr>
+<td>$6bd</td><td colspan="2" align="right">2</td><td>ld_byt</td></tr>
+<tr>
+<td>$6bf</td><td colspan="2" align="right">13</td><td>adr_h</td></tr>
+<tr>
+<td>$6cc</td><td colspan="2" align="right">1</td><td>out_eH</td></tr>
+<tr>
+<td>$6cd</td><td colspan="2" align="right">14</td><td>eff_TXT</td></tr>
+<tr>
+<td>$6db</td><td colspan="2" align="right">8</td><td>lp_y_t</td></tr>
+<tr>
+<td>$6e3</td><td colspan="2" align="right">2</td><td>ld_byt_t</td></tr>
+<tr>
+<td>$6e5</td><td colspan="2" align="right">13</td><td>adr_h_t</td></tr>
+<tr>
+<td>$6f2</td><td colspan="2" align="right">1</td><td>out_eH_t</td></tr>
+<tr>
+<td>$6f3</td><td colspan="2" align="right">12</td><td>choix_option</td></tr>
+<tr>
+<td>$6ff</td><td colspan="2" align="right">2</td><td>aff_options</td></tr>
+<tr>
+<td>$701</td><td colspan="2" align="right">16</td><td>lp_aff_op</td></tr>
+<tr>
+<td>$711</td><td colspan="2" align="right">9</td><td>lp_nm_hero</td></tr>
+<tr>
+<td>$71a</td><td colspan="2" align="right">16</td><td>ini_adr_mnu_camp</td></tr>
+<tr>
+<td>$72a</td><td colspan="2" align="right">6</td><td>LL_adr_scr_nm_hero</td></tr>
+<tr>
+<td>$730</td><td colspan="2" align="right">19</td><td>nm_hero_team</td></tr>
+<tr>
+<td>$743</td><td colspan="2" align="right">3</td><td>lp_tr_nm</td></tr>
+<tr>
+<td>$746</td><td colspan="2" align="right">12</td><td>adr_ecr_nm_p</td></tr>
+<tr>
+<td>$752</td><td colspan="2" align="right">12</td><td>ini_adr_ecr_mnu_camp</td></tr>
+<tr>
+<td>$75e</td><td colspan="2" align="right">13</td><td>Ecr_LT_mnu, loop_2_mnu</td></tr>
+<tr>
+<td>$76b</td><td colspan="2" align="right">3</td><td>skip_2_mnu</td></tr>
+<tr>
+<td>$76e</td><td colspan="2" align="right">1</td><td>out_2_mnu</td></tr>
+<tr>
+<td>$76f</td><td colspan="2" align="right">2</td><td>menu_deroul_ch_act</td></tr>
+<tr>
+<td>$771</td><td colspan="2" align="right">7</td><td>chk_kbd</td></tr>
+<tr>
+<td>$778</td><td colspan="2" align="right">21</td><td>y_208</td></tr>
+<tr>
+<td>$78d</td><td colspan="2" align="right">12</td><td>ckh_9c</td></tr>
+<tr>
+<td>$799</td><td colspan="2" align="right">7</td><td>chk_84m</td></tr>
+<tr>
+<td>$7a0</td><td colspan="2" align="right">21</td><td>suite_mnu</td></tr>
+<tr>
+<td>$7b5</td><td colspan="2" align="right">13</td><td>chk_x02b</td></tr>
+<tr>
+<td>$7c2</td><td colspan="2" align="right">13</td><td>chk_x03b</td></tr>
+<tr>
+<td>$7cf</td><td colspan="2" align="right">13</td><td>chk_x04b</td></tr>
+<tr>
+<td>$7dc</td><td colspan="2" align="right">9</td><td>chk_x05b</td></tr>
+<tr>
+<td>$7e5</td><td colspan="2" align="right">21</td><td>sens_vh</td></tr>
+<tr>
+<td>$7fa</td><td colspan="2" align="right">13</td><td>chk_x02h</td></tr>
+<tr>
+<td>$807</td><td colspan="2" align="right">13</td><td>chk_x03h</td></tr>
+<tr>
+<td>$814</td><td colspan="2" align="right">13</td><td>chk_x04h</td></tr>
+<tr>
+<td>$821</td><td colspan="2" align="right">9</td><td>chk_x05h</td></tr>
+<tr>
+<td>$82a</td><td colspan="2" align="right">7</td><td>chk_84</td></tr>
+<tr>
+<td>$831</td><td colspan="2" align="right">1</td><td>fin_mnu_a</td></tr>
+<tr>
+<td>$832</td><td colspan="2" align="right">18</td><td>menu_choix_hero</td></tr>
+<tr>
+<td>$844</td><td colspan="2" align="right">7</td><td>chk_kbd_h</td></tr>
+<tr>
+<td>$84b</td><td colspan="2" align="right">21</td><td>y_208_h</td></tr>
+<tr>
+<td>$860</td><td colspan="2" align="right">14</td><td>ckh_9c_h</td></tr>
+<tr>
+<td>$86e</td><td colspan="2" align="right">7</td><td>chk_84m_h</td></tr>
+<tr>
+<td>$875</td><td colspan="2" align="right">21</td><td>suite_mnu_h</td></tr>
+<tr>
+<td>$88a</td><td colspan="2" align="right">13</td><td>chk_x02b_h</td></tr>
+<tr>
+<td>$897</td><td colspan="2" align="right">13</td><td>chk_x03b_h</td></tr>
+<tr>
+<td>$8a4</td><td colspan="2" align="right">13</td><td>chk_x04b_h</td></tr>
+<tr>
+<td>$8b1</td><td colspan="2" align="right">13</td><td>chk_x05b_h</td></tr>
+<tr>
+<td>$8be</td><td colspan="2" align="right">9</td><td>chk_x06b_h</td></tr>
+<tr>
+<td>$8c7</td><td colspan="2" align="right">21</td><td>sens_vh_h</td></tr>
+<tr>
+<td>$8dc</td><td colspan="2" align="right">13</td><td>chk_x02h_h</td></tr>
+<tr>
+<td>$8e9</td><td colspan="2" align="right">13</td><td>chk_x03h_h</td></tr>
+<tr>
+<td>$8f6</td><td colspan="2" align="right">13</td><td>chk_x04h_h</td></tr>
+<tr>
+<td>$903</td><td colspan="2" align="right">13</td><td>chk_x05h_h</td></tr>
+<tr>
+<td>$910</td><td colspan="2" align="right">9</td><td>chk_x06h_h</td></tr>
+<tr>
+<td>$919</td><td colspan="2" align="right">7</td><td>chk_84_h</td></tr>
+<tr>
+<td>$920</td><td colspan="2" align="right">1</td><td>fin_mnu_h</td></tr>
+<tr>
+<td>$921</td><td colspan="2" align="right">28</td><td>insp_hero</td></tr>
+<tr>
+<td>$93d</td><td colspan="2" align="right">10</td><td>mnu_back_spells_give</td></tr>
+<tr>
+<td>$947</td><td colspan="2" align="right">2</td><td>sort_ok</td></tr>
+<tr>
+<td>$949</td><td colspan="2" align="right">23</td><td>sk_sort_ok</td></tr>
+<tr>
+<td>$960</td><td colspan="2" align="right">1</td><td>sk_dex</td></tr>
+<tr>
+<td>$961</td><td colspan="2" align="right">2</td><td>anim_mnu_bsg</td></tr>
+<tr>
+<td>$963</td><td colspan="2" align="right">7</td><td>chk_kbd_dr</td></tr>
+<tr>
+<td>$96a</td><td colspan="2" align="right">21</td><td>y_208_dr</td></tr>
+<tr>
+<td>$97f</td><td colspan="2" align="right">14</td><td>ckh_ac_dr</td></tr>
+<tr>
+<td>$98d</td><td colspan="2" align="right">7</td><td>chk_84m_dr</td></tr>
+<tr>
+<td>$994</td><td colspan="2" align="right">17</td><td>suite_mnu_droite</td></tr>
+<tr>
+<td>$9a5</td><td colspan="2" align="right">13</td><td>chk_x02b_dr</td></tr>
+<tr>
+<td>$9b2</td><td colspan="2" align="right">11</td><td>chk_x03b_dr</td></tr>
+<tr>
+<td>$9bd</td><td colspan="2" align="right">17</td><td>suite_mnu_gauche</td></tr>
+<tr>
+<td>$9ce</td><td colspan="2" align="right">13</td><td>chk_x02h_dr</td></tr>
+<tr>
+<td>$9db</td><td colspan="2" align="right">11</td><td>chk_x03h_dr</td></tr>
+<tr>
+<td>$9e6</td><td colspan="2" align="right">1</td><td>fin_mnu_dr</td></tr>
+<tr>
+<td>$9e7</td><td colspan="2" align="right">18</td><td>spells_</td></tr>
+<tr>
+<td>$9f9</td><td colspan="2" align="right">4</td><td>no_anim</td></tr>
+<tr>
+<td>$9fd</td><td colspan="2" align="right">7</td><td>aff_spells</td></tr>
+<tr>
+<td>$a04</td><td colspan="2" align="right">11</td><td>mnu_back_soins</td></tr>
+<tr>
+<td>$a0f</td><td colspan="2" align="right">2</td><td>no_healing</td></tr>
+<tr>
+<td>$a11</td><td align="right" id='_healing'>7132</td><td align="right">10</td><td>_healing</td></tr>
+<tr>
+<td>$a1b</td><td colspan="2" align="right">2</td><td>anim_mnu_h_spell</td></tr>
+<tr>
+<td>$a1d</td><td colspan="2" align="right">7</td><td>chk_kbd_mbs</td></tr>
+<tr>
+<td>$a24</td><td colspan="2" align="right">21</td><td>y_208_mbs</td></tr>
+<tr>
+<td>$a39</td><td colspan="2" align="right">14</td><td>ckh_ac_mbs</td></tr>
+<tr>
+<td>$a47</td><td colspan="2" align="right">7</td><td>chk_84m_mbs</td></tr>
+<tr>
+<td>$a4e</td><td colspan="2" align="right">21</td><td>suite_mnu_mbs</td></tr>
+<tr>
+<td>$a63</td><td colspan="2" align="right">11</td><td>chk_x02_mbs</td></tr>
+<tr>
+<td>$a6e</td><td colspan="2" align="right">21</td><td>sens_dr_mbs</td></tr>
+<tr>
+<td>$a83</td><td colspan="2" align="right">11</td><td>chk_x02h_mbs</td></tr>
+<tr>
+<td>$a8e</td><td colspan="2" align="right">7</td><td>chk_84_mbs</td></tr>
+<tr>
+<td>$a95</td><td colspan="2" align="right">6</td><td>fin_mnu_mbs</td></tr>
+<tr>
+<td>$a9b</td><td colspan="2" align="right">1</td><td>fin_k_healing</td></tr>
+<tr>
+<td>$a9c</td><td colspan="2" align="right">3</td><td>cast_h_spell, give_money</td></tr>
+<tr>
+<td>$a9f</td><td colspan="2" align="right">22</td><td>other_try</td></tr>
+<tr>
+<td>$ab5</td><td colspan="2" align="right">27</td><td>cont_gm</td></tr>
+<tr>
+<td>$ad0</td><td colspan="2" align="right">2</td><td>out_gv</td></tr>
+<tr>
+<td>$ad2</td><td colspan="2" align="right">7</td><td>get_space_release</td></tr>
+<tr>
+<td>$ad9</td><td colspan="2" align="right">8</td><td>lp_release</td></tr>
+<tr>
+<td>$ae1</td><td colspan="2" align="right">33</td><td>aff_give_to</td></tr>
+<tr>
+<td>$b02</td><td colspan="2" align="right">1</td><td>bande_rouge</td></tr>
+<tr>
+<td>$b03</td><td colspan="2" align="right">35</td><td>message_shtgt</td></tr>
+<tr>
+<td>$b26</td><td colspan="2" align="right">12</td><td>choose_hero</td></tr>
+<tr>
+<td>$b32</td><td colspan="2" align="right">20</td><td>aff_fond_bourse_perso</td></tr>
+<tr>
+<td>$b46</td><td colspan="2" align="right">20</td><td>chiffres_1ere_jaune</td></tr>
+<tr>
+<td>$b5a</td><td colspan="2" align="right">2</td><td>aff_perso_hires</td></tr>
+<tr>
+<td>$b5c</td><td colspan="2" align="right">29</td><td>lp_mnu_perso_hire</td></tr>
+<tr>
+<td>$b79</td><td colspan="2" align="right">9</td><td>lp_nm_hero_hi</td></tr>
+<tr>
+<td>$b82</td><td colspan="2" align="right">21</td><td>dta__mnu_perso_h</td></tr>
+<tr>
+<td>$b97</td><td colspan="2" align="right">6</td><td>adr_ecr_hi_mnu_ph</td></tr>
+<tr>
+<td>$b9d</td><td colspan="2" align="right">32</td><td>nm_hero_team_hi</td></tr>
+<tr>
+<td>$bbd</td><td colspan="2" align="right">25</td><td>lp_tr_nm_hi</td></tr>
+<tr>
+<td>$bd6</td><td colspan="2" align="right">9</td><td>suite_nm_hi</td></tr>
+<tr>
+<td>$bdf</td><td colspan="2" align="right">3</td><td>sk_tr_nm_hi</td></tr>
+<tr>
+<td>$be2</td><td colspan="2" align="right">12</td><td>adr_hire_nm_hero</td></tr>
+<tr>
+<td>$bee</td><td colspan="2" align="right">18</td><td>menu_ch_perso_hires</td></tr>
+<tr>
+<td><b>$c00</b></td><td colspan="2" align="right">7</td><td>chk_kbd_anim</td></tr>
+<tr>
+<td>$c07</td><td colspan="2" align="right">15</td><td>w_208_h</td></tr>
+<tr>
+<td>$c16</td><td colspan="2" align="right">8</td><td>ckh_9c_anim_h</td></tr>
+<tr>
+<td>$c1e</td><td colspan="2" align="right">7</td><td>chk_84m_anim</td></tr>
+<tr>
+<td>$c25</td><td colspan="2" align="right">29</td><td>suite_anim_mnu_b</td></tr>
+<tr>
+<td>$c42</td><td colspan="2" align="right">24</td><td>sk_ldx_00</td></tr>
+<tr>
+<td>$c5a</td><td colspan="2" align="right">26</td><td>suite_anim_mnu_h</td></tr>
+<tr>
+<td>$c74</td><td colspan="2" align="right">26</td><td>x0_vers_x5</td></tr>
+<tr>
+<td>$c8e</td><td colspan="2" align="right">1</td><td>fin_mnu_anim</td></tr>
+<tr>
+<td>$c8f</td><td colspan="2" align="right">18</td><td>rens_25_26</td></tr>
+<tr>
+<td>$ca1</td><td colspan="2" align="right">12</td><td>adr_anim_14_h</td></tr>
+<tr>
+<td>$cad</td><td colspan="2" align="right">39</td><td>aff_bourse_perso</td></tr>
+<tr>
+<td>$cd4</td><td colspan="2" align="right">49</td><td>init_adr_bourse_p</td></tr>
+<tr>
+<td>$d05</td><td colspan="2" align="right">12</td><td>adr_scr_UDCM_gv</td></tr>
+<tr>
+<td>$d11</td><td colspan="2" align="right">19</td><td>aff_give_oneself</td></tr>
+<tr>
+<td>$d24</td><td colspan="2" align="right">20</td><td>aff_back</td></tr>
+<tr>
+<td>$d38</td><td colspan="2" align="right">34</td><td>to_oneself</td></tr>
+<tr>
+<td>$d5a</td><td colspan="2" align="right">20</td><td>erase_back</td></tr>
+<tr>
+<td>$d6e</td><td colspan="2" align="right">33</td><td>dta_erase_back</td></tr>
+<tr>
+<td>$d8f</td><td colspan="2" align="right">39</td><td>aff_choose_amount</td></tr>
+<tr>
+<td>$db6</td><td colspan="2" align="right">33</td><td>message_aa</td></tr>
+<tr>
+<td>$dd7</td><td colspan="2" align="right">41</td><td>chiffres_2eme_jaune</td></tr>
+<tr>
+<td><b>$e00</b></td><td colspan="2" align="right">2</td><td>choose_amount</td></tr>
+<tr>
+<td>$e02</td><td colspan="2" align="right">7</td><td>chk_kbd_m</td></tr>
+<tr>
+<td>$e09</td><td colspan="2" align="right">7</td><td>y_208_m</td></tr>
+<tr>
+<td>$e10</td><td colspan="2" align="right">28</td><td>chk_bc</td></tr>
+<tr>
+<td>$e2c</td><td colspan="2" align="right">28</td><td>chk_ac</td></tr>
+<tr>
+<td>$e48</td><td colspan="2" align="right">17</td><td>chk_b4</td></tr>
+<tr>
+<td>$e59</td><td colspan="2" align="right">19</td><td>chk_9c</td></tr>
+<tr>
+<td>$e6c</td><td colspan="2" align="right">4</td><td>chk_84_m</td></tr>
+<tr>
+<td>$e70</td><td colspan="2" align="right">12</td><td>fin_mnu</td></tr>
+<tr>
+<td>$e7c</td><td colspan="2" align="right">20</td><td>erase_choose</td></tr>
+<tr>
+<td>$e90</td><td colspan="2" align="right">34</td><td>dta_erase_cham</td></tr>
+<tr>
+<td>$eb2</td><td colspan="2" align="right">16</td><td>transf_don_2_hex</td></tr>
+<tr>
+<td>$ec2</td><td colspan="2" align="right">9</td><td>digit_d</td></tr>
+<tr>
+<td>$ecb</td><td colspan="2" align="right">9</td><td>digit_c</td></tr>
+<tr>
+<td>$ed4</td><td colspan="2" align="right">9</td><td>digit_m</td></tr>
+<tr>
+<td>$edd</td><td colspan="2" align="right">10</td><td>digit_dm</td></tr>
+<tr>
+<td>$ee7</td><td colspan="2" align="right">1</td><td>out_td2h</td></tr>
+<tr>
+<td>$ee8</td><td colspan="2" align="right">6</td><td>chk_digit</td></tr>
+<tr>
+<td>$eee</td><td colspan="2" align="right">6</td><td>unites</td></tr>
+<tr>
+<td>$ef4</td><td colspan="2" align="right">6</td><td>lp_unites</td></tr>
+<tr>
+<td>$efa</td><td colspan="2" align="right">4</td><td>suite_u</td></tr>
+<tr>
+<td>$efe</td><td colspan="2" align="right">2</td><td>dizaines</td></tr>
+<tr>
+<td><b>$f00</b></td><td colspan="2" align="right">11</td><td>lp_dizaines</td></tr>
+<tr>
+<td>$f0b</td><td colspan="2" align="right">2</td><td>centaines</td></tr>
+<tr>
+<td>$f0d</td><td colspan="2" align="right">11</td><td>lp_centaines</td></tr>
+<tr>
+<td>$f18</td><td colspan="2" align="right">2</td><td>milliers</td></tr>
+<tr>
+<td>$f1a</td><td colspan="2" align="right">11</td><td>lp_milliers</td></tr>
+<tr>
+<td>$f25</td><td colspan="2" align="right">2</td><td>d_milliers</td></tr>
+<tr>
+<td>$f27</td><td colspan="2" align="right">8</td><td>lp_d_milliers</td></tr>
+<tr>
+<td>$f2f</td><td colspan="2" align="right">1</td><td>out_d_milliers</td></tr>
+<tr>
+<td>$f30</td><td colspan="2" align="right">6</td><td>chk_don_nul</td></tr>
+<tr>
+<td>$f36</td><td colspan="2" align="right">1</td><td>sk_chk_3c</td></tr>
+<tr>
+<td>$f37</td><td colspan="2" align="right">36</td><td>chk_inf_don_max</td></tr>
+<tr>
+<td>$f5b</td><td colspan="2" align="right">11</td><td>pas_assez_riche</td></tr>
+<tr>
+<td>$f66</td><td colspan="2" align="right">20</td><td>aff_cant_give_more</td></tr>
+<tr>
+<td>$f7a</td><td colspan="2" align="right">38</td><td>give_more</td></tr>
+<tr>
+<td>$fa0</td><td colspan="2" align="right">24</td><td>maj_bourse_perso_donneur</td></tr>
+<tr>
+<td>$fb8</td><td colspan="2" align="right">24</td><td>maj_bourse_perso_receveur</td></tr>
+<tr>
+<td>$fd0</td><td colspan="2" align="right">20</td><td>index_1ere_data_perso_x</td></tr>
+<tr>
+<td>$fe4</td><td colspan="2" align="right">1</td><td>calc_bourse_1_et_2</td></tr>
+<tr>
+<td>$fe5</td><td colspan="2" align="right">1</td><td>affich_res</td></tr>
+<tr>
+<td>$fe6</td><td colspan="2" align="right">1</td><td>give_object</td></tr>
+<tr>
+<td>$fe7</td><td colspan="2" align="right">1</td><td>view_team</td></tr>
+<tr>
+<td>$fe8</td><td colspan="2" align="right">12</td><td>open_chest</td></tr>
+<tr>
+<td>$ff4</td><td colspan="2" align="right">23</td><td>have_rest</td></tr>
+<tr>
+<td>$100b</td><td colspan="2" align="right">7</td><td>get_key</td></tr>
+<tr>
+<td>$1012</td><td colspan="2" align="right">8</td><td>w_esp</td></tr>
+<tr>
+<td>$101a</td><td colspan="2" align="right">2</td><td>swap_97p_0p</td></tr>
+<tr>
+<td>$101c</td><td colspan="2" align="right">15</td><td>loop_97p</td></tr>
+<tr>
+<td>$102b</td><td colspan="2" align="right">2</td><td>swap_0p_97p</td></tr>
+<tr>
+<td>$102d</td><td colspan="2" align="right">15</td><td>loop_zp</td></tr>
+<tr>
+<td>$103c</td><td colspan="2" align="right">39</td><td>load_</td></tr>
+<tr>
+<td>$1063</td><td colspan="2" align="right">18</td><td>nom_ds_buff</td></tr>
+<tr>
+<td>$1075</td><td colspan="2" align="right">10</td><td>loop_ndb</td></tr>
+<tr>
+<td>$107f</td><td colspan="2" align="right">8</td><td>main_affiche</td></tr>
+<tr>
+<td>$1087</td><td colspan="2" align="right">13</td><td>main_loop</td></tr>
+<tr>
+<td>$1094</td><td colspan="2" align="right">11</td><td>init_adr_ecr</td></tr>
+<tr>
+<td>$109f</td><td colspan="2" align="right">14</td><td>mise_a_jour_ard_ecr</td></tr>
+<tr>
+<td>$10ad</td><td colspan="2" align="right">1</td><td>fin_maj</td></tr>
+<tr>
+<td>$10ae</td><td colspan="2" align="right">11</td><td>init_adr_data</td></tr>
+<tr>
+<td>$10b9</td><td colspan="2" align="right">14</td><td>mise_a_jour_ard_data</td></tr>
+<tr>
+<td>$10c7</td><td colspan="2" align="right">1</td><td>fin_maj_data</td></tr>
+<tr>
+<td>$10c8</td><td colspan="2" align="right">2</td><td>trans_1_ligne</td></tr>
+<tr>
+<td>$10ca</td><td colspan="2" align="right">3</td><td>adr_dta</td></tr>
+<tr>
+<td>$10cd</td><td colspan="2" align="right">7</td><td>adr_ecr</td></tr>
+<tr>
+<td>$10d4</td><td colspan="2" align="right">14</td><td>aff_text, lp_aff_txt</td></tr>
+<tr>
+<td>$10e2</td><td colspan="2" align="right">1</td><td>lp_aff_txt_2</td></tr>
+<tr>
+<td>$10e3</td><td colspan="2" align="right">2</td><td>aff_text_2</td></tr>
+<tr>
+<td>$10e5</td><td colspan="2" align="right">15</td><td>lp_aff_text_2</td></tr>
+<tr>
+<td>$10f4</td><td colspan="2" align="right">16</td><td>ini_adr_txt</td></tr>
+<tr>
+<td>$1104</td><td colspan="2" align="right">12</td><td>ini_adr_ecr</td></tr>
+<tr>
+<td>$1110</td><td colspan="2" align="right">16</td><td>ini_adr_txt_2</td></tr>
+<tr>
+<td>$1120</td><td colspan="2" align="right">12</td><td>ini_adr_ecr_2</td></tr>
+<tr>
+<td>$112c</td><td colspan="2" align="right">7</td><td>Ecr_LH</td></tr>
+<tr>
+<td>$1133</td><td colspan="2" align="right">23</td><td>loop_2</td></tr>
+<tr>
+<td>$114a</td><td colspan="2" align="right">3</td><td>j_Aff_Car</td></tr>
+<tr>
+<td>$114d</td><td colspan="2" align="right">6</td><td>sk_Aff_Car</td></tr>
+<tr>
+<td>$1153</td><td colspan="2" align="right">3</td><td>skip_2</td></tr>
+<tr>
+<td>$1156</td><td colspan="2" align="right">3</td><td>out_2</td></tr>
+<tr>
+<td>$1159</td><td colspan="2" align="right">11</td><td>Pr_ltr</td></tr>
+<tr>
+<td>$1164</td><td colspan="2" align="right">2</td><td>out_1</td></tr>
+<tr>
+<td>$1166</td><td colspan="2" align="right">5</td><td>Aff_Car</td></tr>
+<tr>
+<td>$116b</td><td colspan="2" align="right">21</td><td>loop1</td></tr>
+<tr>
+<td>$1180</td><td colspan="2" align="right">10</td><td>Adr_car_tabl</td></tr>
+<tr>
+<td>$118a</td><td colspan="2" align="right">23</td><td>loop_car</td></tr>
+<tr>
+<td>$11a1</td><td colspan="2" align="right">11</td><td>adc_28</td></tr>
+<tr>
+<td>$11ac</td><td colspan="2" align="right">1</td><td>no_ret</td></tr>
+<tr>
+<td>$11ad</td><td colspan="2" align="right">2</td><td>Aff_att</td></tr>
+<tr>
+<td>$11af</td><td colspan="2" align="right">19</td><td>loop_at</td></tr>
+<tr>
+<td>$11c2</td><td colspan="2" align="right">6</td><td>Ecr_LT</td></tr>
+<tr>
+<td>$11c8</td><td colspan="2" align="right">13</td><td>loop_2_lt</td></tr>
+<tr>
+<td>$11d5</td><td colspan="2" align="right">3</td><td>skip_2_lt</td></tr>
+<tr>
+<td>$11d8</td><td colspan="2" align="right">3</td><td>out_2_lt</td></tr>
+<tr>
+<td>$11db</td><td colspan="2" align="right">22</td><td>ecr_dta_perso</td></tr>
+<tr>
+<td>$11f1</td><td colspan="2" align="right">24</td><td>init_adr_dta_perso_x</td></tr>
+<tr>
+<td>$1209</td><td colspan="2" align="right">11</td><td>ecr_nom_perso</td></tr>
+<tr>
+<td>$1214</td><td colspan="2" align="right">22</td><td>loop_2_nm</td></tr>
+<tr>
+<td>$122a</td><td colspan="2" align="right">3</td><td>j_Aff_Car_nm</td></tr>
+<tr>
+<td>$122d</td><td colspan="2" align="right">6</td><td>sk_Aff_Car_nm</td></tr>
+<tr>
+<td>$1233</td><td colspan="2" align="right">7</td><td>skip_2_nm</td></tr>
+<tr>
+<td>$123a</td><td colspan="2" align="right">10</td><td>bourse_ip</td></tr>
+<tr>
+<td>$1244</td><td colspan="2" align="right">19</td><td>calc_bourse</td></tr>
+<tr>
+<td>$1257</td><td colspan="2" align="right">49</td><td>init_adr_scr_ip</td></tr>
+<tr>
+<td>$1288</td><td colspan="2" align="right">2</td><td>bourse_g</td></tr>
+<tr>
+<td>$128a</td><td colspan="2" align="right">6</td><td>adr_UDCM_0</td></tr>
+<tr>
+<td>$1290</td><td colspan="2" align="right">11</td><td>adr_UDCM_1</td></tr>
+<tr>
+<td>$129b</td><td colspan="2" align="right">6</td><td>lp_UDCM</td></tr>
+<tr>
+<td>$12a1</td><td colspan="2" align="right">5</td><td>adr_UDCM_2</td></tr>
+<tr>
+<td>$12a6</td><td colspan="2" align="right">14</td><td>byte_1</td></tr>
+<tr>
+<td>$12b4</td><td colspan="2" align="right">6</td><td>adr_UDCM_3</td></tr>
+<tr>
+<td>$12ba</td><td colspan="2" align="right">5</td><td>adr_UDCM_4</td></tr>
+<tr>
+<td>$12bf</td><td colspan="2" align="right">20</td><td>byte_2</td></tr>
+<tr>
+<td>$12d3</td><td colspan="2" align="right">1</td><td>out_bourse</td></tr>
+<tr>
+<td>$12d4</td><td colspan="2" align="right">12</td><td>adr_scr_UDCM_bh</td></tr>
+<tr>
+<td>$12e0</td><td colspan="2" align="right">37</td><td>carriere_</td></tr>
+<tr>
+<td>$1305</td><td colspan="2" align="right">53</td><td>capacite_combat</td></tr>
+<tr>
+<td>$133a</td><td colspan="2" align="right">51</td><td>capa_tir</td></tr>
+<tr>
+<td>$136d</td><td colspan="2" align="right">51</td><td>forc_</td></tr>
+<tr>
+<td>$13a0</td><td colspan="2" align="right">51</td><td>Agili_</td></tr>
+<tr>
+<td>$13d3</td><td colspan="2" align="right">51</td><td>int_</td></tr>
+<tr>
+<td>$1406</td><td colspan="2" align="right">51</td><td>fo_mo_</td></tr>
+<tr>
+<td>$1439</td><td colspan="2" align="right">68</td><td>po_vi_</td></tr>
+<tr>
+<td>$147d</td><td colspan="2" align="right">68</td><td>et_at</td></tr>
+<tr>
+<td>$14c1</td><td colspan="2" align="right">35</td><td>sante_</td></tr>
+<tr>
+<td>$14e4</td><td colspan="2" align="right">51</td><td>niv_</td></tr>
+<tr>
+<td>$1517</td><td colspan="2" align="right">90</td><td>expe_</td></tr>
+<tr>
+<td>$1571</td><td colspan="2" align="right">35</td><td>wr_</td></tr>
+<tr>
+<td>$1594</td><td colspan="2" align="right">35</td><td>wl_</td></tr>
+<tr>
+<td>$15b7</td><td colspan="2" align="right">35</td><td>pt_</td></tr>
+<tr>
+<td>$15da</td><td colspan="2" align="right">51</td><td>ca_</td></tr>
+<tr>
+<td>$160d</td><td colspan="2" align="right">35</td><td>bt_</td></tr>
+<tr>
+<td>$1630</td><td colspan="2" align="right">35</td><td>it1_</td></tr>
+<tr>
+<td>$1653</td><td colspan="2" align="right">35</td><td>it2_</td></tr>
+<tr>
+<td>$1676</td><td colspan="2" align="right">35</td><td>it3_</td></tr>
+<tr>
+<td>$1699</td><td colspan="2" align="right">35</td><td>it4_</td></tr>
+<tr>
+<td>$16bc</td><td colspan="2" align="right">35</td><td>it5_</td></tr>
+<tr>
+<td>$16df</td><td colspan="2" align="right">35</td><td>it6_</td></tr>
+<tr>
+<td>$1702</td><td colspan="2" align="right">1</td><td>out_it</td></tr>
+<tr>
+<td>$1703</td><td colspan="2" align="right">7</td><td>ecr_dta_sorts</td></tr>
+<tr>
+<td>$170a</td><td colspan="2" align="right">10</td><td>init_adr_sorts</td></tr>
+<tr>
+<td>$1714</td><td colspan="2" align="right">5</td><td>test_bmi</td></tr>
+<tr>
+<td>$1719</td><td colspan="2" align="right">26</td><td>suite_sorts</td></tr>
+<tr>
+<td>$1733</td><td colspan="2" align="right">6</td><td>sort_carr_1</td></tr>
+<tr>
+<td>$1739</td><td colspan="2" align="right">6</td><td>sort_carr_2</td></tr>
+<tr>
+<td>$173f</td><td colspan="2" align="right">41</td><td>prnt_dta_sorts, srt1_</td></tr>
+<tr>
+<td>$1768</td><td colspan="2" align="right">41</td><td>srt2_</td></tr>
+<tr>
+<td>$1791</td><td colspan="2" align="right">41</td><td>srt3_</td></tr>
+<tr>
+<td>$17ba</td><td colspan="2" align="right">41</td><td>srt4_</td></tr>
+<tr>
+<td>$17e3</td><td colspan="2" align="right">41</td><td>srt5_</td></tr>
+<tr>
+<td>$180c</td><td colspan="2" align="right">41</td><td>srt6_</td></tr>
+<tr>
+<td>$1835</td><td colspan="2" align="right">41</td><td>srt7_</td></tr>
+<tr>
+<td>$185e</td><td colspan="2" align="right">41</td><td>srt8_</td></tr>
+<tr>
+<td>$1887</td><td colspan="2" align="right">1</td><td>out_srt</td></tr>
+<tr>
+<td>$1888</td><td colspan="2" align="right">11</td><td>hex_2_asc</td></tr>
+<tr>
+<td>$1893</td><td colspan="2" align="right">27</td><td>nextBIT</td></tr>
+<tr>
+<td>$18ae</td><td colspan="2" align="right">2</td><td>dta_BR1</td></tr>
+<tr>
+<td>$18b0</td><td colspan="2" align="right">8</td><td>dta_camp</td></tr>
+<tr>
+<td>$18b8</td><td colspan="2" align="right">20</td><td>dta_insp</td></tr>
+<tr>
+<td>$18cc</td><td colspan="2" align="right">20</td><td>dta_view_t</td></tr>
+<tr>
+<td>$18e0</td><td colspan="2" align="right">20</td><td>dta_open_c</td></tr>
+<tr>
+<td>$18f4</td><td colspan="2" align="right">20</td><td>dta_have_r</td></tr>
+<tr>
+<td>$1908</td><td colspan="2" align="right">20</td><td>dta_brk_c</td></tr>
+<tr>
+<td>$191c</td><td colspan="2" align="right">2</td><td>dta_BR2</td></tr>
+<tr>
+<td>$191e</td><td colspan="2" align="right">21</td><td>dta_k_m</td></tr>
+<tr>
+<td>$1933</td><td colspan="2" align="right">21</td><td>dta_e_v</td></tr>
+<tr>
+<td>$1948</td><td colspan="2" align="right">21</td><td>dta_c_a</td></tr>
+<tr>
+<td>$195d</td><td colspan="2" align="right">4</td><td>dta_BR3</td></tr>
+<tr>
+<td>$1961</td><td colspan="2" align="right">24</td><td>dat_sel_op1</td></tr>
+<tr>
+<td>$1979</td><td colspan="2" align="right">24</td><td>dat_sel_op2</td></tr>
+<tr>
+<td>$1991</td><td colspan="2" align="right">24</td><td>dat_sel_op3</td></tr>
+<tr>
+<td>$19a9</td><td colspan="2" align="right">24</td><td>dat_sel_op4</td></tr>
+<tr>
+<td>$19c1</td><td colspan="2" align="right">7</td><td>dat_sel_op5</td></tr>
+<tr>
+<td>$19c8</td><td colspan="2" align="right">25</td><td>dat_sel_op6</td></tr>
+<tr>
+<td>$19e1</td><td colspan="2" align="right">25</td><td>dat_sel_op7</td></tr>
+<tr>
+<td>$19fa</td><td colspan="2" align="right">38</td><td>ptr_dta_mnu</td></tr>
+<tr>
+<td>$1a20</td><td colspan="2" align="right">34</td><td>dta_adr_mnu</td></tr>
+<tr>
+<td>$1a42</td><td colspan="2" align="right">12</td><td>dta_adr_txp</td></tr>
+<tr>
+<td>$1a4e</td><td colspan="2" align="right">54</td><td>adr_txt_hi</td></tr>
+<tr>
+<td>$1a84</td><td colspan="2" align="right">20</td><td>adr_txt_hi_s</td></tr>
+<tr>
+<td>$1a98</td><td colspan="2" align="right">54</td><td>ind_tip</td></tr>
+<tr>
+<td>$1ace</td><td colspan="2" align="right">20</td><td>ind_tips</td></tr>
+<tr>
+<td>$1ae2</td><td colspan="2" align="right">20</td><td>t_ip_01</td></tr>
+<tr>
+<td>$1af6</td><td colspan="2" align="right">8</td><td>t_ip_02</td></tr>
+<tr>
+<td>$1afe</td><td colspan="2" align="right">7</td><td>t_ip_03</td></tr>
+<tr>
+<td>$1b05</td><td colspan="2" align="right">7</td><td>t_ip_04</td></tr>
+<tr>
+<td>$1b0c</td><td colspan="2" align="right">9</td><td>t_ip_05</td></tr>
+<tr>
+<td>$1b15</td><td colspan="2" align="right">6</td><td>t_ip_06</td></tr>
+<tr>
+<td>$1b1b</td><td colspan="2" align="right">4</td><td>t_ip_07</td></tr>
+<tr>
+<td>$1b1f</td><td colspan="2" align="right">10</td><td>t_ip_08</td></tr>
+<tr>
+<td>$1b29</td><td colspan="2" align="right">4</td><td>t_ip_09</td></tr>
+<tr>
+<td>$1b2d</td><td colspan="2" align="right">6</td><td>t_ip_10</td></tr>
+<tr>
+<td>$1b33</td><td colspan="2" align="right">9</td><td>t_ip_11</td></tr>
+<tr>
+<td>$1b3c</td><td colspan="2" align="right">9</td><td>t_ip_12</td></tr>
+<tr>
+<td>$1b45</td><td colspan="2" align="right">9</td><td>t_ip_13</td></tr>
+<tr>
+<td>$1b4e</td><td colspan="2" align="right">9</td><td>t_ip_14</td></tr>
+<tr>
+<td>$1b57</td><td colspan="2" align="right">22</td><td>t_ip_15</td></tr>
+<tr>
+<td>$1b6d</td><td colspan="2" align="right">22</td><td>t_ip_16</td></tr>
+<tr>
+<td>$1b83</td><td colspan="2" align="right">22</td><td>t_ip_17</td></tr>
+<tr>
+<td>$1b99</td><td colspan="2" align="right">22</td><td>t_ip_18</td></tr>
+<tr>
+<td>$1baf</td><td colspan="2" align="right">22</td><td>t_ip_19</td></tr>
+<tr>
+<td>$1bc5</td><td colspan="2" align="right">22</td><td>t_ip_20</td></tr>
+<tr>
+<td>$1bdb</td><td colspan="2" align="right">10</td><td>t_ip_21</td></tr>
+<tr>
+<td>$1be5</td><td colspan="2" align="right">10</td><td>t_ip_22</td></tr>
+<tr>
+<td>$1bef</td><td colspan="2" align="right">10</td><td>t_ip_23</td></tr>
+<tr>
+<td>$1bf9</td><td colspan="2" align="right">41</td><td>t_ip_24</td></tr>
+<tr>
+<td>$1c22</td><td colspan="2" align="right">41</td><td>t_ip_25</td></tr>
+<tr>
+<td>$1c4b</td><td colspan="2" align="right">43</td><td>t_ip_26</td></tr>
+<tr>
+<td>$1c76</td><td colspan="2" align="right">42</td><td>t_ip_27</td></tr>
+<tr>
+<td>$1ca0</td><td colspan="2" align="right">14</td><td>t_ips_01</td></tr>
+<tr>
+<td>$1cae</td><td colspan="2" align="right">7</td><td>t_ips_02</td></tr>
+<tr>
+<td>$1cb5</td><td colspan="2" align="right">13</td><td>t_ips_03</td></tr>
+<tr>
+<td>$1cc2</td><td colspan="2" align="right">13</td><td>t_ips_04</td></tr>
+<tr>
+<td>$1ccf</td><td colspan="2" align="right">13</td><td>t_ips_05</td></tr>
+<tr>
+<td>$1cdc</td><td colspan="2" align="right">13</td><td>t_ips_06</td></tr>
+<tr>
+<td>$1ce9</td><td colspan="2" align="right">13</td><td>t_ips_07</td></tr>
+<tr>
+<td>$1cf6</td><td colspan="2" align="right">13</td><td>t_ips_08</td></tr>
+<tr>
+<td>$1d03</td><td colspan="2" align="right">13</td><td>t_ips_09</td></tr>
+<tr>
+<td>$1d10</td><td colspan="2" align="right">13</td><td>t_ips_10</td></tr>
+<tr>
+<td>$1d1d</td><td colspan="2" align="right">96</td><td>tab_adr_data</td></tr>
+<tr>
+<td>$1d7d</td><td colspan="2" align="right">96</td><td>tab_adr_echoppes</td></tr>
+<tr>
+<td>$1ddd</td><td colspan="2" align="right">6</td><td>adr_scr_nm</td></tr>
+<tr>
+<td>$1de3</td><td colspan="2" align="right">270</td><td>dta_kaeso</td></tr>
+<tr>
+<td>$1ef1</td><td colspan="2" align="right">13</td><td>p_kaeso</td></tr>
+<tr>
+<td>$1efe</td><td colspan="2" align="right">13</td><td>P_elantia</td></tr>
+<tr>
+<td>$1f0b</td><td colspan="2" align="right">13</td><td>p_carpo</td></tr>
+<tr>
+<td>$1f18</td><td colspan="2" align="right">13</td><td>p_maelle</td></tr>
+<tr>
+<td>$1f25</td><td colspan="2" align="right">13</td><td>p_viggo</td></tr>
+<tr>
+<td>$1f32</td><td colspan="2" align="right">13</td><td>p_astrid</td></tr>
+<tr>
+<td>$1f3f</td><td colspan="2" align="right">12</td><td>ptr_p_perso</td></tr>
+<tr>
+<td>$1f4b</td><td colspan="2" align="right">12</td><td>ptr_ingr</td></tr>
+<tr>
+<td>$1f57</td><td colspan="2" align="right">15</td><td>foie_tr</td></tr>
+<tr>
+<td>$1f66</td><td colspan="2" align="right">13</td><td>huile_ro</td></tr>
+<tr>
+<td>$1f73</td><td colspan="2" align="right">12</td><td>rose_va</td></tr>
+<tr>
+<td>$1f7f</td><td colspan="2" align="right">16</td><td>encre_po</td></tr>
+<tr>
+<td>$1f8f</td><td colspan="2" align="right">13</td><td>fleur_ly</td></tr>
+<tr>
+<td>$1f9c</td><td colspan="2" align="right">15</td><td>sang_ro</td></tr>
+<tr>
+<td>$1fab</td><td colspan="2" align="right">6</td><td>ptr_ptr_sorts</td></tr>
+<tr>
+<td>$1fb1</td><td colspan="2" align="right">16</td><td>sorcie_</td></tr>
+<tr>
+<td>$1fc1</td><td colspan="2" align="right">16</td><td>mestr_</td></tr>
+<tr>
+<td>$1fd1</td><td colspan="2" align="right">16</td><td>septo_</td></tr>
+<tr>
+<td>$1fe1</td><td colspan="2" align="right">7</td><td>drag_</td></tr>
+<tr>
+<td>$1fe8</td><td colspan="2" align="right">5</td><td>vent_</td></tr>
+<tr>
+<td>$1fed</td><td colspan="2" align="right">9</td><td>illus_</td></tr>
+<tr>
+<td>$1ff6</td><td colspan="2" align="right">6</td><td>glace_</td></tr>
+<tr>
+<td>$1ffc</td><td colspan="2" align="right">7</td><td>vision_</td></tr>
+<tr>
+<td>$2003</td><td colspan="2" align="right">7</td><td>charm_</td></tr>
+<tr>
+<td>$200a</td><td colspan="2" align="right">6</td><td>force_</td></tr>
+<tr>
+<td>$2010</td><td colspan="2" align="right">9</td><td>eppe_f</td></tr>
+<tr>
+<td>$2019</td><td colspan="2" align="right">5</td><td>mort_</td></tr>
+<tr>
+<td>$201e</td><td colspan="2" align="right">4</td><td>vie_</td></tr>
+<tr>
+<td>$2022</td><td colspan="2" align="right">6</td><td>ecran_</td></tr>
+<tr>
+<td>$2028</td><td colspan="2" align="right">7</td><td>elixi_</td></tr>
+<tr>
+<td>$202f</td><td colspan="2" align="right">9</td><td>boucli_</td></tr>
+<tr>
+<td>$2038</td><td colspan="2" align="right">7</td><td>muscl_</td></tr>
+<tr>
+<td>$203f</td><td colspan="2" align="right">6</td><td>serum_</td></tr>
+<tr>
+<td>$2045</td><td colspan="2" align="right">4</td><td>eau_</td></tr>
+<tr>
+<td>$2049</td><td colspan="2" align="right">7</td><td>seism_</td></tr>
+<tr>
+<td>$2050</td><td colspan="2" align="right">5</td><td>lave_</td></tr>
+<tr>
+<td>$2055</td><td colspan="2" align="right">7</td><td>foudr_</td></tr>
+<tr>
+<td>$205c</td><td colspan="2" align="right">5</td><td>sang_</td></tr>
+<tr>
+<td>$2061</td><td colspan="2" align="right">6</td><td>venin_</td></tr>
+<tr>
+<td>$2067</td><td colspan="2" align="right">7</td><td>pierre_</td></tr>
+<tr>
+<td>$206e</td><td colspan="2" align="right">4</td><td>feu_</td></tr>
+<tr>
+<td>$2072</td><td colspan="2" align="right">8</td><td>somm_</td></tr>
+<tr>
+<td>$207a</td><td colspan="2" align="right">14</td><td>ptr_maison</td></tr>
+<tr>
+<td>$2088</td><td colspan="2" align="right">6</td><td>Celtic</td></tr>
+<tr>
+<td>$208e</td><td colspan="2" align="right">6</td><td>Egyptian</td></tr>
+<tr>
+<td>$2094</td><td colspan="2" align="right">10</td><td>Gallic</td></tr>
+<tr>
+<td>$209e</td><td colspan="2" align="right">6</td><td>Thrace</td></tr>
+<tr>
+<td>$20a4</td><td colspan="2" align="right">8</td><td>Persian</td></tr>
+<tr>
+<td>$20ac</td><td colspan="2" align="right">7</td><td>Roman</td></tr>
+<tr>
+<td>$20b3</td><td colspan="2" align="right">10</td><td>Viking</td></tr>
+<tr>
+<td>$20bd</td><td colspan="2" align="right">8</td><td>ptr_etats</td></tr>
+<tr>
+<td>$20c5</td><td colspan="2" align="right">5</td><td>DEAD_</td></tr>
+<tr>
+<td>$20ca</td><td colspan="2" align="right">5</td><td>PARA_</td></tr>
+<tr>
+<td>$20cf</td><td colspan="2" align="right">5</td><td>POIS_</td></tr>
+<tr>
+<td>$20d4</td><td colspan="2" align="right">5</td><td>FINE_</td></tr>
+<tr>
+<td>$20d9</td><td colspan="2" align="right">9</td><td>Sor_</td></tr>
+<tr>
+<td>$20e2</td><td colspan="2" align="right">5</td><td>God</td></tr>
+<tr>
+<td>$20e7</td><td colspan="2" align="right">12</td><td>Prie</td></tr>
+<tr>
+<td>$20f3</td><td colspan="2" align="right">10</td><td>Merc</td></tr>
+<tr>
+<td>$20fd</td><td colspan="2" align="right">10</td><td>Gla</td></tr>
+<tr>
+<td>$2107</td><td colspan="2" align="right">10</td><td>Leg</td></tr>
+<tr>
+<td>$2111</td><td colspan="2" align="right">12</td><td>ptr_carr</td></tr>
+<tr>
+<td>$211d</td><td colspan="2" align="right">94</td><td>ptr_data_echopes</td></tr>
+<tr>
+<td>$217b</td><td colspan="2" align="right">18</td><td>arm_val</td></tr>
+<tr>
+<td>$218d</td><td colspan="2" align="right">16</td><td>arm_aci</td></tr>
+<tr>
+<td>$219d</td><td colspan="2" align="right">14</td><td>arm_fer</td></tr>
+<tr>
+<td>$21ab</td><td colspan="2" align="right">17</td><td>cot_mail</td></tr>
+<tr>
+<td>$21bc</td><td colspan="2" align="right">9</td><td>cuira_</td></tr>
+<tr>
+<td>$21c5</td><td colspan="2" align="right">15</td><td>arm_cuir</td></tr>
+<tr>
+<td>$21d4</td><td colspan="2" align="right">13</td><td>rob_bur</td></tr>
+<tr>
+<td>$21e1</td><td colspan="2" align="right">16</td><td>epee_val</td></tr>
+<tr>
+<td>$21f1</td><td colspan="2" align="right">20</td><td>hach_wint</td></tr>
+<tr>
+<td>$2205</td><td colspan="2" align="right">12</td><td>morgen_</td></tr>
+<tr>
+<td>$2211</td><td colspan="2" align="right">14</td><td>fleau_</td></tr>
+<tr>
+<td>$221f</td><td colspan="2" align="right">8</td><td>mart_</td></tr>
+<tr>
+<td>$2227</td><td colspan="2" align="right">15</td><td>epee_2_m</td></tr>
+<tr>
+<td>$2236</td><td colspan="2" align="right">5</td><td>epee_</td></tr>
+<tr>
+<td>$223b</td><td colspan="2" align="right">9</td><td>arba_</td></tr>
+<tr>
+<td>$2244</td><td colspan="2" align="right">10</td><td>arc_c</td></tr>
+<tr>
+<td>$224e</td><td colspan="2" align="right">7</td><td>frond_</td></tr>
+<tr>
+<td>$2255</td><td colspan="2" align="right">6</td><td>filet_</td></tr>
+<tr>
+<td>$225b</td><td colspan="2" align="right">9</td><td>poign_</td></tr>
+<tr>
+<td>$2264</td><td colspan="2" align="right">8</td><td>ongu_</td></tr>
+<tr>
+<td>$226c</td><td colspan="2" align="right">11</td><td>bois_div</td></tr>
+<tr>
+<td>$2277</td><td colspan="2" align="right">13</td><td>potio_ebe</td></tr>
+<tr>
+<td>$2284</td><td colspan="2" align="right">15</td><td>ess_vit</td></tr>
+<tr>
+<td>$2293</td><td colspan="2" align="right">14</td><td>potio_div</td></tr>
+<tr>
+<td>$22a1</td><td colspan="2" align="right">13</td><td>potio_Zo</td></tr>
+<tr>
+<td>$22ae</td><td colspan="2" align="right">16</td><td>potio_gla</td></tr>
+<tr>
+<td>$22be</td><td colspan="2" align="right">6</td><td>outre_</td></tr>
+<tr>
+<td>$22c4</td><td colspan="2" align="right">14</td><td>mich_pai</td></tr>
+<tr>
+<td>$22d2</td><td colspan="2" align="right">9</td><td>cervoi_</td></tr>
+<tr>
+<td>$22db</td><td colspan="2" align="right">12</td><td>poiss_sec</td></tr>
+<tr>
+<td>$22e7</td><td colspan="2" align="right">19</td><td>cuis_sang</td></tr>
+<tr>
+<td>$22fa</td><td colspan="2" align="right">13</td><td>pot_greg</td></tr>
+<tr>
+<td>$2307</td><td colspan="2" align="right">13</td><td>fut_greg</td></tr>
+<tr>
+<td>$2314</td><td colspan="2" align="right">14</td><td>pied_bich</td></tr>
+<tr>
+<td>$2322</td><td colspan="2" align="right">9</td><td>bouss_</td></tr>
+<tr>
+<td>$232b</td><td colspan="2" align="right">16</td><td>sell_drag</td></tr>
+<tr>
+<td>$233b</td><td colspan="2" align="right">9</td><td>Dire_w</td></tr>
+<tr>
+<td>$2344</td><td colspan="2" align="right">9</td><td>panth_</td></tr>
+<tr>
+<td>$234d</td><td colspan="2" align="right">8</td><td>mol_</td></tr>
+<tr>
+<td>$2355</td><td colspan="2" align="right">6</td><td>aigl_</td></tr>
+<tr>
+<td>$235b</td><td colspan="2" align="right">7</td><td>faucon_</td></tr>
+<tr>
+<td>$2362</td><td colspan="2" align="right">6</td><td>dogu_</td></tr>
+<tr>
+<td>$2368</td><td colspan="2" align="right">13</td><td>chat_sauv</td></tr>
+<tr>
+<td>$2375</td><td colspan="2" align="right">9</td><td>couron_</td></tr>
+<tr>
+<td>$237e</td><td colspan="2" align="right">10</td><td>solit_</td></tr>
+<tr>
+<td>$2388</td><td colspan="2" align="right">15</td><td>perl_ey</td></tr>
+<tr>
+<td>$2397</td><td colspan="2" align="right">18</td><td>coeu_diam</td></tr>
+<tr>
+<td>$23a9</td><td colspan="2" align="right">7</td><td>bours_</td></tr>
+<tr>
+<td>$23b0</td><td colspan="2" align="right">573</td><td>dta_image</td></tr>
+<tr>
+<td>$25ed</td><td align="right" id='__text_size'>1536</td><td align="right">1308</td><td>__text_size</td></tr>
+<tr>
+<td>$2b09</td><td colspan="2" align="right">8</td><td>Main_dta_camp_hero</td></tr>
+<tr>
+<td>$2b11</td><td colspan="2" align="right">12</td><td>lp_mdch</td></tr>
+<tr>
+<td>$2b1d</td><td colspan="2" align="right">52</td><td>load_team_bin</td></tr>
+<tr>
+<td>$2b51</td><td colspan="2" align="right">2</td><td>nom_team_buff</td></tr>
+<tr>
+<td>$2b53</td><td colspan="2" align="right">10</td><td>loop_nblt</td></tr>
+<tr>
+<td>$2b5d</td><td colspan="2" align="right">13</td><td>adr_nom_team</td></tr>
+<tr>
+<td>$2b6a</td><td colspan="2" align="right">6</td><td>calc_long_dta</td></tr>
+<tr>
+<td>$2b70</td><td colspan="2" align="right">13</td><td>lp_cldta</td></tr>
+<tr>
+<td>$2b7d</td><td colspan="2" align="right">25</td><td>l_dta_1perso</td></tr>
+<tr>
+<td>$2b96</td><td colspan="2" align="right">2</td><td>l_1c</td></tr>
+<tr>
+<td>$2b98</td><td colspan="2" align="right">10</td><td>sk_1c</td></tr>
+<tr>
+<td>$2ba2</td><td colspan="2" align="right">10</td><td>main_sav_team</td></tr>
+<tr>
+<td>$2bac</td><td colspan="2" align="right">2</td><td>transf_20_a0</td></tr>
+<tr>
+<td>$2bae</td><td colspan="2" align="right">3</td><td>lp_20_a0</td></tr>
+<tr>
+<td>$2bb1</td><td colspan="2" align="right">9</td><td>adr_dta_A0</td></tr>
+<tr>
+<td>$2bba</td><td colspan="2" align="right">22</td><td>save_team</td></tr>
+<tr>
+<td>$2bd0</td><td colspan="2" align="right">5</td><td>adr_ll_sauv</td></tr>
+<tr>
+<td>$2bd5</td><td colspan="2" align="right">24</td><td>adr_hh_sauv</td></tr>
+<tr>
+<td>$2bed</td><td align="right" id='__data_end'>19</td><td align="right">19</td><td>__data_end, __data_start, __text_end</td></tr>
+<tr>
+<td><b>$2c00</b></td><td align="right" id='__bss_clear_start'>256</td><td align="right">256</td><td>__bss_clear_start, __bss_start, osdk_stack</td></tr>
+<tr>
+<td><b>$2d00</b></td><td align="right" id='__bss_clear_end'>37631</td><td align="right">37631</td><td>__bss_clear_end, __bss_end, osdk_end</td></tr>
+</tbody>
+</table>
+</td>
+<td valign=top>
+<a name="Zero"></a>
+<h1>Zero page</h1>
+<table class='memmap'>
+<thead>
+<tr>
+<th colspan=2>Largest 4 sections</th>
+</tr>
+<tr>
+<th>Size</th><th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>183<td><a href='#__zero_end'>__zero_end</a>
+<tr><td>64<td><a href='#__zero_start'>__zero_start</a>
+<tr><td>4<td><a href='#__zero_size'>__zero_size</a>
+<tr><td>4<td><a href='#__data_size'>__data_size</a>
+</tbody>
+</table>
+<br>
+<table class='memmap'>
+<thead>
+<tr>
+<th colspan=4>Section layout</th>
+</tr>
+<tr>
+<th>Address</th><th colspan="2">Size</th><th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>$00</b></td><td align="right" id='__data_size'>4</td><td align="right">4</td><td>__data_size</td></tr>
+<tr>
+<td>$04</td><td align="right" id='__zero_start'>64</td><td align="right">64</td><td>__zero_start</td></tr>
+<tr>
+<td>$44</td><td align="right" id='__zero_size'>4</td><td align="right">4</td><td>__zero_size</td></tr>
+<tr>
+<td>$48</td><td align="right" id='__zero_end'>183</td><td align="right">8</td><td>__zero_end</td></tr>
+<tr>
+<td>$50</td><td colspan="2" align="right">2</td><td>ap, zp_compiler_save_start</td></tr>
+<tr>
+<td>$52</td><td colspan="2" align="right">2</td><td>fp</td></tr>
+<tr>
+<td>$54</td><td colspan="2" align="right">2</td><td>sp</td></tr>
+<tr>
+<td>$56</td><td colspan="2" align="right">2</td><td>tmp0</td></tr>
+<tr>
+<td>$58</td><td colspan="2" align="right">2</td><td>tmp1</td></tr>
+<tr>
+<td>$5a</td><td colspan="2" align="right">2</td><td>tmp2</td></tr>
+<tr>
+<td>$5c</td><td colspan="2" align="right">2</td><td>tmp3</td></tr>
+<tr>
+<td>$5e</td><td colspan="2" align="right">2</td><td>tmp4</td></tr>
+<tr>
+<td>$60</td><td colspan="2" align="right">2</td><td>tmp5</td></tr>
+<tr>
+<td>$62</td><td colspan="2" align="right">2</td><td>tmp6</td></tr>
+<tr>
+<td>$64</td><td colspan="2" align="right">2</td><td>tmp7</td></tr>
+<tr>
+<td>$66</td><td colspan="2" align="right">2</td><td>op1</td></tr>
+<tr>
+<td>$68</td><td colspan="2" align="right">2</td><td>op2</td></tr>
+<tr>
+<td>$6a</td><td colspan="2" align="right">2</td><td>tmp</td></tr>
+<tr>
+<td>$6c</td><td colspan="2" align="right">2</td><td>reg0</td></tr>
+<tr>
+<td>$6e</td><td colspan="2" align="right">2</td><td>reg1</td></tr>
+<tr>
+<td>$70</td><td colspan="2" align="right">2</td><td>reg2</td></tr>
+<tr>
+<td>$72</td><td colspan="2" align="right">2</td><td>reg3</td></tr>
+<tr>
+<td>$74</td><td colspan="2" align="right">2</td><td>reg4</td></tr>
+<tr>
+<td>$76</td><td colspan="2" align="right">2</td><td>reg5</td></tr>
+<tr>
+<td>$78</td><td colspan="2" align="right">2</td><td>reg6</td></tr>
+<tr>
+<td>$7a</td><td colspan="2" align="right">2</td><td>reg7</td></tr>
+<tr>
+<td>$7c</td><td colspan="2" align="right">73</td><td>zp_compiler_save_end</td></tr>
+<tr>
+<td>$c5</td><td colspan="2" align="right">1</td><td>adresse_texte_low</td></tr>
+<tr>
+<td>$c6</td><td colspan="2" align="right">1</td><td>adresse_texte_high</td></tr>
+<tr>
+<td>$c7</td><td colspan="2" align="right">1</td><td>adresse_hires_low</td></tr>
+<tr>
+<td>$c8</td><td colspan="2" align="right">1</td><td>adresse_hires_high</td></tr>
+<tr>
+<td>$c9</td><td colspan="2" align="right">1</td><td>adresse_char_low</td></tr>
+<tr>
+<td>$ca</td><td colspan="2" align="right">1</td><td>adresse_char_high</td></tr>
+<tr>
+<td>$cb</td><td colspan="2" align="right">1</td><td>adresse_mask_low</td></tr>
+<tr>
+<td>$cc</td><td colspan="2" align="right">1</td><td>adresse_mask_high</td></tr>
+<tr>
+<td>$cd</td><td colspan="2" align="right">1</td><td>aff_acarr_cpt</td></tr>
+<tr>
+<td>$ce</td><td colspan="2" align="right">1</td><td>lg_nom_heros</td></tr>
+<tr>
+<td>$cf</td><td colspan="2" align="right">1</td><td>bcd_dm_cm</td></tr>
+<tr>
+<td>$d0</td><td colspan="2" align="right">1</td><td>bcd_m_c</td></tr>
+<tr>
+<td>$d1</td><td colspan="2" align="right">1</td><td>bcd_u_d</td></tr>
+<tr>
+<td>$d2</td><td colspan="2" align="right">1</td><td>bcd_bin_low</td></tr>
+<tr>
+<td>$d3</td><td colspan="2" align="right">1</td><td>bcd_bin_high</td></tr>
+<tr>
+<td>$d4</td><td colspan="2" align="right">1</td><td>mem_carr_heros</td></tr>
+<tr>
+<td>$d5</td><td colspan="2" align="right">1</td><td>mem_index_heros</td></tr>
+<tr>
+<td>$d6</td><td colspan="2" align="right">1</td><td>mem_index_heros_rcv</td></tr>
+<tr>
+<td>$d7</td><td colspan="2" align="right">1</td><td>somme_argent_low</td></tr>
+<tr>
+<td>$d8</td><td colspan="2" align="right">1</td><td>somme_argent_high</td></tr>
+<tr>
+<td>$d9</td><td colspan="2" align="right">1</td><td>bourse_perso_low</td></tr>
+<tr>
+<td>$da</td><td colspan="2" align="right">1</td><td>bourse_perso_high</td></tr>
+<tr>
+<td>$db</td><td colspan="2" align="right">1</td><td>bourse_perso_lo_rcv</td></tr>
+<tr>
+<td>$dc</td><td colspan="2" align="right">35</td><td>bourse_perso_hi_rcv</td></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</table>
+<hr>
+<center>Generated by MemMap version 1.1</center>
+<hr>
+	</BODY>
+</HTML>

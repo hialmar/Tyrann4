@@ -96,15 +96,15 @@ bourse_perso_hi_rcv	.dsb 1
 ;***********************************************
 ;***  simule CAMP (affichage 1er écran TXT)  ***
 ;***********************************************
-new_camp
+_main
 .(
 	jsr $ec33				; passe en HIRES ****** provisoire à supprimer  ****
 	jsr eff_hires_complet
 	jsr swap_0p_97p			; sauve variables Page 0 en page 97
 	jsr $EC21				; Passe en mode TEXT (atmos)
 	jsr swap_97p_0p			; restaure variables page 0
-	; jsr Main_dta_camp_hero	; Charge TEAM.BIN et ransfère data hero dans code new camp
-	jsr _load_t4_characters
+	jsr Main_dta_camp_hero	; Charge TEAM.BIN et ransfère data hero dans code new camp
+	; jsr _load_t4_characters
 lp_new_camp	
 	jsr choix_option		; on n'en sort que sur appuis <espace> avec X=0, 1,2, 3 ou 4 mode TEXT
 ;--------------------
@@ -159,7 +159,7 @@ choix_4		; have a rest en mode TEXT
 choix_5		; break camp 
 						; dernier choix, donc sortie camp et retour ville
 	; jsr main_sav_team	; Sauve TEAM.BIN après transfert data depuis code camp  vers $A007 et sort de camp
-	jsr _save_t4_characters
+	; jsr _save_t4_characters
 ;--------------------	
 ;fin_choix
 	; retour map à prévoir
@@ -199,14 +199,14 @@ eff_demi_hires
 eff_hires
 .(
 	ldx #$00	
-lp_y
++lp_y
 	cpy #$37			; Partie basse nB octets écran HIRES a éffaçer
 	bne ld_byt
 	cpx #$1F			; Partie haute  nb octets écran HIRES à éffaçer
 	beq out_eH			; on continue jusqu'à Y= partie basse et X = Partie haute
 ld_byt	
 	lda #$00
-adr_h	
++adr_h	
 	sta $A000,y
 	iny
 	bne lp_y
@@ -281,10 +281,10 @@ ini_adr_mnu_camp
 	txa
 	pha
 	lda ptr_dta_mnu,X
-	sta $21			;$21 contient partie basse adresse texte
+	sta adresse_texte_low			;$21 contient partie basse adresse texte
 	inx
 	lda ptr_dta_mnu,X
-	sta $22			;$22 contient partie haute adresse texte
+	sta adresse_texte_high			;$22 contient partie haute adresse texte
 	pla
 	tax
 	rts
@@ -303,7 +303,7 @@ nm_hero_team
 	lda $2c,x					; longueur totale data "devant" nom héro en cours
 	tax							; en index
 	lda dta_kaeso,x				; longeur nom en cours
-	sta $2a						; sauvée dans $2a
+	sta lg_nom_heros						; sauvée dans $2a
 	inx							; carractère suivant
 lp_tr_nm	
 	lda dta_kaeso,x				; prends carractère nom
@@ -311,7 +311,7 @@ adr_ecr_nm_p
 	sta $be11,y					; la place à l'écran TEXT
 	inx							; carrac suivant dans data 
 	iny							; compteru nb Carrac pour boucle
-	cpy $2a						; fin du nom?
+	cpy lg_nom_heros						; fin du nom?
 	bne lp_tr_nm				; Non, alors on boucle
 	pla							; Oui alors on récupère sur la pile
 	tax							; le N° du nom qui vient d'être transféré
@@ -323,7 +323,7 @@ adr_ecr_nm_p
 ini_adr_ecr_mnu_camp
 .(
 	lda dta_adr_mnu,x
-	sta $23			;$23-24 contient  adresse
+	sta adresse_hires_low			;$23-24 contient  adresse
 	inx
 	lda dta_adr_mnu,x	;début ligne HIRES des texte	
 	sta  adresse_hires_high
@@ -336,7 +336,7 @@ Ecr_LT_mnu
 loop_2_mnu  
 	jsr Pr_ltr		;A=0 si fin ligne texte
 	beq out_2_mnu
-	sta($23),y
+	sta(adresse_hires_low),y
 	inc  adresse_hires_low
 	bne skip_2_mnu
 	inc  adresse_hires_high
@@ -902,8 +902,8 @@ choose_hero
 .)
 
 ;-----
-.(
 aff_fond_bourse_perso
+.(
 		lda #$a3
 		sta  adresse_hires_low
 		lda #$b2
@@ -970,7 +970,7 @@ nm_hero_team_hi
 	txa
 	pha
 	lda dta_kaeso,y				; longeur nom en cours
-	sta $2a						; sauvée dans $2a
+	sta lg_nom_heros						; sauvée dans $2a
 	iny							; carractère suivant
 	ldx #$00
 lp_tr_nm_hi
@@ -985,13 +985,13 @@ lp_tr_nm_hi
 	pla
 	tay
 	clc
-	inc $23						; mise à jour adresse écran Hires
+	inc adresse_hires_low						; mise à jour adresse écran Hires
 	bcc suite_nm_hi
 	inc  adresse_hires_high
 suite_nm_hi	
 	iny
 	inx	
-	cpx $2a						; fin du nom?
+	cpx lg_nom_heros						; fin du nom?
 	beq sk_tr_nm_hi				; Non, alors on boucle
 	jmp lp_tr_nm_hi
 sk_tr_nm_hi	
@@ -1170,7 +1170,7 @@ aff_give_oneself
 	lda #>to_oneself
 	sta  adresse_texte_high
 	jsr Ecr_LH
-aff_back	
++aff_back	
 	lda #<t_ip_27
 	sta  adresse_texte_low
 	lda #>t_ip_27
@@ -1360,8 +1360,10 @@ chk_digit
 	lda $bfa0,x
 	And #$0f
 	rts
+.)
 ;------		
 unites
+.(
 	lda $bfa0,x
 	and #$0f
 	tay
@@ -1373,8 +1375,10 @@ suite_u
 	dey
 	bne lp_unites
 	rts
+.)
 ;------			
 dizaines
+.(
 	ldy #$0a
 lp_dizaines	
 	tya
@@ -1385,8 +1389,10 @@ lp_dizaines
 	dey
 	bne lp_dizaines
 	rts
+.)	
 ;------			
 centaines
+.(
 	ldy #$0a
 lp_centaines	
 	tya
@@ -1397,8 +1403,10 @@ lp_centaines
 	dey
 	bne lp_centaines
 	rts
+.)	
 ;------			
 milliers
+.(
 	ldy #$0a
 lp_milliers	
 	tya
@@ -1409,8 +1417,10 @@ lp_milliers
 	dey
 	bne lp_milliers
 	rts
+.)	
 ;------			
 d_milliers
+.(
 	ldy #$0a
 lp_d_milliers	
 	tya
@@ -1425,9 +1435,9 @@ out_d_milliers
 ;---------------
 chk_don_nul
 .(
-	lda $3c			; partie basse valeur don
+	lda somme_argent_low			; partie basse valeur don
 	bne sk_chk_3c	; si non nul, on sort avec Z=0
-	lda $3d			; si nul on check partie haute
+	lda somme_argent_high			; si nul on check partie haute
 sk_chk_3c	
 	rts				; on sort ace Z=0 si don non nul et Z+1 si nul
 .)
@@ -1437,19 +1447,19 @@ chk_inf_don_max
 	ldx  mem_index_heros
 	jsr index_1ere_data_perso_x
 	lda dta_kaeso,x
-	sta $3e					; partie basse valeur bourse perso inspecté
+	sta bourse_perso_low					; partie basse valeur bourse perso inspecté
 	inx
 	lda dta_kaeso,x
-	sta $3f					; partie haute valeur bourse perso inspecté
+	sta bourse_perso_high					; partie haute valeur bourse perso inspecté
 ;-- soustraction sur 2 octes pour check signe (débordement) 
 	cld
 	sec
 	lda  bourse_perso_low
 	sbc  somme_argent_low
-;	sta $40
+;	sta bourse_perso_lo_rcv
 	lda  bourse_perso_high
 	sbc  somme_argent_high
-;	sta $41
+;	sta bourse_perso_hi_rcv
 	bmi pas_assez_riche		
 	jsr maj_bourse_perso_donneur
 	jsr maj_bourse_perso_receveur
@@ -1704,8 +1714,10 @@ init_adr_ecr
 	lda #$a0		;lda $01 $00_01 contiendra variable début adresse ecran fournie avant appel routine main_affiche
 	sta adr_ecr+2
 	rts
+.)	
 ;********   mise à jour  adresse HIRES   ********	
 mise_a_jour_ard_ecr
+.(
 	clc
 	lda adr_ecr+1
 	adc #$28
@@ -1791,10 +1803,10 @@ ini_adr_txt
 	txa
 	pha
 	lda ind_tip,X
-	sta $21			;$21 contient partie basse adresse texte
+	sta adresse_texte_low			;$21 contient partie basse adresse texte
 	inx
 	lda ind_tip,X
-	sta $22			;$22 contient partie haute adresse texte
+	sta adresse_texte_high			;$22 contient partie haute adresse texte
 	pla
 	tax
 	rts
@@ -1804,7 +1816,7 @@ ini_adr_txt
 ini_adr_ecr
 .(
 	LDA adr_txt_hi,x
-	STA $23			;$23-24 contient  adresse
+	STA adresse_hires_low			;$23-24 contient  adresse
 	inx
 	LDA adr_txt_hi,x	;début ligne HIRES des texte	
 	STA  adresse_hires_high
@@ -1817,10 +1829,10 @@ ini_adr_txt_2
 	txa
 	pha
 	lda ind_tips,x
-	sta $21			;$21 contient partie basse adresse texte
+	sta adresse_texte_low			;$21 contient partie basse adresse texte
 	inx
 	lda ind_tips,x
-	sta $22			;$22 contient partie haute adresse texte
+	sta adresse_texte_high			;$22 contient partie haute adresse texte
 	pla
 	tax
 	rts
@@ -1830,7 +1842,7 @@ ini_adr_txt_2
 ini_adr_ecr_2
 .(
 	LDA adr_txt_hi_s,x
-	STA $23			;$23-24 contient  adresse
+	STA adresse_hires_low			;$23-24 contient  adresse
 	inx
 	LDA adr_txt_hi_s,x	;début ligne HIRES des texte	
 	STA  adresse_hires_high
@@ -1881,7 +1893,7 @@ out_2
 Pr_ltr
 .(
 	LDY #$00
-	LDA($21),Y
+	LDA(adresse_texte_low),Y
 	Pha
 	INC  adresse_texte_low
 	BNE out_1 	
@@ -1902,13 +1914,13 @@ Aff_Car
 	JSR Adr_car_tabl	;$F17E Adr car ds tab placé en $27-$28
 	LDY#$00	 			;init compteur octets ( lignes masque graphique)
 loop1
-	STY $29	 			;sauvé en $29
-	LDA($27),Y			;masque d’Yème ligne ->A
+	STY aff_acarr_cpt	 			;sauvé en $29
+	LDA(adresse_mask_low),Y			;masque d’Yème ligne ->A
 	ORA #$40			;force bit 6 à 1
 	LDY #$00	
-	STA($25),Y			;écrit Yè ligne à l’écran
+	STA(adresse_char_low),Y			;écrit Yè ligne à l’écran
 	JSR adc_28 			;$F089 (+#28 à adresse écran)
-	LDY $29				;récup valeur compteur
+	LDY aff_acarr_cpt				;récup valeur compteur
 	INY					;masque suivant
 	CPY #$08				;est-ce le 8éme ?
 	BNE  loop1 			;sinon on continue
@@ -1965,13 +1977,13 @@ Aff_att
 .(
 	LDY #$00	 			;init compteur octets ( lignes masque graphique)
 loop_at
-	STY $29	 			;sauvé en $29
+	STY aff_acarr_cpt	 			;sauvé en $29
 	LDY #$00	
-	STA($25),Y			;écrit Yè ligne à l’écran
+	STA(adresse_char_low),Y			;écrit Yè ligne à l’écran
 	pha
 	JSR adc_28 			;$F089 (+#28 à adresse écran)
 	pla
-	LDY$29				;récup valeur compteur
+	LDY aff_acarr_cpt				;récup valeur compteur
 	INY					;masque suivant
 	CPY #$08				;est-ce le 8éme ?
 	BNE  loop_at 			;sinon on continue
@@ -1987,7 +1999,7 @@ Ecr_LT
 loop_2_lt  
     JSR Pr_ltr		;A=0 si fin ligne texte
    	BEQ out_2_lt
-    sta($23),y
+    sta(adresse_hires_low),y
     INC  adresse_hires_low
     BNE skip_2_lt
     INC  adresse_hires_high
@@ -2033,7 +2045,7 @@ init_adr_dta_perso_x
 	sta$38
 	ldy #$00
 	LDA ($37),y	
-	sta $2a			 ;longueur du nom
+	sta lg_nom_heros			 ;longueur du nom
 	rts
 .)
 
@@ -2082,7 +2094,7 @@ bourse_ip
 ;---	
 calc_bourse	
 .(
-	ldy $2a				; 2 octets bourse aux rangs L+1 et L+2 des data perso
+	ldy lg_nom_heros				; 2 octets bourse aux rangs L+1 et L+2 des data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	sta  bcd_bin_low
@@ -2119,24 +2131,24 @@ init_adr_scr_ip
 bourse_g
 .(
 	ldx #$00
-adr_UDCM_0	
++adr_UDCM_0	
 	lda $1111,x
 	sta  adresse_char_low
 	inx
-adr_UDCM_1	
++adr_UDCM_1	
 	lda $1111,x
 	sta  adresse_char_high
 	lda #$30
 	jsr Aff_Car
 	inx
-lp_UDCM
++lp_UDCM
 	lda $1111,x
 	sta  adresse_char_low
 	inx
-adr_UDCM_2	
++adr_UDCM_2	
 	lda $1111,x
 	sta  adresse_char_high	
-byte_1
++byte_1
 	lda bcd_dm_cm
 	and #$0f
 	ora #$30
@@ -2144,14 +2156,14 @@ byte_1
 	inx
 	cpx #$0c
 	beq out_bourse
-adr_UDCM_3
++adr_UDCM_3
 	lda $1111,x
 	sta  adresse_char_low
 	inx
-adr_UDCM_4
++adr_UDCM_4
 	lda $1111,x
 	sta  adresse_char_high
-byte_2
++byte_2
 	lda bcd_dm_cm
 	lsr
 	lsr
@@ -2166,29 +2178,30 @@ byte_2
 out_bourse	
 	rts
 .)
+
 adr_scr_UDCM_bh
 	.asc $a3,$ac,$a2,$ac,$a1,$ac,$a0,$ac,$9f,$ac,$9e,$ac
 ;---------------
 ;	lda #$a3    				;| 
-;	sta $25					;| $25-$26 adresse Hires
+;	sta adresse_char_low					;| $25-$26 adresse Hires
 ;	lda #$ac				;|
-;	sta $26					;|
+;	sta adresse_char_high					;|
 ;	lda #$30	
 ;	jsr Aff_Car				; unités (toujours nulles)
 ;---------------		
 ;	lda #$a2    ;#$a3				;| 
-;	sta $25					;| $25-$26 adresse Hires
+;	sta adresse_char_low					;| $25-$26 adresse Hires
 ;	lda #$ac				;|
-;	sta $26					;|
+;	sta adresse_char_high					;|
 ;	lda $31
 ;	and #$0f
 ;	ora #$31
 ;	jsr Aff_Car				; unités affichées dans dizaines (x10)
 ;---------------	
 ;	lda #$a1   ;#$a2
-;	sta $25
+;	sta adresse_char_low
 ;	lda #$ac
-;	sta $26	
+;	sta adresse_char_high	
 ;	lda $31
 ;	lsr
 ;	lsr
@@ -2198,19 +2211,19 @@ adr_scr_UDCM_bh
 ;	jsr Aff_Car		; dizaines affichées dans centaines (x10)
 ;---------------
 ;	lda #$a0   ; #$a1
-;	sta $25
+;	sta adresse_char_low
 ;	lda #$ac
-;	sta $26		
-;	lda $32
+;	sta adresse_char_high		
+;	lda bcd_dm_cm
 ;	and #$0f
 ;	ora #$30
 ;	jsr Aff_Car	; centaines affichées dans milliers (x10)
 ;---------------	
 ;	lda #$9f   ;#$a0
-;	sta $25
+;	sta adresse_char_low
 ;	lda #$ac
-;	sta $26		
-;	lda $32
+;	sta adresse_char_high		
+;	lda bcd_dm_cm
 ;	lsr
 ;	lsr
 ;	lsr
@@ -2219,10 +2232,10 @@ adr_scr_UDCM_bh
 ;	jsr Aff_Car	; milliers affichés dans dizaines de milliers (x10)	
 ;---------------	
 ;	lda #$9e   ;#$9f
-;	sta $25
+;	sta adresse_char_low
 ;	lda #$ac
-;	sta $26		
-;	lda $33
+;	sta adresse_char_high		
+;	lda bcd_m_c
 ;	and #$0f
 ;	ora #$30
 ;	jsr Aff_Car	; dizaines de milliers affuchées dans centaines de milliers (x10)
@@ -2231,7 +2244,7 @@ adr_scr_UDCM_bh
 ;------------- carrière ------------------------
 carriere_		
 .(
-	ldy $2a			; N° carrière en position L+3 sur ligne data perso
+	ldy lg_nom_heros			; N° carrière en position L+3 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	sta mem_carr_heros
@@ -2245,16 +2258,16 @@ carriere_
 	sta  adresse_texte_low
 	inx
 	lda ptr_carr,x
-	sta $22				; $21-$22 initialisé avec adre texte carrière
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte carrière
 	lda #$9c
 	sta  adresse_hires_low
 	lda #$a2
-	sta $24				; $23
+	sta adresse_hires_high				; $23
 	jsr Ecr_LH
 ;------------- CC Capacité Combat ------------------------	
 capacite_combat
-	inc $2a			; on saute l'item "maison"
-	ldy $2a			; CC en position L+5 sur ligne data perso
+	inc lg_nom_heros			; on saute l'item "maison"
+	ldy lg_nom_heros			; CC en position L+5 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2263,7 +2276,7 @@ capacite_combat
 	jsr hex_2_asc
 ;---------------	
 	lda #$c2				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$b4				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2285,7 +2298,7 @@ capacite_combat
 
 ;------------- CT Capacité Tir ------------------------	
 capa_tir
-	ldy $2a			; CT en position L+5 sur ligne data perso
+	ldy lg_nom_heros			; CT en position L+5 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2294,7 +2307,7 @@ capa_tir
 	jsr hex_2_asc
 ;---------------	
 	lda #$c6				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$b4				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2315,7 +2328,7 @@ capa_tir
 	jsr Aff_Car		; dizaines
 ;------------- Fo Force ------------------------	
 forc_
-	ldy $2a			; Fo en position L+6 sur ligne data perso
+	ldy lg_nom_heros			; Fo en position L+6 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2324,7 +2337,7 @@ forc_
 	jsr hex_2_asc
 ;---------------	
 	lda #$82				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$b8				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2345,7 +2358,7 @@ forc_
 	jsr Aff_Car		; dizaines	
 ;------------- Ag agilité ------------------------	
 Agili_
-	ldy $2a			; Ag en position L+7 sur ligne data perso
+	ldy lg_nom_heros			; Ag en position L+7 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2354,7 +2367,7 @@ Agili_
 	jsr hex_2_asc
 ;---------------	
 	lda #$86				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$b8				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2375,7 +2388,7 @@ Agili_
 	jsr Aff_Car		; dizaines
 ;------------- In Intelligence ------------------------	
 int_
-	ldy $2a			; In en position L+8 sur ligne data perso
+	ldy lg_nom_heros			; In en position L+8 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2384,7 +2397,7 @@ int_
 	jsr hex_2_asc
 ;---------------	
 	lda #$1a				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$bc				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2405,7 +2418,7 @@ int_
 	jsr Aff_Car		; dizaines	
 ;------------- FM Force  Morale ------------------------	
 fo_mo_
-	ldy $2a			; FM en position L+9 sur ligne data perso
+	ldy lg_nom_heros			; FM en position L+9 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2414,7 +2427,7 @@ fo_mo_
 	jsr hex_2_asc
 ;---------------	
 	lda #$1e				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$bc				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2435,7 +2448,7 @@ fo_mo_
 	jsr Aff_Car		; dizaines
 ;------------- PV Points de Vie ------------------------	
 po_vi_
-	ldy $2a			; PV en position L+10 sur ligne data perso
+	ldy lg_nom_heros			; PV en position L+10 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2444,7 +2457,7 @@ po_vi_
 	jsr hex_2_asc
 ;---------------	
 	lda #$1e				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$aa				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2465,7 +2478,7 @@ po_vi_
 	jsr Aff_Car		; dizaines
 ;---------------	
 	lda #$1c				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$aa				;|
 	sta  adresse_char_high					;|
 	lda  bcd_m_c
@@ -2474,7 +2487,7 @@ po_vi_
 	jsr Aff_Car		; centaines	
 ;------------- ET Etat ------------------------	
 et_at
-	ldy $2a			; ET en position L+11 sur ligne data perso
+	ldy lg_nom_heros			; ET en position L+11 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2483,7 +2496,7 @@ et_at
 	jsr hex_2_asc
 ;---------------	
 	lda #$24				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$aa				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2504,7 +2517,7 @@ et_at
 	jsr Aff_Car		; dizaines
 ;---------------	
 	lda #$22				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$aa				;|
 	sta  adresse_char_high					;|
 	lda  bcd_m_c
@@ -2514,7 +2527,7 @@ et_at
 	
 ;------------- Santé ------------------------
 sante_		
-	ldy $2a			; Santé est  en position L+12 sur ligne data perso
+	ldy lg_nom_heros			; Santé est  en position L+12 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° carrière
@@ -2527,16 +2540,16 @@ sante_
 	sta  adresse_texte_low
 	inx
 	lda ptr_etats,x
-	sta $22				; $21-$22 initialisé avec adre texte carrière
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte carrière
 	lda #$9d
 	sta  adresse_hires_low
 	lda #$a7
-	sta $24				; $23
+	sta adresse_hires_high				; $23
 	jsr Ecr_LH	
 
 ;------------- Ni  Niveau ------------------------	
 niv_
-	ldy $2a			; NI  en position L+13 sur ligne data perso
+	ldy lg_nom_heros			; NI  en position L+13 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2545,7 +2558,7 @@ niv_
 	jsr hex_2_asc
 ;---------------	
 	lda #$1c				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$a5				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2567,7 +2580,7 @@ niv_
 	
 ;------------- Expérience ------------------------
 expe_	
-	ldy $2a				; 2 octets expérience aux rangs L+14 et L+15 des data perso
+	ldy lg_nom_heros				; 2 octets expérience aux rangs L+14 et L+15 des data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	sta  bcd_bin_low
@@ -2578,7 +2591,7 @@ expe_
 	jsr hex_2_asc
 ;---------------	
 	lda #$26				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$a5				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2621,7 +2634,7 @@ expe_
 
 ;------------- WR ARme main droite ------------------------
 wr_		
-	ldy $2a			; WR en position L+16 sur ligne data perso
+	ldy lg_nom_heros			; WR en position L+16 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° carrière
@@ -2634,15 +2647,15 @@ wr_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte carrière
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte carrière
 	lda #$d8
 	sta  adresse_hires_low
 	lda #$b1
-	sta $24				; $23
+	sta adresse_hires_high				; $23
 	jsr Ecr_LH	
 ;------------- WL ARme main gauche ------------------------
 wl_		
-	ldy $2a			; WL en position L+17 sur ligne data perso
+	ldy lg_nom_heros			; WL en position L+17 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° carrière
@@ -2655,15 +2668,15 @@ wl_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte carrière
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte carrière
 	lda #$90
 	sta  adresse_hires_low
 	lda #$b3
-	sta $24				; $23
+	sta adresse_hires_high				; $23
 	jsr Ecr_LH
 ;------------- PT  Armure ------------------------	
 pt_
-	ldy $2a			; PT  en position L+18 sur ligne data perso
+	ldy lg_nom_heros			; PT  en position L+18 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	tax					; n° armure
@@ -2676,16 +2689,16 @@ pt_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte armure
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte armure
 	lda #$70
 	sta  adresse_hires_low
 	lda #$b5
-	sta $24				; $23
+	sta adresse_hires_high				; $23
 	jsr Ecr_LH	
 	
 ;------------- CA  Classe d'armure ------------------------	
 ca_
-	ldy $2a			; CA  en position L+19 sur ligne data perso
+	ldy lg_nom_heros			; CA  en position L+19 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y	
 	sta  bcd_bin_low
@@ -2694,7 +2707,7 @@ ca_
 	jsr hex_2_asc
 ;---------------	
 	lda #$1b				;| 
-	sta $25					;| $25-$26 adresse Hires
+	sta adresse_char_low					;| $25-$26 adresse Hires
 	lda #$af				;|
 	sta  adresse_char_high					;|
 	lda bcd_dm_cm
@@ -2715,7 +2728,7 @@ ca_
 	jsr Aff_Car		; dizaines
 ;------------- BT Animal ------------------------
 bt_		
-	ldy $2a			; WL en position L+20 sur ligne data perso
+	ldy lg_nom_heros			; WL en position L+20 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° carrière
@@ -2728,15 +2741,15 @@ bt_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte animal
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte animal
 	lda #$48 ;#$f8
 	sta  adresse_hires_low
 	lda #$b0 ;#$af
-	sta $24				; $23
+	sta adresse_hires_high				; $23
 	jsr Ecr_LH		
 ;------------- Item n°1 ------------------------
 it1_		
-	ldy $2a			; Item n°1 en position L+21 sur ligne data perso
+	ldy lg_nom_heros			; Item n°1 en position L+21 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° item 1
@@ -2749,7 +2762,7 @@ it1_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte item 1
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte item 1
 	lda #$9b
 	sta  adresse_hires_low
 	lda #$b7
@@ -2757,7 +2770,7 @@ it1_
 	jsr Ecr_LH		
 ;------------- Item n°2 ------------------------
 it2_		
-	ldy $2a			; Item n°2 en position L+22 sur ligne data perso
+	ldy lg_nom_heros			; Item n°2 en position L+22 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° item 2
@@ -2770,7 +2783,7 @@ it2_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte item 2
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte item 2
 	lda #$db
 	sta  adresse_hires_low
 	lda #$b8
@@ -2778,7 +2791,7 @@ it2_
 	jsr Ecr_LH	
 ;------------- Item n°3 ------------------------
 it3_		
-	ldy $2a			; Item n°3 en position L+23 sur ligne data perso
+	ldy lg_nom_heros			; Item n°3 en position L+23 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° item 3
@@ -2791,7 +2804,7 @@ it3_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte item 3
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte item 3
 	lda #$1b
 	sta  adresse_hires_low
 	lda #$ba
@@ -2799,7 +2812,7 @@ it3_
 	jsr Ecr_LH	
 ;------------- Item n°4 ------------------------
 it4_		
-	ldy $2a			; Item n°4 en position L+24 sur ligne data perso
+	ldy lg_nom_heros			; Item n°4 en position L+24 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° item 4
@@ -2812,7 +2825,7 @@ it4_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte item 4
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte item 4
 	lda #$5b
 	sta  adresse_hires_low
 	lda #$bb
@@ -2820,7 +2833,7 @@ it4_
 	jsr Ecr_LH	
 ;------------- Item n°5 ------------------------
 it5_		
-	ldy $2a			; Item n°5 en position L+25 sur ligne data perso
+	ldy lg_nom_heros			; Item n°5 en position L+25 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° item 5
@@ -2833,7 +2846,7 @@ it5_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte item 5
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte item 5
 	lda #$9b
 	sta  adresse_hires_low
 	lda #$bc
@@ -2841,7 +2854,7 @@ it5_
 	jsr Ecr_LH
 ;------------- Item n°6 ------------------------
 it6_		
-	ldy $2a			; Item n°6 en position L+26 sur ligne data perso
+	ldy lg_nom_heros			; Item n°6 en position L+26 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° item 6
@@ -2854,7 +2867,7 @@ it6_
 	sta  adresse_texte_low
 	inx
 	lda ptr_data_echopes,x
-	sta $22				; $21-$22 initialisé avec adre texte item 6
+	sta adresse_texte_high				; $21-$22 initialisé avec adre texte item 6
 	lda #$bb
 	sta  adresse_hires_low
 	lda #$bd
@@ -2873,7 +2886,7 @@ ecr_dta_sorts
 	rts
 ;-------------------------	
 init_adr_sorts	
-	lda$39				; mémoire carrière 1: Chevalier, 2: Mercenaire, 3: Ranger, 4: Sorcier, 5: Mestre, 6: Septon
+	lda mem_carr_heros				; mémoire carrière 1: Chevalier, 2: Mercenaire, 3: Ranger, 4: Sorcier, 5: Mestre, 6: Septon
 	sec
 	sbc#$03
 	bne test_bmi		;|
@@ -2897,11 +2910,11 @@ suite_sorts
 	sta	sort_carr_1+2
 	sta sort_carr_2+2		
 	ldx #$00
-sort_carr_1	
++sort_carr_1	
 	lda $1111,x			; lda $2d66 ;adresses des pointeurs de nomns de sorts; 3 adresse différentes en fonction de la carrière
 	sta  adresse_texte_low		
 	inx
-sort_carr_2		
++sort_carr_2		
 	lda $1111,x	
 	sta  adresse_texte_high
 ;adr_sort
@@ -2916,7 +2929,7 @@ prnt_dta_sorts
 .(
 ;------------- sort n°1 ------------------------
 srt1_		
-	ldy $2a			; sort n°1 en position L+27 sur ligne data perso
+	ldy lg_nom_heros			; sort n°1 en position L+27 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y			; nb de sorts
 	tax					; 
@@ -2939,7 +2952,7 @@ srt1_
 	jsr Ecr_LH
 ;------------- sort n°2 ------------------------
 srt2_		
-	ldy $2a			; sort n°2 en position L+28 sur ligne data perso
+	ldy lg_nom_heros			; sort n°2 en position L+28 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° sort 2
@@ -2962,7 +2975,7 @@ srt2_
 	jsr Ecr_LH	
 ;------------- sort n°3 ------------------------
 srt3_		
-	ldy $2a			; sort n°3 en position L+29 sur ligne data perso
+	ldy lg_nom_heros			; sort n°3 en position L+29 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° sort 3
@@ -2985,7 +2998,7 @@ srt3_
 	jsr Ecr_LH		
 ;------------- sort n°4 ------------------------
 srt4_		
-	ldy $2a			; sort n°4 en position L+30 sur ligne data perso
+	ldy lg_nom_heros			; sort n°4 en position L+30 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° sort 4
@@ -3008,7 +3021,7 @@ srt4_
 	jsr Ecr_LH			
 ;------------- sort n°5 ------------------------
 srt5_		
-	ldy $2a			; sort n°5 en position L+31 sur ligne data perso
+	ldy lg_nom_heros			; sort n°5 en position L+31 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° sort 5
@@ -3031,7 +3044,7 @@ srt5_
 	jsr Ecr_LH			
 ;------------- sort n°6 ------------------------
 srt6_		
-	ldy $2a			; sort n°6 en position L+32 sur ligne data perso
+	ldy lg_nom_heros			; sort n°6 en position L+32 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° sort 6
@@ -3054,7 +3067,7 @@ srt6_
 	jsr Ecr_LH	
 ;------------- sort n°7 ------------------------
 srt7_		
-	ldy $2a			; sort n°7 en position L+33 sur ligne data perso
+	ldy lg_nom_heros			; sort n°7 en position L+33 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° sort 7
@@ -3077,7 +3090,7 @@ srt7_
 	jsr Ecr_LH	
 ;------------- sort n°8 ------------------------
 srt8_		
-	ldy $2a			; sort n°8 en position L+34 sur ligne data perso
+	ldy lg_nom_heros			; sort n°8 en position L+34 sur ligne data perso
 	inc  lg_nom_heros
 	lda ($37),y
 	tax					; n° sort 8
@@ -3098,7 +3111,7 @@ srt8_
 	lda #$bd
 	sta  adresse_hires_high				
 	jsr Ecr_LH	
-out_srt
++out_srt
 	rts
 .)
 	
@@ -3120,15 +3133,15 @@ hex_2_asc
 	ldx #$10	; 16 The number of source bits
         
 nextBIT
-	asl $35		; Shift out one bit (b7 ==> C  0 ==> b0)
-	rol $36		; C ==> B0 puis  b7 ==> C 	
-	lda$32		; And add into result
+	asl bcd_bin_low		; Shift out one bit (b7 ==> C  0 ==> b0)
+	rol bcd_bin_high		; C ==> B0 puis  b7 ==> C 	
+	lda bcd_dm_cm		; And add into result
 	adc bcd_dm_cm
 	sta bcd_dm_cm
-	lda $33		; propagating any carry
+	lda bcd_m_c		; propagating any carry
 	adc  bcd_m_c
 	sta  bcd_m_c
-	lda $34		; ... thru whole result
+	lda bcd_u_d		; ... thru whole result
 	adc  bcd_u_d
 	sta  bcd_u_d
 	dex			; And repeat for next bit
@@ -3984,7 +3997,7 @@ l_dta_1perso
 			pha
 			ldx $2b
 			lda $a007,x
-			sta $2a			; longeur nom perso
+			sta lg_nom_heros			; longeur nom perso
 			adc #$03		; Long+3 pointe sur carriere (+$28 sur hero suivant)
 			adc $2b
 			tax
@@ -3997,7 +4010,7 @@ l_1c
 			lda #$1c		; longueur data cas 1,2,3
 sk_1c
 			clc
-			adc $2a			; longueur nom ajoutée à longueur data
+			adc lg_nom_heros			; longueur nom ajoutée à longueur data
 			adc $2b			; ajouté à ancienne longueur totale
 			sta $2b			; nouvelle longueur stockée dans longueur totale tous heros
 			pla

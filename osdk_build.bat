@@ -7,7 +7,8 @@
 IF "%OSDK%"=="" GOTO ErCfg
 
 :: Goto Camp
-Goto MapAsm
+Goto NewCamp
+:: Goto MapAsm
 :: Goto Ville1
 :: Goto Ville2
 :: Goto Ville3
@@ -88,6 +89,17 @@ Goto Tap2dsk
 :: CALL osdk_config_dialog.bat
 :: CALL %OSDK%\bin\make.bat %OSDKFILE%
 :: %OSDK%\bin\MemMap.exe build\symbols build\map_dialog.htm %OSDKNAME% %OSDK%\documentation\documentation.css
+
+
+:NewCamp
+SET OSDKLINK=
+SET OSDKHEAD=
+CALL osdk_config_new_camp.bat
+CALL %OSDK%\bin\make.bat %OSDKFILE%
+%OSDK%\bin\MemMap.exe -s30 build\symbols build\t4camp.htm %OSDKNAME% %OSDK%\documentation\documentation.css
+Copy BUILD\symbols BUILD\symbols_t4camp
+
+Goto GestionSymbols
 
 
 :MapAsm
@@ -515,6 +527,8 @@ pause
 
 %OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\ville12.tap BUILD\pville12.tap BUILD\ville13.tap BUILD\pville13.tap BUILD\ville14.tap BUILD\pville14.tap BUILD\ville15.tap BUILD\pville15.tap BUILD\ville16.tap  BUILD\pville16.tap t4_prog3.dsk
 
+%OSDK%\bin\tap2dsk -n"   Tyrann IV" -i"DIR" BUILD\t4camp.tap t4_prog4.dsk
+
 pause
 
 :: %OSDK%\bin\old2mfm t4_img.dsk
@@ -525,6 +539,7 @@ pause
 %OSDK%\bin\old2mfm t4_prog1.dsk
 %OSDK%\bin\old2mfm t4_prog2.dsk
 %OSDK%\bin\old2mfm t4_prog3.dsk
+%OSDK%\bin\old2mfm t4_prog4.dsk
 :: copy t4_prog.dsk c:\Euphoric\disks
 
 GOTO End
