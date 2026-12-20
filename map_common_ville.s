@@ -1,4 +1,3 @@
-; insert 0s so that to move the specific code upwards of $2000
 #define FALSE 	0
 #define TRUE 	1
 
