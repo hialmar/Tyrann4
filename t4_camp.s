@@ -103,8 +103,8 @@ _main
 	jsr swap_0p_97p			; sauve variables Page 0 en page 97
 	jsr $EC21				; Passe en mode TEXT (atmos)
 	jsr swap_97p_0p			; restaure variables page 0
-	jsr Main_dta_camp_hero	; Charge TEAM.BIN et ransfère data hero dans code new camp
-	; jsr _load_t4_characters
+	jsr Main_dta_camp_hero	; Charge TEAM.BIN et transfère data hero dans code new camp
+	jsr _load_t4_characters
 lp_new_camp	
 	jsr choix_option		; on n'en sort que sur appuis <espace> avec X=0, 1,2, 3 ou 4 mode TEXT
 ;--------------------
@@ -265,11 +265,12 @@ lp_aff_op
 	cpx #$1a
 	bne lp_aff_op
 ; --- ajout pour intégrer noms héros issus de team.bin (et plus noms fixes en dur)
-	ldx #$00		
+	ldx #0	
+	stx tmp0			; on démarre à 0 dans la table des noms	
 lp_nm_hero			
 	jsr nm_hero_team	; transfère un nom de data issues de team.bin
 	inx					; nom suivant
-	cpx #$06			; nb de noms à transférer
+	cpx #6				; nb de noms à transférer
 	bne lp_nm_hero
 ; --- fin ajout	---
 	rts
@@ -300,20 +301,25 @@ nm_hero_team
 	ldy #$00					; compteur de lettre des noms
 	lda LL_adr_scr_nm_hero,x	; partie basse adresse ecran nom hero pour menu
 	sta adr_ecr_nm_p+1		   	; placée dans code à la place de 11	
-	lda $2c,x					; longueur totale data "devant" nom héro en cours
-	tax							; en index
-	lda dta_kaeso,x				; longeur nom en cours
-	sta lg_nom_heros						; sauvée dans $2a
-	inx							; carractère suivant
+	;lda $2c,x					; longueur totale data "devant" nom héro en cours
+	;tax							; en index
+	; lda dta_kaeso,x				; longeur nom en cours
+	; sta lg_nom_heros						; sauvée dans $2a
+	; inx							; carractère suivant
+	ldx tmp0
 lp_tr_nm	
-	lda dta_kaeso,x				; prends carractère nom
+	lda _character_name,x				; prends carractère nom
+	beq nm_hero_team_skip_write
 adr_ecr_nm_p	
 	sta $be11,y					; la place à l'écran TEXT
+nm_hero_team_skip_write	
 	inx							; carrac suivant dans data 
-	iny							; compteru nb Carrac pour boucle
-	cpy lg_nom_heros						; fin du nom?
+	iny							; compteur nb Carrac pour boucle
+	;cpy lg_nom_heros						; fin du nom?
+	cpy #16						; fin du nom?
 	bne lp_tr_nm				; Non, alors on boucle
 	pla							; Oui alors on récupère sur la pile
+	stx tmp0					; stocke la dernière position dans la table des noms
 	tax							; le N° du nom qui vient d'être transféré
 	rts
 .)
