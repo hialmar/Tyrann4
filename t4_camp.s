@@ -3174,7 +3174,7 @@ dta_view_t
 dta_open_c
 	.asc $10,$07," Open a chest   ",$10,0
 dta_have_r
-	.asc $10,$07," have  a rest   ",$10,0
+	.asc $10,$07," Have  a rest   ",$10,0
 dta_brk_c
 	.asc $10,$07,"  Break camp    ",$10,0
 dta_BR2
@@ -3199,7 +3199,7 @@ dat_sel_op2
 dat_sel_op3	
 	.asc " Who is going to try?  ",0
 dat_sel_op4	
-	.asc "You regain yours spells",0
+	.asc "You regain your  spells",0
 dat_sel_op5		
 	.asc $01,$0c,"<  >",0
 dat_sel_op6
@@ -3278,31 +3278,31 @@ t_ip_01
 t_ip_02
 	.asc $01,"Carr:",$07,0
 t_ip_03	
-	.asc $03,"Niv:",$07,0
+	.asc $03,"Lvl:",$07,0
 t_ip_04	
-	.asc $03,"EXP:",$07,0
+	.asc $03,"XP:",$07,0
 t_ip_05	
-	.asc $01,"Sante:",$07,0
+	.asc $01,"Health:",$07,0
 t_ip_06	
-	.asc $03,"PV:",$07,0
+	.asc $03,"HP:",$07,0
 t_ip_07	
 	.asc $03,"/",$07,0
 	
 t_ip_08	
-	.asc $01,"Bourse:",$07,0
+	.asc $01,"Money: ",$07,0
 t_ip_09	
-	.asc $01,"CA",0
+	.asc $01,"Se",0
 t_ip_10	
-	.asc $03,"CA:",$07,0
+	.asc $03,"AC:",$07,0
 t_ip_11	
 	.asc $03,"Animal",$07,0
 t_ip_12	
-	.asc $01,"Arme D",$07,0
+	.asc $01,"R Wpn",$07,0
 t_ip_13	
-	.asc $03,"Arme G",$07,0
+	.asc $03,"L Wpn",$07,0
 	
 t_ip_14	
-	.asc $01,"Armure",$07,0
+	.asc $01,"Armor",$07,0
 	
 ; 6 item possibles dans le sac à dos
 t_ip_15	
@@ -3320,13 +3320,13 @@ t_ip_20
 	
 ; capacité combat , tir,
 t_ip_21
-	.asc $11,$03,"CC  CT ",0
+	.asc $11,$03,"Ml  Rg ",0
 ; force, agilité,
 t_ip_22
-	.asc $11,$03,"Fo  Ag ",0
+	.asc $11,$03,"St  Dx ",0
 ; intelligence,force morale
 t_ip_23	
-	.asc $11,$03,"In  Fm ",0	
+	.asc $11,$03,"Ig  MS ",0	
 ; -----------   1 ligne TEXT  fonction de carrière ( >3 on a des sorts , <4 on n'zn a pas )-------------
 ;t_ip_24	
 ;	.asc $11,0
@@ -3351,7 +3351,7 @@ t_ip_27
 t_ips_01
 	.asc $11,"            ",0
 t_ips_02
-	.asc $03,"SORTS",0
+	.asc $03,"Spells",0
 t_ips_03	
 	.asc $03,"1",$07,"........",$06,0
 t_ips_04	
