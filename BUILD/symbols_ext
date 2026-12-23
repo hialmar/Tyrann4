@@ -440,10 +440,10 @@
 1d1f tab_adr_data /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3374
 1d7f tab_adr_echoppes /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3382
 1ef3 p_kaeso /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3453
-1f00 P_elantia /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3455
+1f00 p_maelle /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3455
 1f0d p_carpo /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3457
-1f1a p_maelle /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3459
-1f27 p_viggo /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3461
+1f1a p_viggo /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3459
+1f27 P_elantia /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3461
 1f34 p_astrid /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3463
 1f4d ptr_ingr /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3475
 1f59 foie_tr /Users/torguet/.wine/drive_c/Tyrann4/t4_camp.s:3479

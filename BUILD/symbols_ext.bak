@@ -440,10 +440,10 @@
 1d1f tab_adr_data C:/Tyrann4/t4_camp.s:3374
 1d7f tab_adr_echoppes C:/Tyrann4/t4_camp.s:3382
 1ef3 p_kaeso C:/Tyrann4/t4_camp.s:3453
-1f00 P_elantia C:/Tyrann4/t4_camp.s:3455
+1f00 p_maelle C:/Tyrann4/t4_camp.s:3455
 1f0d p_carpo C:/Tyrann4/t4_camp.s:3457
-1f1a p_maelle C:/Tyrann4/t4_camp.s:3459
-1f27 p_viggo C:/Tyrann4/t4_camp.s:3461
+1f1a p_viggo C:/Tyrann4/t4_camp.s:3459
+1f27 P_elantia C:/Tyrann4/t4_camp.s:3461
 1f34 p_astrid C:/Tyrann4/t4_camp.s:3463
 1f4d ptr_ingr C:/Tyrann4/t4_camp.s:3475
 1f59 foie_tr C:/Tyrann4/t4_camp.s:3479

@@ -3452,20 +3452,20 @@ dta_kaeso
 ;-------------------------  noms fichiers portraits perso  / team /...  -------------------	
 p_kaeso
 	.asc "PKAESO   BIN",0
-P_elantia
-	.asc "PELANTIA BIN",0
-p_carpo
-	.asc "PCARPO   BIN",0
 p_maelle
 	.asc "PMAELLE  BIN",0
+p_carpo
+	.asc "PCARPO   BIN",0
 p_viggo
 	.asc "PVIGGO   BIN",0
+P_elantia
+	.asc "PELANTIA BIN",0
 p_astrid
 	.asc "PASTRID  BIN",0
 
 ptr_p_perso	
-	.byt <p_kaeso,>p_kaeso,<P_elantia,>P_elantia,<p_carpo,>p_carpo
-	.byt <p_maelle,>p_maelle,<p_viggo,>p_viggo,<p_astrid,>p_astrid
+	.byt <p_kaeso,>p_kaeso,<p_maelle,>p_maelle,<p_carpo,>p_carpo
+	.byt <p_viggo,>p_viggo,<P_elantia,>P_elantia,<p_astrid,>p_astrid
 
 ;**********************************************
 ;***        textes data du listing T3       ***

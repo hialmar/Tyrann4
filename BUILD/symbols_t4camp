@@ -439,10 +439,10 @@
 1d1f tab_adr_data
 1d7f tab_adr_echoppes
 1ef3 p_kaeso
-1f00 P_elantia
+1f00 p_maelle
 1f0d p_carpo
-1f1a p_maelle
-1f27 p_viggo
+1f1a p_viggo
+1f27 P_elantia
 1f34 p_astrid
 1f4d ptr_ingr
 1f59 foie_tr
